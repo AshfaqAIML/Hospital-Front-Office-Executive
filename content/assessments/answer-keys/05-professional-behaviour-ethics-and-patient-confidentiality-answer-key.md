@@ -1,63 +1,55 @@
-# Explained Answer Key – Chapter 05: Professional Behaviour, Ethics and Patient Confidentiality
+# Explained Answer Key – Chapter 05
 
-**Test:** Chapter 05: Professional Behaviour, Ethics and Patient Confidentiality  
+**Test:** Professional Behaviour, Ethics and Patient Confidentiality  
 **Maximum score:** 8 marks
 
-## Question 1: B
+## Answer explanations
 
-**Correct answer:** B. Acting responsibly and respectfully
+### Question 1: B
+**Correct answer:** Listening carefully and verifying information before responding.  
+Professionalism includes attentive listening, accurate information, respect and responsible conduct. Guessing or discussing cases publicly is not professional.
 
-Professionalism means acting responsibly, respectfully and honestly while performing your duties.
+### Question 2: C
+**Correct answer:** Follow the hospital's authorised disclosure policy.  
+A neighbour's relationship does not automatically authorise access to patient information. Do not automatically confirm or deny a person's presence; follow the disclosure procedure.
 
-## Question 2: B
+### Question 3: C
+**Correct answer:** Locking the screen before leaving the workstation.  
+A locked screen helps prevent unauthorised viewing or use. Passwords and accounts must remain individual and confidential.
 
-**Correct answer:** B. Follow the authorisation and confidentiality procedure
+### Question 4: B
+**Correct answer:** Listen calmly, acknowledge the concern and check the status.  
+A receptionist should not argue or make promises without confirmation. Verify the information and escalate when appropriate.
 
-Patient information may be disclosed only through the hospital's authorised process.
+### Question 5: C
+**Correct answer:** Inform the supervisor or designated privacy officer promptly.  
+A suspected disclosure must be reported through the hospital's incident process. Do not conceal or alter evidence.
 
-## Question 3: C
+### Question 6: C
+**Correct answer:** Using access only for assigned work and reporting mistakes.  
+Integrity includes honesty, appropriate use of authority and accountability.
 
-**Correct answer:** C. Report it and follow the correction procedure
+### Question 7: B
+**Correct answer:** Explain that information is shared only through the authorised process.  
+A claimed friendship is not sufficient authorisation to disclose reports or medical details.
 
-Report the error and correct it through the approved process. Never conceal or secretly alter records.
+### Question 8: C
+**Correct answer:** Refer the question to qualified and authorised clinical staff.  
+Reception staff must not diagnose, prescribe or interpret medical findings.
 
-## Question 4: C
+## Short-answer guidance
 
-**Correct answer:** C. Listening attentively
+1. Examples include identity and contact details, registration history, admission status, diagnosis, prescriptions, investigation reports and insurance information.
+2. Locking a workstation helps prevent unauthorised access when the authorised user is away.
+3. Report the incident promptly to the supervisor or designated privacy/security officer and follow the hospital's incident procedure.
 
-Attentive posture, natural eye contact and polite gestures help patients feel respected.
-
-## Question 5: B
-
-**Correct answer:** B. Listen calmly and check the situation
-
-Remain calm, acknowledge the concern and verify the current status before responding.
-
-## Question 6: C
-
-**Correct answer:** C. No, never share it
-
-Use your assigned login and never share passwords or credentials.
-
-## Question 7: A
-
-**Correct answer:** A. Being honest and trustworthy
-
-Integrity means acting honestly and ethically, even when no one is watching.
-
-## Question 8: C
-
-**Correct answer:** C. Confirm with the appropriate person
-
-Verify information with the relevant department or supervisor rather than guessing.
-
-## Score Guidance
+## Score guidance
 
 | Score | Suggested next step |
 |---:|---|
-| 8/8 | Strong understanding of this chapter's concepts; continue to practical exercises. |
-| 7–7/8 | Review the missed question and its relevant section. |
-| 4–6/8 | Revisit the chapter and repeat the test. |
+| 8/8 | Strong understanding; proceed to practical role-play. |
+| 6–7/8 | Review missed questions and relevant sections. |
+| 4–5/8 | Revisit the chapter and repeat the test. |
 | 0–3/8 | Re-study the chapter before retrying. |
 
-A test score does not certify clinical competence, employment readiness or formal qualification. Follow hospital induction and supervision requirements.
+A test score does not certify employment readiness, legal compliance or clinical competence. Follow workplace induction and supervision requirements.

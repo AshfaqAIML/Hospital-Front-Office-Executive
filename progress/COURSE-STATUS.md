@@ -14,10 +14,22 @@
 - [x] Indexes and relative links updated.
 - [x] Batch 01 merged to `main` through PR #1.
 
-## Batch 02 – Chapters 06–10
+## Batch 02 – Chapters 05–10
 
-- [x] Existing chapter drafts, PDFs, tests and answer keys retained.
-- [ ] Expanded title-based manuscript transfer and full visual review remain outside the scope of Batch 03.
+The requested Batch 02 range is Chapters 05–10 (six chapters). The standard five-chapter batch table would normally assign Batch 02 to Chapters 06–10; this execution follows the explicit 05–10 range requested for this transfer.
+
+**Branch:** `batch-02-chapters-05-10`
+
+| Chapter | Canonical Markdown | Illustrations | Learner test | Separate answer key | Content status |
+|---|---|---:|---|---|---|
+| 05 – Professional Behaviour, Ethics and Patient Confidentiality | `05-professional-behaviour-ethics-and-patient-confidentiality.md` | 2 | 8 MCQs + short-answer practice | Separate explained key | Reviewed |
+| 06 – Computer Fundamentals for Hospital Receptionists | `06-computer-fundamentals-for-hospital-receptionists.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+| 07 – Microsoft Word: Documents and Forms | `07-microsoft-word-documents-and-forms.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+| 08 – Microsoft Excel: Patient Records and Data Entry | `08-microsoft-excel-patient-records-and-data-entry.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+| 09 – Email, Internet, Printing and Scanning | `09-email-internet-printing-and-scanning.md` | 4 | 10 MCQs | Separate explained key | Reviewed |
+| 10 – Data Accuracy and Digital Record Management | `10-data-accuracy-and-digital-record-management.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+
+The manuscripts retain their teaching explanations, examples, practice tasks, scenarios, communication practice, interview questions and knowledge checks. Local SVG diagrams are embedded in their relevant Markdown sections.
 
 ## Batch 03 – Chapters 11–15
 

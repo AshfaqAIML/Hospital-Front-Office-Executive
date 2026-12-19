@@ -1,54 +1,68 @@
 # Chapter 05 Test: Professional Behaviour, Ethics and Patient Confidentiality
 
-**Purpose:** Assess understanding of the complete chapter and its administrative role boundaries.  
-**Format:** 8 single-answer multiple-choice questions | **Suggested time:** 10 minutes | **Maximum marks:** 8 | **Scoring:** 1 mark per correct answer; no negative marking.
+**Purpose:** Assess understanding of professional front-office conduct and information protection.  
+**Format:** 8 single-answer MCQs | **Suggested time:** 10 minutes | **Marks:** 8 | **Scoring:** 1 mark per correct answer; no negative marking.
 
-> This is an administrative learning assessment, not a clinical assessment. All examples are fictional. Complete the test before opening the separate teacher answer key.
+All examples are fictional. This is an administrative knowledge test, not a clinical assessment.
 
 ## Questions
 
-### Question 1. What does professional behaviour mean?
-- A. Speaking rudely
-- B. Acting responsibly and respectfully
-- C. Ignoring patients
+### 1. Which action best demonstrates professionalism at reception?
+- A. Guessing when unsure
+- B. Listening carefully and verifying information before responding
+- C. Ignoring a visitor who is confused
+- D. Discussing patient cases in the waiting area
 
-### Question 2. A visitor asks for a patient's diagnosis. What should you do?
-- A. Tell them everything
-- B. Follow the authorisation and confidentiality procedure
-- C. Ask another visitor
+### 2. A visitor asks whether their neighbour is admitted. What should you do?
+- A. Confirm the admission because they are a neighbour
+- B. Deny the admission without checking
+- C. Follow the hospital's authorised disclosure policy
+- D. Share the diagnosis but not the patient's name
 
-### Question 3. What should you do after entering incorrect information into a patient record?
-- A. Hide it
-- B. Delete the entire record
-- C. Report it and follow the correction procedure
+### 3. Which action helps protect digital confidentiality?
+- A. Sharing your password with a colleague
+- B. Leaving the system open during a break
+- C. Locking the screen before leaving the workstation
+- D. Taking a screenshot on a personal phone
 
-### Question 4. Which is an example of good body language?
-- A. Rolling your eyes
-- B. Ignoring patients
-- C. Listening attentively
+### 4. A patient is angry about a delay. What is the best response?
+- A. Argue that the delay is not your fault
+- B. Listen calmly, acknowledge the concern and check the status
+- C. Promise the doctor will arrive in two minutes without confirmation
+- D. Walk away
 
-### Question 5. A patient is angry about a delay. What should you do?
-- A. Argue with the patient
-- B. Listen calmly and check the situation
-- C. Walk away without explanation
+### 5. You sent a document to the wrong recipient. What should you do?
+- A. Hide the incident
+- B. Delete your sent email and say nothing
+- C. Inform the supervisor or designated privacy officer promptly
+- D. Send another copy to more people
 
-### Question 6. Should you share your hospital system password?
-- A. Yes, with friends
-- B. Yes, with every colleague
-- C. No, never share it
+### 6. Which is an example of integrity?
+- A. Accepting money to move someone ahead unfairly
+- B. Changing a record to hide an error
+- C. Using access only for assigned work and reporting mistakes
+- D. Sharing a password to save time
 
-### Question 7. What is integrity?
-- A. Being honest and trustworthy
-- B. Giving false information
-- C. Showing favouritism
+### 7. A caller asks for a patient's medical report and says they are a close friend. What should you say?
+- A. Send the report immediately
+- B. Explain that information is shared only through the authorised process
+- C. Read the report over the phone
+- D. Ask another visitor to confirm the caller's identity
 
-### Question 8. What should you do if you do not know an answer?
-- A. Guess
-- B. Ignore the patient
-- C. Confirm with the appropriate person
+### 8. What should you do if a patient asks a clinical question you cannot answer?
+- A. Guess based on a previous patient
+- B. Give a personal opinion
+- C. Refer the question to qualified and authorised clinical staff
+- D. Search a random website and advise the patient
+
+## Short-answer practice
+
+1. Name four types of confidential patient information.
+2. Why should a receptionist lock the computer when leaving the desk?
+3. What should you do after a suspected privacy breach?
 
 ## Submission
 
-Write your selected options before opening the answer key.
+Record your answers before opening the separate key.
 
 [Open the separate explained answer key](../answer-keys/05-professional-behaviour-ethics-and-patient-confidentiality-answer-key.md)

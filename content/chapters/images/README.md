@@ -18,6 +18,24 @@ Original, editable SVG visuals embedded by relative path in course chapters. SVG
 | `05-professional-appearance-and-hygiene.svg` | Chapter 05 – appearance and hygiene |
 | `05-professional-ethics-principles.svg` | Chapter 05 – ethics principles |
 | `05-patient-information-protection.svg` | Chapter 05 – information protection |
+| `05-professional-behaviour-principles.svg` | Chapter 05 – workplace ethics and professional conduct |
+| `05-patient-confidentiality-workflow.svg` | Chapter 05 – safe handling of confidential information |
+| `06-computer-input-processing-output-storage.svg` | Chapter 06 – computer operations |
+| `06-reception-computer-equipment.svg` | Chapter 06 – reception workstation equipment |
+| `06-windows-desktop-elements.svg` | Chapter 06 – Windows desktop elements |
+| `07-registration-form-layout.svg` | Chapter 07 – structured form layout |
+| `07-word-interface-and-tabs.svg` | Chapter 07 – Word interface |
+| `07-word-print-preview.svg` | Chapter 07 – print preview |
+| `08-excel-workbook-worksheet-cells.svg` | Chapter 08 – workbook, worksheet and cell |
+| `08-excel-sort-filter-process.svg` | Chapter 08 – sorting and filtering |
+| `08-excel-data-validation-dropdown.svg` | Chapter 08 – controlled spreadsheet entries |
+| `09-email-communication-workflow.svg` | Chapter 09 – email workflow |
+| `09-secure-email-checklist.svg` | Chapter 09 – pre-send checks |
+| `09-printing-workflow.svg` | Chapter 09 – printing workflow |
+| `09-scanner-types-and-steps.svg` | Chapter 09 – scanner types and process |
+| `10-data-quality-dimensions.svg` | Chapter 10 – data quality dimensions |
+| `10-data-verification-workflow.svg` | Chapter 10 – verification and correction |
+| `10-digital-record-lifecycle.svg` | Chapter 10 – digital record lifecycle |
 | `11-patient-registration-workflow.svg` | Chapter 11 – patient registration workflow |
 | `11-new-vs-returning-patient.svg` | Chapter 11 – new and returning patient paths |
 | `11-registration-checks-and-completion.svg` | Chapter 11 – registration checks |

@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions in total; Chapters 06–10 retain 25; Chapters 11–15 have 50; Chapters 16–31 retain 80. The current assessment set therefore contains **195 questions**. All examples are fictional.
+This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions in total; Chapters 06–10 have 50; Chapters 11–15 have 50; Chapters 16–31 have 80. The current assessment set therefore contains **220 questions**. All examples are fictional.
 
 Each test states its purpose, question count, suggested time, marks and scoring. Questions are learner-facing; answers and explanations are kept separately for teachers.
 
@@ -11,11 +11,11 @@ Each test states its purpose, question count, suggested time, marks and scoring.
 - [Chapter 03 test](chapter-tests/03-understanding-opd-ipd-icu-and-emergency-test.md) — [explained answer key](answer-keys/03-understanding-opd-ipd-icu-and-emergency-answer-key.md)
 - [Chapter 04 test](chapter-tests/04-hospital-workflow-from-patient-arrival-to-departure-test.md) — [explained answer key](answer-keys/04-hospital-workflow-from-patient-arrival-to-departure-answer-key.md)
 - [Chapter 05 test](chapter-tests/05-professional-behaviour-ethics-and-patient-confidentiality-test.md) — [explained answer key](answer-keys/05-professional-behaviour-ethics-and-patient-confidentiality-answer-key.md)
-- [Chapter 06 test](chapter-tests/chapter-06-test.md) — [explained answer key](answer-keys/chapter-06-answer-key.md)
-- [Chapter 07 test](chapter-tests/chapter-07-test.md) — [explained answer key](answer-keys/chapter-07-answer-key.md)
-- [Chapter 08 test](chapter-tests/chapter-08-test.md) — [explained answer key](answer-keys/chapter-08-answer-key.md)
-- [Chapter 09 test](chapter-tests/chapter-09-test.md) — [explained answer key](answer-keys/chapter-09-answer-key.md)
-- [Chapter 10 test](chapter-tests/chapter-10-test.md) — [explained answer key](answer-keys/chapter-10-answer-key.md)
+- [Chapter 06 test](chapter-tests/06-computer-fundamentals-for-hospital-receptionists-test.md) — [explained answer key](answer-keys/06-computer-fundamentals-for-hospital-receptionists-answer-key.md)
+- [Chapter 07 test](chapter-tests/07-microsoft-word-documents-and-forms-test.md) — [explained answer key](answer-keys/07-microsoft-word-documents-and-forms-answer-key.md)
+- [Chapter 08 test](chapter-tests/08-microsoft-excel-patient-records-and-data-entry-test.md) — [explained answer key](answer-keys/08-microsoft-excel-patient-records-and-data-entry-answer-key.md)
+- [Chapter 09 test](chapter-tests/09-email-internet-printing-and-scanning-test.md) — [explained answer key](answer-keys/09-email-internet-printing-and-scanning-answer-key.md)
+- [Chapter 10 test](chapter-tests/10-data-accuracy-and-digital-record-management-test.md) — [explained answer key](answer-keys/10-data-accuracy-and-digital-record-management-answer-key.md)
 - [Chapter 11 test](chapter-tests/11-patient-registration-complete-process-test.md) — [explained answer key](answer-keys/11-patient-registration-complete-process-answer-key.md)
 - [Chapter 12 test](chapter-tests/12-uhid-mrn-and-patient-identification-test.md) — [explained answer key](answer-keys/12-uhid-mrn-and-patient-identification-answer-key.md)
 - [Chapter 13 test](chapter-tests/13-opd-appointment-scheduling-test.md) — [explained answer key](answer-keys/13-opd-appointment-scheduling-answer-key.md)
