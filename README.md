@@ -39,4 +39,4 @@ All patient names, identifiers, schedules and charges in examples are fictional.
 
 ## Content status
 
-The first repository import is an editorial draft. Several chapters are condensed versions of longer lessons taught in the conversation. Consult `progress/COURSE-STATUS.md` for the remaining content expansion, question-bank audit and PDF visual-review work.
+Chapters 05–10 have been expanded on the `batch-02-chapters-05-10` branch from the detailed lessons taught in the conversation. These six chapters use heading-based filenames, embedded local SVG illustrations and separate learner tests and explained answer keys. Their PDFs are generated from the matching Markdown sources. Chapters outside this batch remain at their earlier draft status. Consult `progress/COURSE-STATUS.md` for exact publication and quality-review status.
