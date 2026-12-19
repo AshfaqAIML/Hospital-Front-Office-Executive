@@ -36,7 +36,7 @@
 - [x] Old generic Chapter 11–15 Markdown, PDF, test and answer-key paths removed on the batch branch.
 - [x] GitHub Actions PDF generation and preview rendering completed successfully. Workflow runs: [50510236719](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510236719) and [50510452482](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510452482).
 - [x] Final Chapter 13 duplicate diagram reference removed and its PDF rebuilt and re-inspected.
-- [ ] Pull request review and merge remain pending. Do not merge automatically.
+- [x] [Pull request #6 opened for review](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/pull/6), targeting `main`; it remains open and unmerged.
 
 ### Manuscript lengths
 
