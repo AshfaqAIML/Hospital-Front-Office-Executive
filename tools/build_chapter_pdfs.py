@@ -89,7 +89,7 @@ def render_md(md, md_path):
 files=sorted([
     p for p in source.glob('*.md')
     if p.name != 'README.md'
-    and (re.fullmatch(r'chapter-\\d{2}\\.md', p.name) or re.fullmatch(r'\\d{2}-[a-z0-9-]+\\.md', p.name))
+    and (re.fullmatch(r'chapter-\d{2}\.md', p.name) or re.fullmatch(r'\d{2}-[a-z0-9-]+\.md', p.name))
 ])
 for p in files:
     pdf=p.with_suffix('.pdf')
