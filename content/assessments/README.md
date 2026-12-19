@@ -1,10 +1,10 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have expanded assessments with 7, 7, 10, 8 and 8 questions respectively (40 questions total). Chapters 06–31 retain five questions each (130 questions), giving 170 questions across the current assessment set. The new first-batch tests and answer keys require independent review before being marked Verified.
+This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions in total; Chapters 06–10 retain 25; Chapters 11–15 have 50; Chapters 16–31 retain 80. The current assessment set therefore contains **195 questions**. All examples are fictional.
 
-# Chapter-End Tests
+Each test states its purpose, question count, suggested time, marks and scoring. Questions are learner-facing; answers and explanations are kept separately for teachers.
 
-Question counts and suggested completion times are stated in each individual test. Each question is worth one mark; there is no negative marking. Separate answer keys include explanations. All examples are fictional.
+## Chapter-end tests
 
 - [Chapter 01 test](chapter-tests/01-introduction-to-hospitals-and-their-departments-test.md) — [explained answer key](answer-keys/01-introduction-to-hospitals-and-their-departments-answer-key.md)
 - [Chapter 02 test](chapter-tests/02-role-and-responsibilities-of-a-hospital-front-office-executive-test.md) — [explained answer key](answer-keys/02-role-and-responsibilities-of-a-hospital-front-office-executive-answer-key.md)
@@ -16,11 +16,11 @@ Question counts and suggested completion times are stated in each individual tes
 - [Chapter 08 test](chapter-tests/chapter-08-test.md) — [explained answer key](answer-keys/chapter-08-answer-key.md)
 - [Chapter 09 test](chapter-tests/chapter-09-test.md) — [explained answer key](answer-keys/chapter-09-answer-key.md)
 - [Chapter 10 test](chapter-tests/chapter-10-test.md) — [explained answer key](answer-keys/chapter-10-answer-key.md)
-- [Chapter 11 test](chapter-tests/chapter-11-test.md) — [explained answer key](answer-keys/chapter-11-answer-key.md)
-- [Chapter 12 test](chapter-tests/chapter-12-test.md) — [explained answer key](answer-keys/chapter-12-answer-key.md)
-- [Chapter 13 test](chapter-tests/chapter-13-test.md) — [explained answer key](answer-keys/chapter-13-answer-key.md)
-- [Chapter 14 test](chapter-tests/chapter-14-test.md) — [explained answer key](answer-keys/chapter-14-answer-key.md)
-- [Chapter 15 test](chapter-tests/chapter-15-test.md) — [explained answer key](answer-keys/chapter-15-answer-key.md)
+- [Chapter 11 test](chapter-tests/11-patient-registration-complete-process-test.md) — [explained answer key](answer-keys/11-patient-registration-complete-process-answer-key.md)
+- [Chapter 12 test](chapter-tests/12-uhid-mrn-and-patient-identification-test.md) — [explained answer key](answer-keys/12-uhid-mrn-and-patient-identification-answer-key.md)
+- [Chapter 13 test](chapter-tests/13-opd-appointment-scheduling-test.md) — [explained answer key](answer-keys/13-opd-appointment-scheduling-answer-key.md)
+- [Chapter 14 test](chapter-tests/14-doctor-availability-and-consultation-management-test.md) — [explained answer key](answer-keys/14-doctor-availability-and-consultation-management-answer-key.md)
+- [Chapter 15 test](chapter-tests/15-ipd-admission-and-discharge-procedures-test.md) — [explained answer key](answer-keys/15-ipd-admission-and-discharge-procedures-answer-key.md)
 - [Chapter 16 test](chapter-tests/chapter-16-test.md) — [explained answer key](answer-keys/chapter-16-answer-key.md)
 - [Chapter 17 test](chapter-tests/chapter-17-test.md) — [explained answer key](answer-keys/chapter-17-answer-key.md)
 - [Chapter 18 test](chapter-tests/chapter-18-test.md) — [explained answer key](answer-keys/chapter-18-answer-key.md)
@@ -38,4 +38,6 @@ Question counts and suggested completion times are stated in each individual tes
 - [Chapter 30 test](chapter-tests/chapter-30-test.md) — [explained answer key](answer-keys/chapter-30-answer-key.md)
 - [Chapter 31 test](chapter-tests/chapter-31-test.md) — [explained answer key](answer-keys/chapter-31-answer-key.md)
 
-**Quality note:** The question sets are initial drafts. Independently review each stem, distractor, answer mapping and explanation before marking them Verified.
+## Assessment quality
+
+The tests for Chapters 11–15 were created from the corresponding expanded chapter content and independently checked against their explanations. Earlier assessments retain their existing draft/review status as recorded in the course status document. A test score does not certify clinical competence or formal qualification.
