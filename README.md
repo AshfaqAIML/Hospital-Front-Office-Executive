@@ -27,7 +27,7 @@ A beginner-friendly, interview-oriented course for entry-level hospital receptio
 
 ## Learning and assessment approach
 
-Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. Chapters 01–05 have 40 chapter-specific questions; Chapters 16–20 have expanded 10-question tests (50 questions); other chapters retain five questions each, giving 195 questions across the current assessment set. Separate answer keys include explanations. The first-batch assessments require independent review before being labelled Verified.
+Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. Chapters 01–05 have 40 chapter-specific questions; Chapters 16–20 have expanded 10-question tests (50 questions); other chapters retain five questions each, giving 195 questions across the current assessment set. Separate answer keys include explanations. Batch 01 and Batch 04 assessment sets have been checked against their chapter content; remaining draft chapters retain their existing assessment status.
 
 ## Visuals and PDFs
 

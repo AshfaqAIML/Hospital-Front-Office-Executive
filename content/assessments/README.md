@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions total; Chapters 16–20 have expanded 10-question assessments (50 questions); Chapters 06–15 and 21–31 retain five questions each (105 questions). The current assessment set contains 195 questions. The expanded Batch 01 and Batch 04 tests and answer keys require independent review before being marked Verified.
+The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions total; Chapters 16–20 have expanded 10-question assessments (50 questions); Chapters 06–15 and 21–31 retain five questions each (105 questions). The current assessment set contains 195 questions. The expanded Batch 01 and Batch 04 tests and answer keys have been checked against their respective chapter content; remaining chapter assessments retain draft status.
 
 # Chapter-End Tests
 
@@ -38,4 +38,4 @@ Question counts and suggested completion times are stated in each individual tes
 - [Chapter 30 test](chapter-tests/chapter-30-test.md) — [explained answer key](answer-keys/chapter-30-answer-key.md)
 - [Chapter 31 test](chapter-tests/chapter-31-test.md) — [explained answer key](answer-keys/chapter-31-answer-key.md)
 
-**Quality note:** The question sets are initial drafts. Independently review each stem, distractor, answer mapping and explanation before marking them Verified.
+**Quality note:** Chapters 01–05 and 16–20 have expanded assessment sets with separate explained keys. Chapters 06–15 and 21–31 retain their existing draft assessments and should be reviewed before being marked Verified.

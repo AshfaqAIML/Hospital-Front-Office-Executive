@@ -42,7 +42,7 @@ Do not equate successful publication with formal certification or learner master
 
 **Branch:** `batch-04-chapters-16-20`  
 **Range:** Chapters 16-20  
-**Status at transfer:** Expanded full manuscripts transferred from the detailed lessons developed in the conversation. Two original SVG illustrations per chapter are embedded locally. Ten-question learner tests and separate explained answer keys have been prepared. Matching PDFs are pending the repository's GitHub Actions build and visual QA.
+**Status:** Reviewed and verified; published on the feature branch, awaiting pull-request review. Expanded lesson manuscripts were transferred from the detailed lessons developed in the conversation. Eleven original SVG illustrations are embedded locally across the five chapters. Five learner tests (50 MCQs total) and five separate explained answer keys are published.
 
 | Chapter | Canonical Markdown | Assessment |
 |---|---|---|
@@ -55,6 +55,9 @@ Do not equate successful publication with formal certification or learner master
 - Complete chapter Markdown replaces the previous short draft summaries; previous short summaries were not used as substitutes.
 - Eleven original SVG files (2, 3, 2, 2 and 2 respectively) are embedded in the five chapter Markdown files. Each SVG includes a `viewBox`, `<title>` and `<desc>`.
 - Legacy `chapter-16` through `chapter-20` chapter, PDF, test and answer-key paths are replaced by heading-based filenames.
-- The PDFs must be generated from canonical Markdown by `tools/build_chapter_pdfs.py` through GitHub Actions.
-- PDF page rendering, visual review, workflow results and existence of the generated PDFs remain pending until the branch workflow completes.
+- Matching PDFs were generated from canonical Markdown by `tools/build_chapter_pdfs.py` in GitHub Actions run `50509449657` (run 21), which completed successfully.
+- All 42 rendered pages were included in the page-preview artifact and reviewed through the five contact sheets; full-size diagram-bearing pages were also inspected. Diagrams are visible and text/tables appear readable, with no clipping or missing illustrations observed.
+- PDF page counts: Chapter 16 – 8; Chapter 17 – 9; Chapter 18 – 9; Chapter 19 – 9; Chapter 20 – 7 (42 pages total).
+- Each Chapter 16–20 test has 10 MCQs with four options; each separate answer key contains 10 explanations. All 50 test/answer mappings and explanations were checked against the corresponding lesson content.
+- The five chapter manuscripts are approximately 2,425, 2,151, 2,503, 2,259 and 2,263 words respectively (excluding PDF output and navigation indexes).
 - The batch branch is not merged into `main`; pull-request review is separate.
