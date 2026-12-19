@@ -22,14 +22,21 @@
 
 - [x] Branch created from `main`: `batch-05-chapters-21-25`.
 - [x] Existing compact repository drafts and their five-question assessments inspected before transfer.
-- [x] Chapters 21–25 expanded from the detailed lessons developed in the conversation; canonical Markdown uses two-digit, chapter-heading-based filenames.
-- [x] Ten original SVG illustrations created with accessible titles and descriptions and embedded in the relevant chapter sections.
-- [x] Five learner-facing chapter tests expanded to 10 MCQs each; the original question themes were retained and chapter-specific questions added.
-- [x] Five separate answer keys created with explanations for all 50 questions.
-- [ ] GitHub Actions PDF build and page rendering pending.
-- [ ] Final content, link, SVG, assessment and PDF verification pending.
-- [ ] Pull request review and merge pending; do not merge automatically.
-- **Current state:** Markdown, SVG and assessment transfer drafted on the batch branch. Do not label the batch Verified until PDF and repository QA are complete.
+- [x] Five detailed chapter manuscripts transferred to descriptive canonical Markdown filenames.
+- [x] Ten original SVG illustrations created with `viewBox`, `<title>` and `<desc>`, and embedded beside the relevant chapter explanations.
+- [x] Five learner-facing chapter tests contain 10 MCQs each, with four options per question.
+- [x] Five separate answer keys contain explanations for all 50 assessment questions.
+- [x] Chapter indexes, subject index, assessment index, image index and root README updated.
+- [x] Superseded `chapter-21` through `chapter-25` Markdown, PDF, test and answer-key paths removed.
+- [x] GitHub Actions PDF build and page rendering completed successfully in run [50510015070](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510015070).
+- [x] Five PDFs generated and committed beside the canonical Markdown sources.
+- [x] PDF preview artifact inspected: 37 rendered pages across Chapters 21–25. All five contact sheets and representative chapter pages were reviewed; diagrams are visible and no clipping was observed in the inspected pages.
+- [x] Assessment structure checked: 10 questions, 40 options and 10 explained answer-key entries for each chapter.
+- [x] Chapter files checked for lesson sections, embedded image references, practical exercises, interview questions and chapter resources.
+- [x] Relative chapter, assessment and SVG navigation checked in the updated indexes.
+- [ ] Pull request review and merge are pending; this branch has not been merged into `main`.
+- **Publication state:** Published on the feature branch; reviewed and PDF-rendered. Main-branch publication is pending PR review. Visual inspection used the workflow's 85-dpi page previews; this is a practical layout check, not print-proof certification.
+
 
 ## Build and publication
 
