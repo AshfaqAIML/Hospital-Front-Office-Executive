@@ -24,3 +24,14 @@ Original, editable SVG visuals embedded by relative path in course chapters.
 | `05-patient-information-protection.svg` | Chapter 05 – information protection |
 
 Keep diagrams local. When a diagram changes, rebuild and visually inspect every affected PDF.
+
+| `21-enquiry-complaint-incident-workflow.svg` | Chapter 21 – enquiry and complaint handling |
+| `21-emergency-escalation.svg` | Chapter 21 – emergency escalation |
+| `22-opd-ipd-billing-components.svg` | Chapter 22 – OPD and IPD billing components |
+| `22-billing-settlement-workflow.svg` | Chapter 22 – billing and settlement workflow |
+| `23-payment-method-verification.svg` | Chapter 23 – cash, card and UPI verification |
+| `23-daily-cash-reconciliation.svg` | Chapter 23 – daily cash reconciliation |
+| `24-cashless-reimbursement-pathways.svg` | Chapter 24 – cashless and reimbursement pathways |
+| `24-preauthorisation-workflow.svg` | Chapter 24 – pre-authorisation and final claim |
+| `25-hmis-modules-map.svg` | Chapter 25 – HMS/HMIS modules |
+| `25-hmis-registration-workflow.svg` | Chapter 25 – patient registration workflow |
