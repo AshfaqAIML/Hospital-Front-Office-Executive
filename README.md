@@ -27,7 +27,7 @@ A beginner-friendly, interview-oriented course for entry-level hospital receptio
 
 ## Learning and assessment approach
 
-Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. Thirty-one chapter tests contain five multiple-choice questions each; separate answer keys include explanations. These assessment files are initial drafts and require independent review before being labelled verified.
+Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. The first five expanded chapters have 40 chapter-specific multiple-choice questions in total; chapters 06–31 retain five questions each, giving 170 questions across the current assessment set. Separate answer keys include explanations. The first-batch assessments require independent review before being labelled Verified.
 
 ## Visuals and PDFs
 
@@ -39,4 +39,4 @@ All patient names, identifiers, schedules and charges in examples are fictional.
 
 ## Content status
 
-The first repository import is an editorial draft. Several chapters are condensed versions of longer lessons taught in the conversation. Consult `progress/COURSE-STATUS.md` for the remaining content expansion, question-bank audit and PDF visual-review work.
+Batch 01 expands chapters 01–05 from the detailed lessons taught in the conversation, with chapter-heading-based filenames and original local SVG illustrations. Chapters 06–31 remain at their previously imported draft level. Consult `progress/COURSE-STATUS.md` for the exact batch status, assessment audit and PDF visual-review work.

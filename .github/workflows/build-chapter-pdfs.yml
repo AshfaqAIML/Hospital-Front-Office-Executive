@@ -2,7 +2,7 @@ name: Build illustrated hospital course PDFs
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'batch-*']
     paths:
       - "content/chapters/*.md"
       - "content/chapters/images/**"
@@ -10,12 +10,18 @@ on:
       - "tools/requirements-pdf.txt"
       - ".github/workflows/build-chapter-pdfs.yml"
   workflow_dispatch:
+    inputs:
+      chapter_paths:
+        description: "Optional newline-separated repository-relative Markdown paths to build (leave blank to build all chapters)."
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
 
 concurrency:
-  group: hospital-course-pdfs
+  group: hospital-course-pdfs-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -35,16 +41,95 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r tools/requirements-pdf.txt
       - name: Build chapter PDFs
-        run: python tools/build_chapter_pdfs.py
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          MANUAL_CHAPTER_PATHS: ${{ inputs.chapter_paths }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            changed_md="$(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- content/chapters | grep -E '^content/chapters/(chapter-[0-9][0-9]|[0-9][0-9]-.+)[.]md$' || true)"
+            if [ -n "$changed_md" ]; then
+              export CHAPTERS_TO_BUILD="$changed_md"
+              {
+                echo "CHAPTERS_TO_BUILD<<EOF"
+                printf '%s\n' "$changed_md"
+                echo "EOF"
+              } >> "$GITHUB_ENV"
+            else
+              export CHAPTERS_TO_BUILD="__NO_CHAPTERS__"
+              echo "CHAPTERS_TO_BUILD=__NO_CHAPTERS__" >> "$GITHUB_ENV"
+            fi
+          else
+            if [ -n "$MANUAL_CHAPTER_PATHS" ]; then
+              selected_md="$MANUAL_CHAPTER_PATHS"
+            else
+              selected_md="$(find content/chapters -maxdepth 1 -type f -name '*.md' -printf '%p\n' | grep -E '^content/chapters/(chapter-[0-9][0-9]|[0-9][0-9]-.+)[.]md$' || true)"
+            fi
+            export CHAPTERS_TO_BUILD="$selected_md"
+            {
+              echo "CHAPTERS_TO_BUILD<<EOF"
+              printf '%s\n' "$selected_md"
+              echo "EOF"
+            } >> "$GITHUB_ENV"
+          fi
+          echo "Chapter sources selected for PDF build:"
+          printf '%s\n' "$CHAPTERS_TO_BUILD"
+          python tools/build_chapter_pdfs.py
+      - name: Render selected chapter PDF pages for QA
+        if: env.CHAPTERS_TO_BUILD != '' && env.CHAPTERS_TO_BUILD != '__NO_CHAPTERS__'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          mkdir -p pdf-qa/pages pdf-qa/contact-sheets
+          while IFS= read -r markdown; do
+            [ -n "$markdown" ] || continue
+            pdf="${markdown%.md}.pdf"
+            [ -f "$pdf" ] || continue
+            base="$(basename "$pdf" .pdf)"
+            mkdir -p "pdf-qa/pages/$base"
+            pdftoppm -jpeg -jpegopt quality=78 -r 85 "$pdf" "pdf-qa/pages/$base/page"
+          done <<< "$CHAPTERS_TO_BUILD"
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+          root = Path("pdf-qa")
+          for folder in sorted((root / "pages").iterdir()):
+              if not folder.is_dir():
+                  continue
+              pages = sorted(folder.glob("page-*.jpg"), key=lambda p: int(p.stem.rsplit("-", 1)[-1]))
+              thumb_w, thumb_h = 260, 368
+              gap, label_h, cols = 14, 30, 3
+              rows = (len(pages) + cols - 1) // cols
+              sheet = Image.new("RGB", (cols * (thumb_w + gap) + gap, 58 + rows * (thumb_h + label_h + gap)), "#f4f6f9")
+              draw = ImageDraw.Draw(sheet)
+              draw.text((gap, 18), folder.name, fill="#17324d")
+              for i, page in enumerate(pages):
+                  img = Image.open(page).convert("RGB")
+                  img.thumbnail((thumb_w, thumb_h))
+                  x = gap + (i % cols) * (thumb_w + gap)
+                  y = 58 + (i // cols) * (thumb_h + label_h + gap)
+                  sheet.paste(img, (x, y))
+                  page_no = int(page.stem.rsplit("-", 1)[-1])
+                  draw.text((x, y + thumb_h + 5), f"Page {page_no}", fill="#34495e")
+              sheet.save(root / "contact-sheets" / f"{folder.name}.jpg", quality=86, optimize=True)
+              print(f"Rendered {len(pages)} pages for {folder.name}")
+          PY
+      - name: Upload temporary PDF page previews
+        if: env.CHAPTERS_TO_BUILD != '' && env.CHAPTERS_TO_BUILD != '__NO_CHAPTERS__'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdf-page-previews-${{ github.run_number }}
+          path: pdf-qa/
+          retention-days: 3
       - name: Publish generated PDFs beside Markdown sources
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          find content/chapters -maxdepth 1 -type f -name "chapter-*.pdf" -print0 | xargs -0 -r git add --
+          find content/chapters -maxdepth 1 -type f -name "*.pdf" -print0 | xargs -0 -r git add --
           if git diff --cached --quiet; then
             echo "No PDF changes to publish."
           else
             git commit -m "chore(course): publish illustrated chapter PDFs"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            git fetch origin "$GITHUB_REF_NAME"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi

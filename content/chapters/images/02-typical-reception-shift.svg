@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Typical hospital reception shift</title>
+<desc id="desc">Three phases of a hospital receptionist shift: preparation and handover, patient service and coordination during the shift, and end-of-shift reporting, security and handover.</desc>
+<rect width="1200" height="620" fill="#f7f9fc"/>
+<text x="600" y="52" font-family="Arial" font-size="31" font-weight="700" fill="#17324d" text-anchor="middle">A typical hospital reception shift</text>
+<g font-family="Arial">
+<rect x="55" y="105" width="330" height="390" rx="20" fill="#e5eef9" stroke="#4779b5" stroke-width="3"/>
+<rect x="435" y="105" width="330" height="390" rx="20" fill="#e1f2ea" stroke="#2d8a68" stroke-width="3"/>
+<rect x="815" y="105" width="330" height="390" rx="20" fill="#fff1df" stroke="#c48737" stroke-width="3"/>
+<text x="220" y="155" font-size="25" font-weight="700" fill="#204a79" text-anchor="middle">BEFORE THE SHIFT</text>
+<text x="220" y="195" font-size="17" fill="#315e8c" text-anchor="middle">Prepare and receive handover</text>
+<g font-size="18" fill="#183047"><text x="95" y="255">• Arrive on time</text><text x="95" y="300">• Check workstation</text><text x="95" y="345">• Log in securely</text><text x="95" y="390">• Review schedules</text><text x="95" y="435">• Check pending tasks</text></g>
+<text x="600" y="155" font-size="25" font-weight="700" fill="#14553e" text-anchor="middle">DURING THE SHIFT</text>
+<text x="600" y="195" font-size="17" fill="#25634d" text-anchor="middle">Serve and coordinate</text>
+<g font-size="18" fill="#183047"><text x="475" y="255">• Welcome patients</text><text x="475" y="300">• Register and book</text><text x="475" y="345">• Answer calls</text><text x="475" y="390">• Give directions</text><text x="475" y="435">• Coordinate and escalate</text></g>
+<text x="980" y="155" font-size="25" font-weight="700" fill="#875419" text-anchor="middle">END OF THE SHIFT</text>
+<text x="980" y="195" font-size="17" fill="#805d32" text-anchor="middle">Report and secure</text>
+<g font-size="18" fill="#183047"><text x="855" y="255">• Complete entries</text><text x="855" y="300">• Note unresolved work</text><text x="855" y="345">• Handover pending tasks</text><text x="855" y="390">• Secure paper records</text><text x="855" y="435">• Log out safely</text></g>
+</g>
+<path d="M385 300 H425 M417 292 L427 300 L417 308 M765 300 H805 M797 292 L807 300 L797 308" fill="none" stroke="#63788c" stroke-width="4" stroke-linecap="round"/>
+<text x="600" y="555" font-family="Arial" font-size="16" fill="#526579" text-anchor="middle">Follow the actual roster, local procedures and assigned shift responsibilities.</text>
+</svg>

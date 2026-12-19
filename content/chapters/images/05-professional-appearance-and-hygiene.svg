@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="title desc">
+<title id="title">Professional appearance and hygiene at hospital reception</title><desc id="desc">A checklist for neat clothing, hygiene, clean hands, identification badge, appropriate posture and attentive body language.</desc>
+<rect width="1200" height="490" fill="#f7f9fc"/><text x="600" y="52" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Professional appearance and personal hygiene</text>
+<rect x="80" y="100" width="1040" height="310" rx="22" fill="#ffffff" stroke="#c9d4df" stroke-width="2"/>
+<g font-family="Arial" font-size="21" fill="#183047">
+<circle cx="165" cy="170" r="18" fill="#dff3eb" stroke="#2d8a68" stroke-width="2"/><path d="M156 170 l7 7 13 -16" fill="none" stroke="#2d8a68" stroke-width="4"/><text x="205" y="178">Clean, neat and workplace-approved clothing</text>
+<circle cx="165" cy="235" r="18" fill="#dff3eb" stroke="#2d8a68" stroke-width="2"/><path d="M156 235 l7 7 13 -16" fill="none" stroke="#2d8a68" stroke-width="4"/><text x="205" y="243">Clean hands and appropriate hand hygiene</text>
+<circle cx="165" cy="300" r="18" fill="#dff3eb" stroke="#2d8a68" stroke-width="2"/><path d="M156 300 l7 7 13 -16" fill="none" stroke="#2d8a68" stroke-width="4"/><text x="205" y="308">Hospital identification badge visible</text>
+<circle cx="685" cy="170" r="18" fill="#dff3eb" stroke="#2d8a68" stroke-width="2"/><path d="M676 170 l7 7 13 -16" fill="none" stroke="#2d8a68" stroke-width="4"/><text x="725" y="178">Neat hair and clean, suitable footwear</text>
+<circle cx="685" cy="235" r="18" fill="#dff3eb" stroke="#2d8a68" stroke-width="2"/><path d="M676 235 l7 7 13 -16" fill="none" stroke="#2d8a68" stroke-width="4"/><text x="725" y="243">Attentive posture and polite gestures</text>
+<circle cx="685" cy="300" r="18" fill="#dff3eb" stroke="#2d8a68" stroke-width="2"/><path d="M676 300 l7 7 13 -16" fill="none" stroke="#2d8a68" stroke-width="4"/><text x="725" y="308">Calm, approachable expression</text>
+</g>
+<text x="600" y="455" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">Always follow the hospital dress code and workplace health requirements.</text>
+</svg>

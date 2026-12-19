@@ -7,7 +7,7 @@ from reportlab.lib import colors
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image as RLImage, KeepTogether
 from reportlab.lib.units import mm
 from xml.sax.saxutils import escape
-import re, io, cairosvg
+import re, io, cairosvg, os
 root=Path(__file__).resolve().parents[1]
 source=root/'content/chapters'
 tmp=Path(mkdtemp(prefix='hospital-course-svg-'))
@@ -86,16 +86,28 @@ def render_md(md, md_path):
         story.append(Paragraph(inline(' '.join(para)),styles['BodyX']))
     return story
 
-files=sorted([p for p in source.glob('chapter-*.md') if re.match(r'^chapter-\d{2}\.md$',p.name)])
+candidate_pattern = re.compile(r"(?:chapter-[0-9]{2}|[0-9]{2}-.+)[.]md")
+candidates = sorted(p for p in source.glob("*.md") if candidate_pattern.fullmatch(p.name))
+
+selection_is_set = "CHAPTERS_TO_BUILD" in os.environ
+selected_paths = {item.strip() for item in os.environ.get("CHAPTERS_TO_BUILD", "").splitlines() if item.strip()}
+if selection_is_set:
+    files = [p for p in candidates if p.relative_to(root).as_posix() in selected_paths]
+else:
+    files = candidates
+
+def pdf_path_for(markdown_path):
+    return markdown_path.with_suffix('.pdf')
+
 for p in files:
-    n=int(p.stem.split('-',1)[1]); pdf=source/f'chapter-{n:02d}.pdf'
-    md=p.read_text(encoding='utf-8'); story=render_md(md,p)
-    doc=SimpleDocTemplate(str(pdf),pagesize=A4,rightMargin=19*mm,leftMargin=19*mm,topMargin=17*mm,bottomMargin=17*mm,title=p.stem,author='Hospital Front Office Executive Training Course')
-    def footer(canvas,doc):
+    pdf = pdf_path_for(p)
+    md = p.read_text(encoding='utf-8'); story = render_md(md, p)
+    doc = SimpleDocTemplate(str(pdf), pagesize=A4, rightMargin=19*mm, leftMargin=19*mm, topMargin=17*mm, bottomMargin=17*mm, title=p.stem, author='Hospital Front Office Executive Training Course')
+    def footer(canvas, doc):
         canvas.saveState(); canvas.setFont('Helvetica',8); canvas.setFillColor(colors.HexColor('#667085'))
         canvas.drawString(19*mm,10*mm,'Hospital Front Office Executive | Interview Preparation')
         canvas.drawRightString(A4[0]-19*mm,10*mm,f'Page {doc.page}')
         canvas.restoreState()
     doc.build(story,onFirstPage=footer,onLaterPages=footer)
-print('Generated',len(files),'PDFs. Total bytes',sum((source/f'chapter-{int(p.stem.split("-",1)[1]):02d}.pdf').stat().st_size for p in files))
+print('Generated',len(files),'PDFs. Total bytes',sum(pdf_path_for(p).stat().st_size for p in files))
 shutil.rmtree(tmp, ignore_errors=True)
