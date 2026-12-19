@@ -86,9 +86,13 @@ def render_md(md, md_path):
         story.append(Paragraph(inline(' '.join(para)),styles['BodyX']))
     return story
 
-files=sorted([p for p in source.glob('chapter-*.md') if re.match(r'^chapter-\d{2}\.md$',p.name)])
+files=sorted([
+    p for p in source.glob('*.md')
+    if p.name != 'README.md'
+    and (re.fullmatch(r'chapter-\\d{2}\\.md', p.name) or re.fullmatch(r'\\d{2}-[a-z0-9-]+\\.md', p.name))
+])
 for p in files:
-    n=int(p.stem.split('-',1)[1]); pdf=source/f'chapter-{n:02d}.pdf'
+    pdf=p.with_suffix('.pdf')
     md=p.read_text(encoding='utf-8'); story=render_md(md,p)
     doc=SimpleDocTemplate(str(pdf),pagesize=A4,rightMargin=19*mm,leftMargin=19*mm,topMargin=17*mm,bottomMargin=17*mm,title=p.stem,author='Hospital Front Office Executive Training Course')
     def footer(canvas,doc):
@@ -97,5 +101,5 @@ for p in files:
         canvas.drawRightString(A4[0]-19*mm,10*mm,f'Page {doc.page}')
         canvas.restoreState()
     doc.build(story,onFirstPage=footer,onLaterPages=footer)
-print('Generated',len(files),'PDFs. Total bytes',sum((source/f'chapter-{int(p.stem.split("-",1)[1]):02d}.pdf').stat().st_size for p in files))
+print('Generated',len(files),'PDFs. Total bytes',sum(p.with_suffix('.pdf').stat().st_size for p in files))
 shutil.rmtree(tmp, ignore_errors=True)
