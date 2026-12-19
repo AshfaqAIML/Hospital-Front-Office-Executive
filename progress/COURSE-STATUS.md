@@ -21,18 +21,35 @@
 
 ## Batch 03 – Chapters 11–15
 
+**Branch:** `batch-03-chapters-11-15`  
+**Status:** Verified on the batch branch; pull request review pending.
+
 - [x] Full expanded manuscripts transferred from the detailed lessons developed in the conversation.
 - [x] Title-based Markdown filenames created for all five chapters.
-- [x] Sixteen original SVG illustrations embedded in the five Markdown manuscripts.
+- [x] Sixteen original SVG diagrams embedded in the corresponding Markdown manuscripts (4 + 3 + 3 + 3 + 3).
+- [x] Matching PDFs generated from the Markdown sources and committed beside them.
+- [x] All five PDFs rendered and visually inspected: 48 pages total (Chapters 11–15: 9, 8, 10, 10 and 11 pages).
+- [x] SVG illustrations visible in the corresponding PDF pages; no missing-image placeholders observed.
 - [x] Ten-question learner-facing test created for each chapter (50 questions total).
 - [x] Separate teacher answer key with explanations created for each chapter.
 - [x] Chapter, subject, assessment and image indexes updated.
-- [ ] Matching PDFs and all 47 rendered pages must be generated and checked on the remote branch before the batch is marked Verified.
-- [ ] Pull request review and merge are pending; this batch must not be merged automatically.
+- [x] Old generic Chapter 11–15 Markdown, PDF, test and answer-key paths removed on the batch branch.
+- [x] GitHub Actions PDF generation and preview rendering completed successfully. Workflow runs: [50510236719](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510236719) and [50510452482](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510452482).
+- [x] Final Chapter 13 duplicate diagram reference removed and its PDF rebuilt and re-inspected.
+- [ ] Pull request review and merge remain pending. Do not merge automatically.
+
+### Manuscript lengths
+
+| Chapter | Title | Approx. words |
+|---:|---|---:|
+| 11 | Patient Registration: Complete Process | 3,069 |
+| 12 | UHID, MRN and Patient Identification | 2,569 |
+| 13 | OPD Appointment Scheduling | 2,898 |
+| 14 | Doctor Availability and Consultation Management | 2,703 |
+| 15 | IPD Admission and Discharge Procedures | 3,133 |
 
 ## Build and publication
 
-- Batch 03 branch: `batch-03-chapters-11-15`.
 - PDF builder: `tools/build_chapter_pdfs.py`.
 - Dependencies: `tools/requirements-pdf.txt`.
 - Workflow: `.github/workflows/build-chapter-pdfs.yml`.
@@ -47,4 +64,4 @@
 - **Verified:** content, safety boundaries, answer keys, links and rendered output have been checked as applicable.
 - **Published:** confirmed on the remote branch.
 
-Do not equate successful publication with formal certification or learner mastery. Only report Batch 03 as Verified after the remote Markdown, assessments, PDFs, images and links are checked. No merge into `main` is authorised by this batch task.
+Do not equate successful publication with formal certification or learner mastery. Batch 03 is verified and published on its dedicated branch, but it remains subject to pull request review. No merge into `main` is authorised by this batch task.
