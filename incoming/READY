@@ -1,6 +1,0 @@
-Archive format: Base64-encoded XZ-compressed tar.
-Segments: incoming/source.b64.00, 00a, 01, 02, 03, 04, 05.
-Base64 length: 56556 characters.
-Source archive SHA-256: b5b18ecefab30ed26fd11b4ebb31086c9754db198c31bbf2cd73bf3772cb3680.
-
-Retry: exclude the separate PDF workflow file from this Actions push; add it through the repository file API after course publication.
