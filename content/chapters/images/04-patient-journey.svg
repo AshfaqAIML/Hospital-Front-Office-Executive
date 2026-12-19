@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Patient journey through a hospital</title><desc id="desc">A patient journey from arrival and enquiry through registration, consultation, further services and departure. Branches are possible depending on clinical requirements.</desc>
+<rect width="1200" height="520" fill="#f7f9fc"/><text x="600" y="50" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Patient journey: administrative touchpoints</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="155" width="160" height="125" rx="15" fill="#e5eef9" stroke="#4779b5" stroke-width="2"/><text x="120" y="200" font-size="22" font-weight="700" fill="#204a79">Arrival</text><text x="120" y="235" font-size="16" fill="#315e8c">Enquiry</text>
+<path d="M200 217 H225" stroke="#63788c" stroke-width="3"/><path d="M217 209 L227 217 L217 225" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="230" y="155" width="170" height="125" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="315" y="200" font-size="22" font-weight="700" fill="#14553e">Registration</text><text x="315" y="235" font-size="16" fill="#25634d">Verify or create record</text>
+<path d="M400 217 H425" stroke="#63788c" stroke-width="3"/><path d="M417 209 L427 217 L417 225" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="430" y="155" width="170" height="125" rx="15" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="515" y="200" font-size="22" font-weight="700" fill="#875419">Appointment</text><text x="515" y="235" font-size="16" fill="#805d32">Token or routing</text>
+<path d="M600 217 H625" stroke="#63788c" stroke-width="3"/><path d="M617 209 L627 217 L617 225" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="630" y="155" width="170" height="125" rx="15" fill="#e8eff9" stroke="#6f88ac" stroke-width="2"/><text x="715" y="200" font-size="22" font-weight="700" fill="#375477">Consultation</text><text x="715" y="235" font-size="16" fill="#4c6686">Clinical assessment</text>
+<path d="M800 217 H825" stroke="#63788c" stroke-width="3"/><path d="M817 209 L827 217 L817 225" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="830" y="155" width="160" height="125" rx="15" fill="#f2eafa" stroke="#9271b6" stroke-width="2"/><text x="910" y="200" font-size="22" font-weight="700" fill="#624581">Further care</text><text x="910" y="235" font-size="16" fill="#71578d">Tests / medicine</text>
+<path d="M990 217 H1015" stroke="#63788c" stroke-width="3"/><path d="M1007 209 L1017 217 L1007 225" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="1020" y="155" width="145" height="125" rx="15" fill="#e9f1f4" stroke="#618997" stroke-width="2"/><text x="1092" y="200" font-size="22" font-weight="700" fill="#315c68">Departure</text><text x="1092" y="235" font-size="16" fill="#426b75">Follow-up</text>
+</g>
+<rect x="180" y="355" width="840" height="72" rx="14" fill="#fff" stroke="#c9d4df" stroke-width="2"/><text x="600" y="385" font-family="Arial" font-size="18" font-weight="700" fill="#17324d" text-anchor="middle">Possible routes vary by patient need</text><text x="600" y="410" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">OPD, diagnostics, IPD admission or Emergency care where clinically required</text>
+<text x="600" y="475" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">Front-office staff guide administrative steps; clinicians make care decisions.</text>
+</svg>

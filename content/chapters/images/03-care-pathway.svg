@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative patient care pathway</title><desc id="desc">Patient arrival leads to clinical assessment. Depending on the clinical decision, the patient may follow an outpatient route or urgent emergency route, with admission or intensive care when required.</desc>
+<rect width="1200" height="590" fill="#f7f9fc"/><text x="600" y="52" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Illustrative patient-care pathway</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="400" y="90" width="400" height="65" rx="15" fill="#17324d"/><text x="600" y="130" fill="#ffffff" font-size="22" font-weight="700">Patient arrives</text>
+<path d="M600 155 V185" stroke="#64788c" stroke-width="4"/><path d="M591 176 L600 188 L609 176" fill="none" stroke="#64788c" stroke-width="4"/>
+<rect x="400" y="190" width="400" height="65" rx="15" fill="#e6effa" stroke="#4779b5" stroke-width="2"/><text x="600" y="230" fill="#204a79" font-size="22" font-weight="700">Clinical assessment</text>
+<path d="M600 255 V280 H295 V315 M600 280 H905 V315" fill="none" stroke="#64788c" stroke-width="4"/>
+<rect x="65" y="315" width="460" height="80" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="295" y="350" fill="#14553e" font-size="23" font-weight="700">Routine consultation pathway</text><text x="295" y="378" fill="#25634d" font-size="16">OPD and further services as advised</text>
+<rect x="675" y="315" width="460" height="80" rx="15" fill="#fce9e9" stroke="#c66a6a" stroke-width="2"/><text x="905" y="350" fill="#873c3c" font-size="23" font-weight="700">Urgent care pathway</text><text x="905" y="378" fill="#824d4d" font-size="16">Emergency team assesses and treats</text>
+<path d="M295 395 V435 H600 M905 395 V435 H600 V455" fill="none" stroke="#64788c" stroke-width="4"/>
+<rect x="400" y="455" width="400" height="75" rx="15" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="600" y="485" fill="#875419" font-size="21" font-weight="700">Further care if required</text><text x="600" y="512" fill="#805d32" font-size="16">IPD or ICU only by clinical decision</text>
+</g>
+<text x="600" y="565" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">This is illustrative only. Clinical staff determine the patient's actual route.</text>
+</svg>

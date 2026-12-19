@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Hospital department map</title>
+<desc id="desc">A hospital at the top branches into clinical departments and non-clinical support departments, with examples in each group.</desc>
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<rect x="360" y="34" width="480" height="92" rx="20" fill="#17324d"/>
+<text x="600" y="74" fill="#ffffff" font-size="31" font-family="Arial" font-weight="700" text-anchor="middle">HOSPITAL</text>
+<text x="600" y="104" fill="#d8e6f2" font-size="17" font-family="Arial" text-anchor="middle">Coordinated healthcare services</text>
+<path d="M600 126 V160 H300 V192 M600 160 H900 V192" fill="none" stroke="#60758a" stroke-width="5" stroke-linecap="round"/>
+<rect x="65" y="192" width="470" height="80" rx="16" fill="#dff3eb" stroke="#2d8a68" stroke-width="3"/>
+<text x="300" y="226" fill="#14553e" font-size="26" font-family="Arial" font-weight="700" text-anchor="middle">CLINICAL DEPARTMENTS</text>
+<text x="300" y="252" fill="#25634d" font-size="16" font-family="Arial" text-anchor="middle">Direct care and diagnostic services</text>
+<rect x="665" y="192" width="470" height="80" rx="16" fill="#e6effa" stroke="#4779b5" stroke-width="3"/>
+<text x="900" y="226" fill="#204a79" font-size="26" font-family="Arial" font-weight="700" text-anchor="middle">NON-CLINICAL SUPPORT</text>
+<text x="900" y="252" fill="#315e8c" font-size="16" font-family="Arial" text-anchor="middle">Administrative and operational services</text>
+<g font-family="Arial" fill="#183047">
+<rect x="70" y="310" width="215" height="76" rx="12" fill="#ffffff" stroke="#78b99e" stroke-width="2"/><text x="177" y="341" font-size="20" font-weight="700" text-anchor="middle">OPD / IPD</text><text x="177" y="367" font-size="15" text-anchor="middle">Outpatient / inpatient</text>
+<rect x="315" y="310" width="215" height="76" rx="12" fill="#ffffff" stroke="#78b99e" stroke-width="2"/><text x="422" y="341" font-size="20" font-weight="700" text-anchor="middle">Emergency / ICU</text><text x="422" y="367" font-size="15" text-anchor="middle">Urgent and intensive care</text>
+<rect x="70" y="405" width="215" height="76" rx="12" fill="#ffffff" stroke="#78b99e" stroke-width="2"/><text x="177" y="436" font-size="20" font-weight="700" text-anchor="middle">Laboratory</text><text x="177" y="462" font-size="15" text-anchor="middle">Sample testing</text>
+<rect x="315" y="405" width="215" height="76" rx="12" fill="#ffffff" stroke="#78b99e" stroke-width="2"/><text x="422" y="436" font-size="20" font-weight="700" text-anchor="middle">Radiology</text><text x="422" y="462" font-size="15" text-anchor="middle">X-ray, CT, MRI, ultrasound</text>
+<rect x="70" y="500" width="460" height="76" rx="12" fill="#ffffff" stroke="#78b99e" stroke-width="2"/><text x="300" y="531" font-size="20" font-weight="700" text-anchor="middle">Medical specialities and pharmacy</text><text x="300" y="557" font-size="15" text-anchor="middle">Cardiology, orthopaedics, dermatology, medicines</text>
+<rect x="670" y="310" width="215" height="76" rx="12" fill="#ffffff" stroke="#89a9d1" stroke-width="2"/><text x="777" y="341" font-size="20" font-weight="700" text-anchor="middle">Reception</text><text x="777" y="367" font-size="15" text-anchor="middle">Enquiries and guidance</text>
+<rect x="915" y="310" width="215" height="76" rx="12" fill="#ffffff" stroke="#89a9d1" stroke-width="2"/><text x="1022" y="341" font-size="20" font-weight="700" text-anchor="middle">Billing / Accounts</text><text x="1022" y="367" font-size="15" text-anchor="middle">Charges and payments</text>
+<rect x="670" y="405" width="215" height="76" rx="12" fill="#ffffff" stroke="#89a9d1" stroke-width="2"/><text x="777" y="436" font-size="20" font-weight="700" text-anchor="middle">MRD / IT</text><text x="777" y="462" font-size="15" text-anchor="middle">Records and systems</text>
+<rect x="915" y="405" width="215" height="76" rx="12" fill="#ffffff" stroke="#89a9d1" stroke-width="2"/><text x="1022" y="436" font-size="20" font-weight="700" text-anchor="middle">HR / Admin</text><text x="1022" y="462" font-size="15" text-anchor="middle">People and operations</text>
+<rect x="670" y="500" width="460" height="76" rx="12" fill="#ffffff" stroke="#89a9d1" stroke-width="2"/><text x="900" y="531" font-size="20" font-weight="700" text-anchor="middle">Security, housekeeping and maintenance</text><text x="900" y="557" font-size="15" text-anchor="middle">Safe and functional hospital environment</text>
+</g>
+<text x="600" y="680" fill="#526579" font-size="17" font-family="Arial" text-anchor="middle">Departments work together; clinical decisions remain with authorised professionals.</text>
+<text x="600" y="720" fill="#738397" font-size="13" font-family="Arial" text-anchor="middle">Original educational diagram | Hospital Front Office Executive</text>
+</svg>

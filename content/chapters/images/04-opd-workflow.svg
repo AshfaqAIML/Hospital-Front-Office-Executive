@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Outpatient department workflow</title><desc id="desc">An OPD process from arrival and new or returning patient lookup through registration, appointment or token, consultation, further services and departure.</desc>
+<rect width="1200" height="440" fill="#f7f9fc"/><text x="600" y="50" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Typical OPD workflow</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="55" y="125" width="210" height="125" rx="15" fill="#e5eef9" stroke="#4779b5" stroke-width="2"/><text x="160" y="172" font-size="22" font-weight="700" fill="#204a79">Arrival</text><text x="160" y="205" font-size="16" fill="#315e8c">Identify service requested</text>
+<path d="M265 187 H300" stroke="#63788c" stroke-width="3"/><path d="M292 179 L302 187 L292 195" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="305" y="125" width="210" height="125" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="410" y="172" font-size="22" font-weight="700" fill="#14553e">Record check</text><text x="410" y="205" font-size="16" fill="#25634d">New or returning</text>
+<path d="M515 187 H550" stroke="#63788c" stroke-width="3"/><path d="M542 179 L552 187 L542 195" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="555" y="125" width="210" height="125" rx="15" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="660" y="172" font-size="22" font-weight="700" fill="#875419">Registration</text><text x="660" y="205" font-size="16" fill="#805d32">Verify and enter details</text>
+<path d="M765 187 H800" stroke="#63788c" stroke-width="3"/><path d="M792 179 L802 187 L792 195" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="805" y="125" width="150" height="125" rx="15" fill="#f2eafa" stroke="#9271b6" stroke-width="2"/><text x="880" y="172" font-size="22" font-weight="700" fill="#624581">Token</text><text x="880" y="205" font-size="16" fill="#71578d">If required</text>
+<path d="M955 187 H990" stroke="#63788c" stroke-width="3"/><path d="M982 179 L992 187 L982 195" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="995" y="125" width="155" height="125" rx="15" fill="#e9f1f4" stroke="#618997" stroke-width="2"/><text x="1072" y="172" font-size="22" font-weight="700" fill="#315c68">Consultation</text><text x="1072" y="205" font-size="16" fill="#426b75">Clinical review</text>
+</g>
+<text x="600" y="325" font-family="Arial" font-size="17" fill="#526579" text-anchor="middle">Further services may include tests, pharmacy, follow-up or an authorised admission recommendation.</text>
+<text x="600" y="355" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">Actual steps and sequence depend on hospital policy and the patient's needs.</text>
+</svg>

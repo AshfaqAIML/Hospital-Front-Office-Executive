@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Professional hospital telephone handling</title>
+<desc id="desc">A seven-step process shows how to answer, greet, identify, listen, verify, transfer or respond, and close a hospital enquiry call.</desc>
+<rect width="1200" height="430" fill="#f7f9fc"/>
+<text x="600" y="52" font-family="Arial" font-size="29" font-weight="700" fill="#17324d" text-anchor="middle">Telephone enquiry process</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="35" y="125" width="145" height="130" rx="15" fill="#e5eef9" stroke="#4779b5" stroke-width="2"/><text x="107" y="170" font-size="20" font-weight="700" fill="#204a79">1. Answer</text><text x="107" y="204" font-size="15" fill="#315e8c">Promptly, per policy</text>
+<path d="M180 190 H205" stroke="#63788c" stroke-width="3"/><path d="M197 182 L207 190 L197 198" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="210" y="125" width="145" height="130" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="282" y="170" font-size="20" font-weight="700" fill="#14553e">2. Greet</text><text x="282" y="204" font-size="15" fill="#25634d">Identify reception</text>
+<path d="M355 190 H380" stroke="#63788c" stroke-width="3"/><path d="M372 182 L382 190 L372 198" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="385" y="125" width="145" height="130" rx="15" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="457" y="170" font-size="20" font-weight="700" fill="#875419">3. Listen</text><text x="457" y="204" font-size="15" fill="#805d32">Understand request</text>
+<path d="M530 190 H555" stroke="#63788c" stroke-width="3"/><path d="M547 182 L557 190 L547 198" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="560" y="125" width="145" height="130" rx="15" fill="#eef0f7" stroke="#7988aa" stroke-width="2"/><text x="632" y="170" font-size="20" font-weight="700" fill="#3e4b70">4. Verify</text><text x="632" y="204" font-size="15" fill="#4e5874">Check information</text>
+<path d="M705 190 H730" stroke="#63788c" stroke-width="3"/><path d="M722 182 L732 190 L722 198" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="735" y="125" width="145" height="130" rx="15" fill="#fce9e9" stroke="#c66a6a" stroke-width="2"/><text x="807" y="170" font-size="20" font-weight="700" fill="#873c3c">5. Respond</text><text x="807" y="204" font-size="15" fill="#824d4d">Or transfer safely</text>
+<path d="M880 190 H905" stroke="#63788c" stroke-width="3"/><path d="M897 182 L907 190 L897 198" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="910" y="125" width="145" height="130" rx="15" fill="#e9f1f4" stroke="#618997" stroke-width="2"/><text x="982" y="170" font-size="20" font-weight="700" fill="#315c68">6. Confirm</text><text x="982" y="204" font-size="15" fill="#426b75">Next steps understood</text>
+<path d="M1055 190 H1080" stroke="#63788c" stroke-width="3"/><path d="M1072 182 L1082 190 L1072 198" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="1085" y="125" width="95" height="130" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="1132" y="170" font-size="19" font-weight="700" fill="#14553e">7.</text><text x="1132" y="199" font-size="17" font-weight="700" fill="#14553e">Close</text><text x="1132" y="224" font-size="13" fill="#25634d">Politely</text>
+</g>
+<text x="600" y="325" font-family="Arial" font-size="16" fill="#526579" text-anchor="middle">Do not disclose confidential patient information or guess doctor timings.</text>
+<text x="600" y="355" font-family="Arial" font-size="16" fill="#526579" text-anchor="middle">For urgent clinical concerns, alert the emergency team according to hospital procedure.</text>
+</svg>

@@ -1,26 +1,26 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests (155 MCQs in total) and separate explained answer keys. The formal test bank is an initial draft and requires independent question/answer review before it can be marked verified.
+This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions in total; Chapters 06–10 have 50; Chapters 11–15 have 50; Chapters 16–31 have 80. The current assessment set therefore contains **220 questions**. All examples are fictional.
 
-# Chapter-End Tests
+Each test states its purpose, question count, suggested time, marks and scoring. Questions are learner-facing; answers and explanations are kept separately for teachers.
 
-Each chapter test has five single-answer questions. Suggested time: 5 minutes. Maximum: 5 marks. One mark per correct response; no negative marking. The separate answer key includes explanations. All examples are fictional.
+## Chapter-end tests
 
-- [Chapter 01 test](chapter-tests/chapter-01-test.md) — [explained answer key](answer-keys/chapter-01-answer-key.md)
-- [Chapter 02 test](chapter-tests/chapter-02-test.md) — [explained answer key](answer-keys/chapter-02-answer-key.md)
-- [Chapter 03 test](chapter-tests/chapter-03-test.md) — [explained answer key](answer-keys/chapter-03-answer-key.md)
-- [Chapter 04 test](chapter-tests/chapter-04-test.md) — [explained answer key](answer-keys/chapter-04-answer-key.md)
+- [Chapter 01 test](chapter-tests/01-introduction-to-hospitals-and-their-departments-test.md) — [explained answer key](answer-keys/01-introduction-to-hospitals-and-their-departments-answer-key.md)
+- [Chapter 02 test](chapter-tests/02-role-and-responsibilities-of-a-hospital-front-office-executive-test.md) — [explained answer key](answer-keys/02-role-and-responsibilities-of-a-hospital-front-office-executive-answer-key.md)
+- [Chapter 03 test](chapter-tests/03-understanding-opd-ipd-icu-and-emergency-test.md) — [explained answer key](answer-keys/03-understanding-opd-ipd-icu-and-emergency-answer-key.md)
+- [Chapter 04 test](chapter-tests/04-hospital-workflow-from-patient-arrival-to-departure-test.md) — [explained answer key](answer-keys/04-hospital-workflow-from-patient-arrival-to-departure-answer-key.md)
 - [Chapter 05 test](chapter-tests/05-professional-behaviour-ethics-and-patient-confidentiality-test.md) — [explained answer key](answer-keys/05-professional-behaviour-ethics-and-patient-confidentiality-answer-key.md)
 - [Chapter 06 test](chapter-tests/06-computer-fundamentals-for-hospital-receptionists-test.md) — [explained answer key](answer-keys/06-computer-fundamentals-for-hospital-receptionists-answer-key.md)
 - [Chapter 07 test](chapter-tests/07-microsoft-word-documents-and-forms-test.md) — [explained answer key](answer-keys/07-microsoft-word-documents-and-forms-answer-key.md)
 - [Chapter 08 test](chapter-tests/08-microsoft-excel-patient-records-and-data-entry-test.md) — [explained answer key](answer-keys/08-microsoft-excel-patient-records-and-data-entry-answer-key.md)
 - [Chapter 09 test](chapter-tests/09-email-internet-printing-and-scanning-test.md) — [explained answer key](answer-keys/09-email-internet-printing-and-scanning-answer-key.md)
 - [Chapter 10 test](chapter-tests/10-data-accuracy-and-digital-record-management-test.md) — [explained answer key](answer-keys/10-data-accuracy-and-digital-record-management-answer-key.md)
-- [Chapter 11 test](chapter-tests/chapter-11-test.md) — [explained answer key](answer-keys/chapter-11-answer-key.md)
-- [Chapter 12 test](chapter-tests/chapter-12-test.md) — [explained answer key](answer-keys/chapter-12-answer-key.md)
-- [Chapter 13 test](chapter-tests/chapter-13-test.md) — [explained answer key](answer-keys/chapter-13-answer-key.md)
-- [Chapter 14 test](chapter-tests/chapter-14-test.md) — [explained answer key](answer-keys/chapter-14-answer-key.md)
-- [Chapter 15 test](chapter-tests/chapter-15-test.md) — [explained answer key](answer-keys/chapter-15-answer-key.md)
+- [Chapter 11 test](chapter-tests/11-patient-registration-complete-process-test.md) — [explained answer key](answer-keys/11-patient-registration-complete-process-answer-key.md)
+- [Chapter 12 test](chapter-tests/12-uhid-mrn-and-patient-identification-test.md) — [explained answer key](answer-keys/12-uhid-mrn-and-patient-identification-answer-key.md)
+- [Chapter 13 test](chapter-tests/13-opd-appointment-scheduling-test.md) — [explained answer key](answer-keys/13-opd-appointment-scheduling-answer-key.md)
+- [Chapter 14 test](chapter-tests/14-doctor-availability-and-consultation-management-test.md) — [explained answer key](answer-keys/14-doctor-availability-and-consultation-management-answer-key.md)
+- [Chapter 15 test](chapter-tests/15-ipd-admission-and-discharge-procedures-test.md) — [explained answer key](answer-keys/15-ipd-admission-and-discharge-procedures-answer-key.md)
 - [Chapter 16 test](chapter-tests/chapter-16-test.md) — [explained answer key](answer-keys/chapter-16-answer-key.md)
 - [Chapter 17 test](chapter-tests/chapter-17-test.md) — [explained answer key](answer-keys/chapter-17-answer-key.md)
 - [Chapter 18 test](chapter-tests/chapter-18-test.md) — [explained answer key](answer-keys/chapter-18-answer-key.md)
@@ -38,4 +38,6 @@ Each chapter test has five single-answer questions. Suggested time: 5 minutes. M
 - [Chapter 30 test](chapter-tests/chapter-30-test.md) — [explained answer key](answer-keys/chapter-30-answer-key.md)
 - [Chapter 31 test](chapter-tests/chapter-31-test.md) — [explained answer key](answer-keys/chapter-31-answer-key.md)
 
-**Quality note:** The question sets are initial drafts. Independently review each stem, distractor, answer mapping and explanation before marking them Verified.
+## Assessment quality
+
+The tests for Chapters 11–15 were created from the corresponding expanded chapter content and independently checked against their explanations. Earlier assessments retain their existing draft/review status as recorded in the course status document. A test score does not certify clinical competence or formal qualification.

@@ -5,6 +5,15 @@
 **Canonical chapter folder:** `content/chapters/`  
 **Numbered chapters:** 31 (30 core lessons plus one diagnostic-tests reference chapter)
 
+## Batch 01 – Chapters 01–05
+
+- [x] Five expanded chapter manuscripts with title-based filenames.
+- [x] Original local SVG illustrations embedded in Markdown.
+- [x] Matching PDFs generated and 46 pages rendered and visually reviewed.
+- [x] Five learner tests and five separate explained answer keys (40 questions).
+- [x] Indexes and relative links updated.
+- [x] Batch 01 merged to `main` through PR #1.
+
 ## Batch 02 – Chapters 05–10
 
 The requested Batch 02 range is Chapters 05–10 (six chapters). The standard five-chapter batch table would normally assign Batch 02 to Chapters 06–10; this execution follows the explicit 05–10 range requested for this transfer.
@@ -20,34 +29,44 @@ The requested Batch 02 range is Chapters 05–10 (six chapters). The standard fi
 | 09 – Email, Internet, Printing and Scanning | `09-email-internet-printing-and-scanning.md` | 4 | 10 MCQs | Separate explained key | Reviewed |
 | 10 – Data Accuracy and Digital Record Management | `10-data-accuracy-and-digital-record-management.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
 
-The manuscripts were transferred from the detailed lessons already taught in the conversation and retain their teaching explanations, examples, practice tasks, scenarios, communication practice, interview questions and knowledge checks. Local SVG diagrams are embedded in their relevant Markdown sections.
+The manuscripts retain their teaching explanations, examples, practice tasks, scenarios, communication practice, interview questions and knowledge checks. Local SVG diagrams are embedded in their relevant Markdown sections.
 
-## Imported content outside this batch
+## Batch 03 – Chapters 11–15
 
-- [x] 31 initial Markdown chapter files assembled from course materials available in the conversation and earlier package.
-- [x] Four original SVG diagrams from the initial repository import.
-- [x] Initial PDFs, chapter index and subject navigation.
-- [x] Initial five-question tests and separate answer keys.
-- [ ] Expand remaining chapters outside 05–10 against their full conversation lessons.
-- [ ] Independently audit assessments outside this batch.
+**Branch:** `batch-03-chapters-11-15`  
+**Status:** Verified on the batch branch; pull request review pending.
+
+- [x] Full expanded manuscripts transferred from the detailed lessons developed in the conversation.
+- [x] Title-based Markdown filenames created for all five chapters.
+- [x] Sixteen original SVG diagrams embedded in the corresponding Markdown manuscripts (4 + 3 + 3 + 3 + 3).
+- [x] Matching PDFs generated from the Markdown sources and committed beside them.
+- [x] All five PDFs rendered and visually inspected: 48 pages total (Chapters 11–15: 9, 8, 10, 10 and 11 pages).
+- [x] SVG illustrations visible in the corresponding PDF pages; no missing-image placeholders observed.
+- [x] Ten-question learner-facing test created for each chapter (50 questions total).
+- [x] Separate teacher answer key with explanations created for each chapter.
+- [x] Chapter, subject, assessment and image indexes updated.
+- [x] Old generic Chapter 11–15 Markdown, PDF, test and answer-key paths removed on the batch branch.
+- [x] GitHub Actions PDF generation and preview rendering completed successfully. Workflow runs: [50510236719](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510236719) and [50510452482](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510452482).
+- [x] Final Chapter 13 duplicate diagram reference removed and its PDF rebuilt and re-inspected.
+- [x] [Pull request #6 opened for review](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/pull/6), targeting `main`; it remains open and unmerged.
+
+### Manuscript lengths
+
+| Chapter | Title | Approx. words |
+|---:|---|---:|
+| 11 | Patient Registration: Complete Process | 3,069 |
+| 12 | UHID, MRN and Patient Identification | 2,569 |
+| 13 | OPD Appointment Scheduling | 2,898 |
+| 14 | Doctor Availability and Consultation Management | 2,703 |
+| 15 | IPD Admission and Discharge Procedures | 3,133 |
 
 ## Build and publication
 
 - PDF builder: `tools/build_chapter_pdfs.py`.
 - Dependencies: `tools/requirements-pdf.txt`.
 - Workflow: `.github/workflows/build-chapter-pdfs.yml`.
-- Markdown is canonical; PDFs are generated outputs.
-- The builder supports both legacy `chapter-NN.md` files and heading-based `NN-slug.md` files.
-- A successful build does not replace visual inspection of rendered pages.
-
-## Quality status
-
-- Chapter manuscripts 05–10: **Reviewed** against the detailed lessons available in the conversation; each is independently readable and contains explanations, examples, practical tasks, scenarios, communication practice, interview practice and knowledge checks.
-- SVG source files: 18 new original SVGs are embedded in the relevant Markdown sections. Each includes a `viewBox`, `title` and `desc`; images are local and do not depend on external resources.
-- Tests and separate answer keys: separate learner tests and explained keys are present for all six chapters. The answer mappings were checked against the chapter topics; they remain educational drafts and are not externally accredited assessments.
-- PDFs: final GitHub Actions build completed successfully (run [50508306183](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50508306183)). All six PDFs were generated from their matching Markdown sources, downloaded from the workflow artifact, rendered and visually inspected. Final page counts: Chapter 05 – 7; Chapter 06 – 8; Chapter 07 – 8; Chapter 08 – 8; Chapter 09 – 10; Chapter 10 – 9 (50 pages total). Illustrations, tables and text were visible; the Chapter 08 resource links were compacted to remove a nearly blank final page.
-- Internal links: chapter library, subject index and assessment index now use the heading-based filenames. The old Chapter 05–10 filenames were removed from the branch, and no stale references to those legacy paths remained in the checked indexes.
-- Automated build verifies PDF generation, not formal certification. Course content is introductory administrative training; it does not certify clinical competence or legal compliance.
+- Markdown is the canonical source; PDFs are generated outputs.
+- A successful PDF build does not replace page-by-page visual quality assurance.
 
 ## Publication labels
 
@@ -57,8 +76,4 @@ The manuscripts were transferred from the detailed lessons already taught in the
 - **Verified:** content, safety boundaries, answer keys, links and rendered output have been checked as applicable.
 - **Published:** confirmed on the remote branch.
 
-Do not equate file existence or PDF generation with content verification, formal certification or learner mastery.
-
-## Healthcare safety
-
-Front-office learners must not diagnose, triage, prescribe, interpret results, decide clinical priority, determine ICU or bed suitability, alter clinical records or independently approve insurance claims. Emergency care must not be delayed for routine registration, payment or insurance steps. Direct clinical and policy questions to authorised staff. Protect personal and health information according to employer policy and applicable law.
+Do not equate successful publication with formal certification or learner mastery. Batch 03 is verified and published on its dedicated branch, but it remains subject to pull request review. No merge into `main` is authorised by this batch task.

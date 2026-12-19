@@ -19,7 +19,7 @@ A beginner-friendly, interview-oriented course for entry-level hospital receptio
 |---|---:|---|
 | Hospital & Front Office Fundamentals | 01–05 | Departments, role, patient flow, professional conduct and confidentiality |
 | Computer & Office Skills | 06–10 | Computer fundamentals, Word, Excel, email and records |
-| Patient Registration & Hospital Operations | 11–16 | Registration, identifiers, appointments, admission, discharge and guidance |
+| Patient Registration & Hospital Operations | 11–16 | Registration, identifiers, appointments, doctor availability, admission, discharge and guidance |
 | Communication & Patient Handling | 17–21 | Communication, English, telephone calls, complaints and emergencies |
 | Billing, Records & Hospital Software | 22–26 | Billing, payments, insurance, HMIS and medical records |
 | Practical Training & Interview Preparation | 27–30 | Simulations, practical desk work and final interview preparation |
@@ -27,7 +27,7 @@ A beginner-friendly, interview-oriented course for entry-level hospital receptio
 
 ## Learning and assessment approach
 
-Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. Thirty-one chapter tests contain five multiple-choice questions each; separate answer keys include explanations. These assessment files are initial drafts and require independent review before being labelled verified.
+Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. The current assessment set contains 220 questions: 40 for Chapters 01–05, 50 for Chapters 06–10, 50 for Chapters 11–15 and 80 for Chapters 16–31. Separate answer keys include explanations. Consult the course status document for the quality state of each batch.
 
 ## Visuals and PDFs
 
@@ -39,4 +39,4 @@ All patient names, identifiers, schedules and charges in examples are fictional.
 
 ## Content status
 
-Chapters 05–10 have been expanded on the `batch-02-chapters-05-10` branch from the detailed lessons taught in the conversation. These six chapters use heading-based filenames, embedded local SVG illustrations and separate learner tests and explained answer keys. Their PDFs are generated from the matching Markdown sources. Chapters outside this batch remain at their earlier draft status. Consult `progress/COURSE-STATUS.md` for exact publication and quality-review status.
+Batches 01–03 expand Chapters 01–20 with title-based manuscripts, local SVG illustrations, chapter tests and separate explained answer keys. Batch 02 covers Chapters 05–10; Batch 03 covers Chapters 11–15. See `progress/COURSE-STATUS.md` for detailed publication and verification status.
