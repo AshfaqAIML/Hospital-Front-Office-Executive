@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">Hospital management system modules</title>
+<desc id="desc">A central HMS or HMIS platform links registration, appointments, billing, IPD, laboratory, radiology, pharmacy, medical records and reporting modules.</desc>
+<rect width="1200" height="670" rx="24" fill="#f6f8fb"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#183653">Common HMS / HMIS modules</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="425" y="260" width="350" height="130" rx="24" fill="#183653" stroke="#183653" stroke-width="3"/>
+<text x="600" y="312" font-size="34" font-weight="700" fill="#fff">HMS / HMIS</text><text x="600" y="352" font-size="21" fill="#e8f0f8">Shared authorised information</text>
+<g fill="#eaf2fb" stroke="#52769b" stroke-width="3">
+<rect x="45" y="130" width="235" height="85" rx="15"/><rect x="340" y="105" width="220" height="85" rx="15"/><rect x="640" y="105" width="220" height="85" rx="15"/><rect x="920" y="130" width="235" height="85" rx="15"/>
+<rect x="45" y="445" width="235" height="85" rx="15"/><rect x="340" y="480" width="220" height="85" rx="15"/><rect x="640" y="480" width="220" height="85" rx="15"/><rect x="920" y="445" width="235" height="85" rx="15"/>
+</g>
+<g font-size="22" font-weight="700" fill="#183653">
+<text x="162" y="183">Registration</text><text x="450" y="158">Appointments</text><text x="750" y="158">Billing</text><text x="1037" y="183">IPD / Admission</text>
+<text x="162" y="498">Laboratory</text><text x="450" y="533">Radiology</text><text x="750" y="533">Pharmacy</text><text x="1037" y="498">Records / Reports</text>
+</g>
+<g stroke="#7890a8" stroke-width="3" fill="none">
+<path d="M280 173 L425 280 M450 190 V260 M750 190 V260 M920 173 L775 280 M280 488 L425 370 M450 480 V390 M750 480 V390 M920 488 L775 370"/>
+</g>
+<text x="600" y="625" font-size="18" fill="#52657b">Modules and user permissions vary by hospital and software provider.</text>
+</g></svg>
