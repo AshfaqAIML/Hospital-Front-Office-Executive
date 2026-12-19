@@ -58,3 +58,15 @@ Original, editable SVG visuals embedded by relative path in course chapters. SVG
 | `diagnostic-tests-map.svg` | Chapter 31 – common diagnostic test groups |
 
 Keep diagrams local. When a diagram changes, rebuild and visually inspect every affected PDF.
+
+| `16-patient-guidance-route-map.svg` | Chapter 16 - patient guidance route and verification |
+| `16-department-coordination-map.svg` | Chapter 16 - front-office department coordination |
+| `17-communication-cycle.svg` | Chapter 17 - sender, message, channel, receiver and feedback |
+| `17-communication-methods.svg` | Chapter 17 - verbal, non-verbal, written and digital communication |
+| `17-last-communication-method.svg` | Chapter 17 - L.A.S.T. communication method |
+| `18-reception-english-conversation.svg` | Chapter 18 - simple reception conversation steps |
+| `18-professional-phrase-ladder.svg` | Chapter 18 - polite phrase sequence |
+| `19-telephone-call-handling-workflow.svg` | Chapter 19 - telephone call handling decisions |
+| `19-telephone-message-record.svg` | Chapter 19 - telephone message fields |
+| `20-last-complaint-handling-method.svg` | Chapter 20 - L.A.S.T. complaint handling |
+| `20-safe-escalation-ladder.svg` | Chapter 20 - safe escalation and emergency response |

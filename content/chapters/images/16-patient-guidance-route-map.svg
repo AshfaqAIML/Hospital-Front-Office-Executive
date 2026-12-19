@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Patient guidance route</title>
+<desc id="svg-desc">Reception confirms the visitor's destination, checks the current directory, gives accessible directions and confirms understanding. Emergency concerns are escalated immediately.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker>
+  <style>
+    .heading{font:700 28px Arial,sans-serif;fill:#17365D}
+    .box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}
+    .blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}
+    .green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}
+    .amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}
+    .red{fill:#FCECEB;stroke:#B75D58;stroke-width:2;rx:16}
+    .label{font:700 20px Arial,sans-serif;fill:#17365D}
+    .body{font:16px Arial,sans-serif;fill:#34495E}
+    .small{font:14px Arial,sans-serif;fill:#52677B}
+    .arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">Patient guidance route</text>
+
+<rect x="340" y="92" width="320" height="82" class="blue"/><text x="500" y="126" text-anchor="middle" class="label">1. Listen and confirm</text><text x="500" y="151" text-anchor="middle" class="body">What department or service?</text>
+<path d="M500 174 V216" class="arrow"/>
+<rect x="340" y="222" width="320" height="82" class="box"/><text x="500" y="256" text-anchor="middle" class="label">2. Check the directory</text><text x="500" y="281" text-anchor="middle" class="body">Use the latest approved map</text>
+<path d="M500 304 V346" class="arrow"/>
+<rect x="340" y="352" width="320" height="82" class="green"/><text x="500" y="386" text-anchor="middle" class="label">3. Give clear directions</text><text x="500" y="411" text-anchor="middle" class="body">Floor, lift, landmark, access</text>
+<path d="M500 434 V476" class="arrow"/>
+<rect x="340" y="482" width="320" height="72" class="blue"/><text x="500" y="512" text-anchor="middle" class="label">4. Confirm understanding</text><text x="500" y="536" text-anchor="middle" class="body">Offer help if needed</text>
+<rect x="48" y="222" width="230" height="130" class="red"/><text x="163" y="264" text-anchor="middle" class="label">Urgent concern?</text><text x="163" y="292" text-anchor="middle" class="body">Alert clinical staff</text><text x="163" y="317" text-anchor="middle" class="body">immediately</text>
+<path d="M340 260 H280" class="arrow"/>
+<text x="500" y="594" text-anchor="middle" class="small">Do not route an emergency through routine registration or waiting.</text>
+</svg>

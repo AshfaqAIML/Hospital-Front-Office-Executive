@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Professional communication cycle</title>
+<desc id="svg-desc">Communication moves from the sender through a message and channel to the receiver. Feedback confirms whether the message was understood.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker>
+  <style>
+    .heading{font:700 28px Arial,sans-serif;fill:#17365D}
+    .box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}
+    .blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}
+    .green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}
+    .amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}
+    .red{fill:#FCECEB;stroke:#B75D58;stroke-width:2;rx:16}
+    .label{font:700 20px Arial,sans-serif;fill:#17365D}
+    .body{font:16px Arial,sans-serif;fill:#34495E}
+    .small{font:14px Arial,sans-serif;fill:#52677B}
+    .arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">Professional communication cycle</text>
+
+<rect x="70" y="230" width="180" height="120" class="blue"/><text x="160" y="274" text-anchor="middle" class="label">Sender</text><text x="160" y="305" text-anchor="middle" class="body">Receptionist</text>
+<rect x="290" y="230" width="180" height="120" class="box"/><text x="380" y="274" text-anchor="middle" class="label">Message</text><text x="380" y="305" text-anchor="middle" class="body">Clear information</text>
+<rect x="510" y="230" width="180" height="120" class="amber"/><text x="600" y="274" text-anchor="middle" class="label">Channel</text><text x="600" y="305" text-anchor="middle" class="body">Speech / phone / text</text>
+<rect x="730" y="230" width="200" height="120" class="green"/><text x="830" y="274" text-anchor="middle" class="label">Receiver</text><text x="830" y="305" text-anchor="middle" class="body">Patient / colleague</text>
+<path d="M250 290 H285" class="arrow"/><path d="M470 290 H505" class="arrow"/><path d="M690 290 H725" class="arrow"/>
+<path d="M830 352 V440 H160 V356" class="arrow"/><text x="500" y="425" text-anchor="middle" class="label">Feedback</text><text x="500" y="467" text-anchor="middle" class="body">Ask whether the information was understood</text>
+<text x="500" y="560" text-anchor="middle" class="small">Confirm important details instead of assuming the message was understood.</text>
+</svg>
