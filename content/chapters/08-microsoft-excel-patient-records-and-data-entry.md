@@ -383,9 +383,4 @@ Excel stores information in workbooks and worksheets made of rows, columns and c
 
 ## Chapter resources
 
-- [Chapter PDF](08-microsoft-excel-patient-records-and-data-entry.pdf)
-- [Chapter library](README.md)
-- [Learner test](../assessments/chapter-tests/08-microsoft-excel-patient-records-and-data-entry-test.md)
-- [Separate explained answer key](../assessments/answer-keys/08-microsoft-excel-patient-records-and-data-entry-answer-key.md)
-
-**Content status:** Expanded from the detailed lesson taught in the conversation. Assessment review and rendered-PDF inspection are tracked separately.
+[Chapter PDF](08-microsoft-excel-patient-records-and-data-entry.pdf) | [Chapter library](README.md) | [Learner test](../assessments/chapter-tests/08-microsoft-excel-patient-records-and-data-entry-test.md) | [Separate explained answer key](../assessments/answer-keys/08-microsoft-excel-patient-records-and-data-entry-answer-key.md)
