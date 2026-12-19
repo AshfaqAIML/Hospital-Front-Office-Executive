@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Professional ethics principles</title><desc id="desc">Six connected principles for hospital front-office work: respect, honesty, responsibility, fairness, confidentiality and integrity.</desc>
+<rect width="1200" height="520" fill="#f7f9fc"/><text x="600" y="52" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Six principles of professional conduct</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="60" y="110" width="330" height="135" rx="18" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="225" y="160" font-size="26" font-weight="700" fill="#14553e">Respect</text><text x="225" y="195" font-size="17" fill="#25634d">Treat patients with dignity</text>
+<rect x="435" y="110" width="330" height="135" rx="18" fill="#e5eef9" stroke="#4779b5" stroke-width="2"/><text x="600" y="160" font-size="26" font-weight="700" fill="#204a79">Honesty</text><text x="600" y="195" font-size="17" fill="#315e8c">Give accurate information</text>
+<rect x="810" y="110" width="330" height="135" rx="18" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="975" y="160" font-size="26" font-weight="700" fill="#875419">Responsibility</text><text x="975" y="195" font-size="17" fill="#805d32">Complete and report work</text>
+<rect x="60" y="285" width="330" height="135" rx="18" fill="#f2eafa" stroke="#9271b6" stroke-width="2"/><text x="225" y="335" font-size="26" font-weight="700" fill="#624581">Fairness</text><text x="225" y="370" font-size="17" fill="#71578d">Apply procedures consistently</text>
+<rect x="435" y="285" width="330" height="135" rx="18" fill="#fce9e9" stroke="#c66a6a" stroke-width="2"/><text x="600" y="335" font-size="26" font-weight="700" fill="#873c3c">Confidentiality</text><text x="600" y="370" font-size="17" fill="#824d4d">Protect patient information</text>
+<rect x="810" y="285" width="330" height="135" rx="18" fill="#e9f1f4" stroke="#618997" stroke-width="2"/><text x="975" y="335" font-size="26" font-weight="700" fill="#315c68">Integrity</text><text x="975" y="370" font-size="17" fill="#426b75">Act honestly and ethically</text>
+</g>
+<text x="600" y="475" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">Professional conduct builds trust and protects patient dignity.</text>
+</svg>

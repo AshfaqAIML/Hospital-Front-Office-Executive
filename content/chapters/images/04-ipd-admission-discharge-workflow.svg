@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">IPD admission and discharge workflow</title><desc id="desc">The inpatient process starts with an authorised admission decision, administrative verification and admission formalities, bed allocation by the authorised team, care, clinical discharge approval and completion of administrative formalities.</desc>
+<rect width="1200" height="470" fill="#f7f9fc"/><text x="600" y="48" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Typical IPD admission and discharge process</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="55" y="110" width="245" height="105" rx="15" fill="#e5eef9" stroke="#4779b5" stroke-width="2"/><text x="177" y="150" font-size="20" font-weight="700" fill="#204a79">Admission decision</text><text x="177" y="180" font-size="15" fill="#315e8c">Authorised clinical team</text>
+<path d="M300 162 H330" stroke="#63788c" stroke-width="3"/><path d="M322 154 L332 162 L322 170" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="335" y="110" width="245" height="105" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="457" y="150" font-size="20" font-weight="700" fill="#14553e">Verification</text><text x="457" y="180" font-size="15" fill="#25634d">Identity and admission data</text>
+<path d="M580 162 H610" stroke="#63788c" stroke-width="3"/><path d="M602 154 L612 162 L602 170" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="615" y="110" width="245" height="105" rx="15" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="737" y="150" font-size="20" font-weight="700" fill="#875419">Bed allocation</text><text x="737" y="180" font-size="15" fill="#805d32">Authorised team</text>
+<path d="M860 162 H890" stroke="#63788c" stroke-width="3"/><path d="M882 154 L892 162 L882 170" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="895" y="110" width="245" height="105" rx="15" fill="#f2eafa" stroke="#9271b6" stroke-width="2"/><text x="1017" y="150" font-size="20" font-weight="700" fill="#624581">Inpatient care</text><text x="1017" y="180" font-size="15" fill="#71578d">Clinical treatment</text>
+<path d="M1017 215 V265 H737 V290" fill="none" stroke="#63788c" stroke-width="3"/><path d="M729 282 L737 292 L745 282" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="615" y="295" width="245" height="100" rx="15" fill="#fce9e9" stroke="#c66a6a" stroke-width="2"/><text x="737" y="335" font-size="20" font-weight="700" fill="#873c3c">Clinical discharge</text><text x="737" y="365" font-size="15" fill="#824d4d">Authorised clearance</text>
+<path d="M615 345 H580" stroke="#63788c" stroke-width="3"/><path d="M588 337 L578 345 L588 353" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="335" y="295" width="245" height="100" rx="15" fill="#e9f1f4" stroke="#618997" stroke-width="2"/><text x="457" y="335" font-size="20" font-weight="700" fill="#315c68">Formalities</text><text x="457" y="365" font-size="15" fill="#426b75">Billing and documents</text>
+<path d="M335 345 H300" stroke="#63788c" stroke-width="3"/><path d="M308 337 L298 345 L308 353" fill="none" stroke="#63788c" stroke-width="3"/>
+<rect x="55" y="295" width="245" height="100" rx="15" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="177" y="335" font-size="20" font-weight="700" fill="#14553e">Departure</text><text x="177" y="365" font-size="15" fill="#25634d">After required clearance</text>
+</g>
+<text x="600" y="438" font-family="Arial" font-size="15" fill="#526579" text-anchor="middle">Reception staff support administrative steps; clinical approvals and bed decisions remain authorised staff responsibilities.</text>
+</svg>

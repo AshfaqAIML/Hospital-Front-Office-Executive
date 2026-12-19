@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Front-office responsibility map</title>
+<desc id="desc">The hospital front-office role connects patient greeting, enquiries, registration, appointments, telephone handling, directions, coordination and record security.</desc>
+<rect width="1200" height="700" fill="#f7f9fc"/>
+<text x="600" y="54" font-family="Arial" font-size="30" font-weight="700" fill="#17324d" text-anchor="middle">Hospital Front Office Executive</text>
+<text x="600" y="84" font-family="Arial" font-size="16" fill="#5b6d7e" text-anchor="middle">Administrative support across the patient journey</text>
+<rect x="405" y="115" width="390" height="85" rx="18" fill="#17324d"/>
+<text x="600" y="151" font-family="Arial" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">FRONT OFFICE</text>
+<text x="600" y="179" font-family="Arial" font-size="16" fill="#dce6f1" text-anchor="middle">First point of administrative contact</text>
+<g stroke="#8b9bab" stroke-width="3" fill="none">
+<path d="M600 200 V235 H195 V270 M600 235 H600 V270 M600 235 H1005 V270"/>
+<path d="M195 390 V440 M600 390 V440 M1005 390 V440"/>
+</g>
+<g font-family="Arial" text-anchor="middle">
+<rect x="55" y="270" width="280" height="120" rx="16" fill="#e1f2ea" stroke="#2d8a68" stroke-width="2"/><text x="195" y="312" font-size="23" font-weight="700" fill="#14553e">Welcome and listen</text><text x="195" y="345" font-size="16" fill="#244f41">Greeting and enquiries</text><text x="195" y="370" font-size="16" fill="#244f41">Identify the request</text>
+<rect x="460" y="270" width="280" height="120" rx="16" fill="#e5eef9" stroke="#4779b5" stroke-width="2"/><text x="600" y="312" font-size="23" font-weight="700" fill="#204a79">Register and schedule</text><text x="600" y="345" font-size="16" fill="#315e8c">Records and appointments</text><text x="600" y="370" font-size="16" fill="#315e8c">Verify before saving</text>
+<rect x="865" y="270" width="280" height="120" rx="16" fill="#fff1df" stroke="#c48737" stroke-width="2"/><text x="1005" y="312" font-size="23" font-weight="700" fill="#875419">Calls and directions</text><text x="1005" y="345" font-size="16" fill="#805d32">Telephone handling</text><text x="1005" y="370" font-size="16" fill="#805d32">Guide visitors</text>
+<rect x="55" y="440" width="280" height="120" rx="16" fill="#eef0f7" stroke="#7988aa" stroke-width="2"/><text x="195" y="482" font-size="23" font-weight="700" fill="#3e4b70">Coordinate</text><text x="195" y="515" font-size="16" fill="#4e5874">OPD, billing and diagnostics</text><text x="195" y="540" font-size="16" fill="#4e5874">Refer when needed</text>
+<rect x="460" y="440" width="280" height="120" rx="16" fill="#fce9e9" stroke="#c66a6a" stroke-width="2"/><text x="600" y="482" font-size="23" font-weight="700" fill="#873c3c">Protect information</text><text x="600" y="515" font-size="16" fill="#824d4d">Confidentiality</text><text x="600" y="540" font-size="16" fill="#824d4d">Secure records and access</text>
+<rect x="865" y="440" width="280" height="120" rx="16" fill="#e9f1f4" stroke="#618997" stroke-width="2"/><text x="1005" y="482" font-size="23" font-weight="700" fill="#315c68">Report and hand over</text><text x="1005" y="515" font-size="16" fill="#426b75">Accurate updates</text><text x="1005" y="540" font-size="16" fill="#426b75">Pending tasks</text>
+</g>
+<text x="600" y="635" font-family="Arial" font-size="16" fill="#526579" text-anchor="middle">Escalate emergencies and clinical questions to authorised staff immediately.</text>
+</svg>

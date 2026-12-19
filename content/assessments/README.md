@@ -1,16 +1,16 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests (155 MCQs in total) and separate explained answer keys. The formal test bank is an initial draft and requires independent question/answer review before it can be marked verified.
+The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have expanded assessments with 7, 7, 10, 8 and 8 questions respectively (40 questions total). Chapters 06–31 retain five questions each (130 questions), giving 170 questions across the current assessment set. The new first-batch tests and answer keys require independent review before being marked Verified.
 
 # Chapter-End Tests
 
-Each chapter test has five single-answer questions. Suggested time: 5 minutes. Maximum: 5 marks. One mark per correct response; no negative marking. The separate answer key includes explanations. All examples are fictional.
+Question counts and suggested completion times are stated in each individual test. Each question is worth one mark; there is no negative marking. Separate answer keys include explanations. All examples are fictional.
 
-- [Chapter 01 test](chapter-tests/chapter-01-test.md) — [explained answer key](answer-keys/chapter-01-answer-key.md)
-- [Chapter 02 test](chapter-tests/chapter-02-test.md) — [explained answer key](answer-keys/chapter-02-answer-key.md)
-- [Chapter 03 test](chapter-tests/chapter-03-test.md) — [explained answer key](answer-keys/chapter-03-answer-key.md)
-- [Chapter 04 test](chapter-tests/chapter-04-test.md) — [explained answer key](answer-keys/chapter-04-answer-key.md)
-- [Chapter 05 test](chapter-tests/chapter-05-test.md) — [explained answer key](answer-keys/chapter-05-answer-key.md)
+- [Chapter 01 test](chapter-tests/01-introduction-to-hospitals-and-their-departments-test.md) — [explained answer key](answer-keys/01-introduction-to-hospitals-and-their-departments-answer-key.md)
+- [Chapter 02 test](chapter-tests/02-role-and-responsibilities-of-a-hospital-front-office-executive-test.md) — [explained answer key](answer-keys/02-role-and-responsibilities-of-a-hospital-front-office-executive-answer-key.md)
+- [Chapter 03 test](chapter-tests/03-understanding-opd-ipd-icu-and-emergency-test.md) — [explained answer key](answer-keys/03-understanding-opd-ipd-icu-and-emergency-answer-key.md)
+- [Chapter 04 test](chapter-tests/04-hospital-workflow-from-patient-arrival-to-departure-test.md) — [explained answer key](answer-keys/04-hospital-workflow-from-patient-arrival-to-departure-answer-key.md)
+- [Chapter 05 test](chapter-tests/05-professional-behaviour-ethics-and-patient-confidentiality-test.md) — [explained answer key](answer-keys/05-professional-behaviour-ethics-and-patient-confidentiality-answer-key.md)
 - [Chapter 06 test](chapter-tests/chapter-06-test.md) — [explained answer key](answer-keys/chapter-06-answer-key.md)
 - [Chapter 07 test](chapter-tests/chapter-07-test.md) — [explained answer key](answer-keys/chapter-07-answer-key.md)
 - [Chapter 08 test](chapter-tests/chapter-08-test.md) — [explained answer key](answer-keys/chapter-08-answer-key.md)
