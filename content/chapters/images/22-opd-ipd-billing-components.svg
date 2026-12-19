@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">OPD and IPD billing components</title>
+<desc id="desc">Comparison of common outpatient charges and inpatient charges. Actual charges depend on hospital tariffs and services used.</desc>
+<rect width="1200" height="620" rx="24" fill="#f6f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#183653">Common billing components</text>
+<g font-family="Arial">
+<rect x="65" y="115" width="510" height="435" rx="22" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/>
+<rect x="625" y="115" width="510" height="435" rx="22" fill="#eaf5ef" stroke="#468264" stroke-width="3"/>
+<text x="320" y="165" text-anchor="middle" font-size="31" font-weight="700" fill="#183653">OPD billing</text>
+<text x="880" y="165" text-anchor="middle" font-size="31" font-weight="700" fill="#205b3a">IPD billing</text>
+<g font-size="24" fill="#294761">
+<rect x="105" y="200" width="430" height="55" rx="12" fill="#fff"/><text x="320" y="236" text-anchor="middle">Registration / consultation</text>
+<rect x="105" y="270" width="430" height="55" rx="12" fill="#fff"/><text x="320" y="306" text-anchor="middle">Laboratory / radiology</text>
+<rect x="105" y="340" width="430" height="55" rx="12" fill="#fff"/><text x="320" y="376" text-anchor="middle">Pharmacy / minor procedures</text>
+<text x="320" y="460" text-anchor="middle" font-size="20" fill="#3a5874">Often linked to an outpatient visit</text>
+</g>
+<g font-size="24" fill="#28583d">
+<rect x="665" y="200" width="430" height="55" rx="12" fill="#fff"/><text x="880" y="236" text-anchor="middle">Room / bed charges</text>
+<rect x="665" y="270" width="430" height="55" rx="12" fill="#fff"/><text x="880" y="306" text-anchor="middle">Doctor / nursing services</text>
+<rect x="665" y="340" width="430" height="55" rx="12" fill="#fff"/><text x="880" y="376" text-anchor="middle">Tests / medicines / procedures</text>
+<text x="880" y="460" text-anchor="middle" font-size="20" fill="#32694b">Often accumulated during the stay</text>
+</g>
+<text x="600" y="590" text-anchor="middle" font-family="Arial" font-size="19" fill="#52657b">Illustrative categories only. Use the authorised hospital tariff and billing system.</text>
+</g></svg>
