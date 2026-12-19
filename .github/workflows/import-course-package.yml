@@ -31,6 +31,8 @@ jobs:
           cat incoming/source.b64.* > /tmp/hospital-course.tar.xz.b64
           base64 --decode /tmp/hospital-course.tar.xz.b64 > /tmp/hospital-course.tar.xz
           tar -xJf /tmp/hospital-course.tar.xz -C .
+          # The connected GitHub App can publish content files but not workflow files via Actions push.
+          rm -f .github/workflows/build-chapter-pdfs.yml
           rm -rf incoming
       - name: Install PDF dependencies
         run: |
