@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have expanded assessments with 7, 7, 10, 8 and 8 questions respectively (40 questions total). Chapters 06–31 retain five questions each (130 questions), giving 170 questions across the current assessment set. The new first-batch tests and answer keys require independent review before being marked Verified.
+The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions total; Chapters 21–25 have 10 questions each (50 questions); Chapters 06–20 and 26–31 retain five questions each (105 questions). The current assessment set contains 195 questions. The Batch 05 test sets and answer keys are based on the detailed lessons and require QA before being marked Verified.
 
 # Chapter-End Tests
 
@@ -26,11 +26,11 @@ Question counts and suggested completion times are stated in each individual tes
 - [Chapter 18 test](chapter-tests/chapter-18-test.md) — [explained answer key](answer-keys/chapter-18-answer-key.md)
 - [Chapter 19 test](chapter-tests/chapter-19-test.md) — [explained answer key](answer-keys/chapter-19-answer-key.md)
 - [Chapter 20 test](chapter-tests/chapter-20-test.md) — [explained answer key](answer-keys/chapter-20-answer-key.md)
-- [Chapter 21 test](chapter-tests/chapter-21-test.md) — [explained answer key](answer-keys/chapter-21-answer-key.md)
-- [Chapter 22 test](chapter-tests/chapter-22-test.md) — [explained answer key](answer-keys/chapter-22-answer-key.md)
-- [Chapter 23 test](chapter-tests/chapter-23-test.md) — [explained answer key](answer-keys/chapter-23-answer-key.md)
-- [Chapter 24 test](chapter-tests/chapter-24-test.md) — [explained answer key](answer-keys/chapter-24-answer-key.md)
-- [Chapter 25 test](chapter-tests/chapter-25-test.md) — [explained answer key](answer-keys/chapter-25-answer-key.md)
+- [Chapter 21 test](chapter-tests/21-patient-enquiries-complaints-and-emergency-situations-test.md) — [explained answer key](answer-keys/21-patient-enquiries-complaints-and-emergency-situations-answer-key.md)
+- [Chapter 22 test](chapter-tests/22-hospital-billing-fundamentals-test.md) — [explained answer key](answer-keys/22-hospital-billing-fundamentals-answer-key.md)
+- [Chapter 23 test](chapter-tests/23-cash-card-upi-and-receipt-management-test.md) — [explained answer key](answer-keys/23-cash-card-upi-and-receipt-management-answer-key.md)
+- [Chapter 24 test](chapter-tests/24-health-insurance-and-tpa-basics-test.md) — [explained answer key](answer-keys/24-health-insurance-and-tpa-basics-answer-key.md)
+- [Chapter 25 test](chapter-tests/25-hospital-management-systems-hmshmis-test.md) — [explained answer key](answer-keys/25-hospital-management-systems-hmshmis-answer-key.md)
 - [Chapter 26 test](chapter-tests/chapter-26-test.md) — [explained answer key](answer-keys/chapter-26-answer-key.md)
 - [Chapter 27 test](chapter-tests/chapter-27-test.md) — [explained answer key](answer-keys/chapter-27-answer-key.md)
 - [Chapter 28 test](chapter-tests/chapter-28-test.md) — [explained answer key](answer-keys/chapter-28-answer-key.md)
