@@ -2,434 +2,299 @@
 
 **Course:** Hospital Front Office Executive – Complete Training Course  
 **Module:** Hospital & Front Office Fundamentals  
-**Audience:** Entry-level hospital receptionist and front-office learners  
+**Audience:** Entry-level hospital reception and front-office learners  
 **Level:** Beginner  
 **Estimated study time:** 75–90 minutes
 
-> **Scope and safety:** This chapter teaches professional and administrative conduct. Hospital policies and applicable law take precedence. The examples are fictional. Protect patient information and refer clinical questions to qualified staff.
+> **Scope and safety:** This chapter covers administrative conduct, communication and information protection. Hospital policy, authorised staff instructions and applicable law take precedence. Reception staff must not diagnose, triage, prescribe, interpret medical findings or disclose patient information without authorisation.
 
-## 1. Lesson Introduction
+## 1. Lesson introduction
 
-Imagine that you are sitting at the reception desk of a hospital.
+A hospital receptionist is often the first person a patient or attendant meets. Patients may arrive worried, unwell, confused or under pressure. A calm and respectful front-office interaction can make it easier for them to navigate the hospital.
 
-A patient arrives looking worried. An elderly person asks for directions. An attendant becomes angry because the doctor is late. Another person asks you for information about a patient's medical condition.
+Professional behaviour is not limited to speaking politely. It also includes honesty, punctuality, fairness, responsibility, confidentiality, careful record handling and knowing when to ask a supervisor for help.
 
-How you behave in these situations matters.
+This chapter explains how to behave professionally in common reception situations, how to protect patient information and how to report mistakes or privacy incidents.
 
-A hospital receptionist is often the first person a patient interacts with. Your behaviour creates the patient's first impression of the hospital.
+## 2. Learning objectives
 
-Professional behaviour means treating patients, visitors, doctors and colleagues respectfully while following hospital rules.
+By the end of this chapter, you should be able to:
 
-## 2. Learning Objectives
+- Explain professional behaviour in a hospital reception setting.
+- Apply basic workplace ethics such as respect, honesty, fairness and integrity.
+- Maintain appropriate personal presentation and body language.
+- Recognise personal and medical information as confidential.
+- Protect paper records, computer screens, passwords and digital files.
+- Respond appropriately to information requests and complaints.
+- Report errors, suspected disclosures and other incidents.
+- Use courteous English in common reception conversations.
 
-By the end of this lesson, you should be able to:
+## 3. Professional behaviour at reception
 
-1. Understand professional behaviour in a hospital.
-2. Communicate politely with patients and attendants.
-3. Maintain professional appearance and personal hygiene.
-4. Understand workplace ethics.
-5. Protect confidential patient information.
-6. Handle sensitive conversations appropriately.
-7. Recognise unacceptable workplace behaviour.
-8. Respond professionally to difficult situations.
+Professional behaviour means carrying out work responsibly, respectfully and consistently with the hospital's procedures.
 
-## 3. What Is Professional Behaviour?
+A receptionist should:
 
-Professional behaviour means acting responsibly, respectfully and honestly while performing your duties.
+- Greet patients and visitors politely.
+- Listen carefully before giving directions or information.
+- Use a clear, calm voice and simple language.
+- Arrive on time and be ready for the assigned shift.
+- Follow the supervisor's lawful instructions and the hospital's procedures.
+- Provide accurate information and verify details instead of guessing.
+- Avoid arguments, gossip, jokes about patients and discriminatory remarks.
+- Give attention to the person being served instead of using a personal phone.
+- Take responsibility for assigned work and report errors promptly.
+- Refer clinical questions to qualified and authorised clinical staff.
 
-At a hospital reception desk, professional behaviour includes:
+Professionalism does not mean pretending to know everything. Saying, “Let me confirm that with the concerned department,” is better than giving an unverified answer.
 
-- Greeting patients politely.
-- Speaking calmly and respectfully.
-- Listening carefully.
-- Providing accurate information.
-- Arriving on time.
-- Following instructions from authorised supervisors.
-- Maintaining confidentiality.
-- Avoiding unnecessary arguments.
-- Taking responsibility for mistakes.
-- Helping patients without discrimination.
+## 4. Personal appearance, hygiene and body language
 
-**Example:** A patient asks, "Where is the cardiology department?"
+A neat appearance supports a professional environment. Follow the hospital's dress code and uniform policy. Keep clothing clean, wear the required identification badge, maintain personal hygiene and keep hands clean. Footwear should be clean and suitable for the workplace. Avoid strong fragrances if the hospital policy discourages them.
 
-Unprofessional response: "I don't know. Ask someone else."
+Body language communicates attention and respect. Sit or stand in an attentive posture, use natural eye contact where culturally appropriate, avoid aggressive pointing and do not show irritation through facial expressions. Do not ignore a patient while looking continuously at a phone or another screen.
 
-Professional response: "Certainly. Let me confirm the location for you. I will guide you."
+![Professional front-office behaviour principles: respect, clear communication, attentive listening and responsible conduct](images/05-professional-behaviour-principles.svg)
 
-The difference is not complicated vocabulary. It is the way you communicate.
+A hospital may serve people who speak different languages, have disabilities or have limited familiarity with hospital procedures. Speak respectfully, use simple explanations and arrange appropriate assistance when needed. Do not make assumptions about a person's background, income, education or medical condition.
 
-## 4. Personal Appearance and Hygiene
+## 5. Workplace ethics
 
-![Professional hospital reception appearance and hygiene](images/05-professional-appearance-and-hygiene.svg)
+Ethics are principles that guide what is right and responsible at work.
 
-A receptionist should maintain a clean, neat and professional appearance.
-
-| Area | Professional practice |
+| Principle | Meaning at the reception desk |
 |---|---|
-| Clothing | Clean, neat and hospital-approved uniform or formal dress |
-| Hair | Clean and properly maintained |
-| Hands | Clean, with appropriate hand hygiene |
-| Nails | Clean and reasonably trimmed |
-| Footwear | Clean and suitable for the workplace |
-| Identification | Wear your hospital ID card |
-| Body language | Maintain a polite and approachable expression |
-| Personal hygiene | Maintain cleanliness and avoid strong fragrances |
+| Respect | Treat every patient and visitor with dignity. |
+| Honesty | Give truthful information and admit mistakes. |
+| Responsibility | Complete assigned tasks and escalate concerns. |
+| Fairness | Apply approved procedures consistently; do not show favouritism. |
+| Confidentiality | Protect personal and medical information. |
+| Integrity | Do not misuse access, money, authority or hospital resources. |
+| Accountability | Accept responsibility for actions and follow the correction process. |
+| Empathy | Recognise that patients and attendants may be anxious or distressed. |
 
-Follow the hospital's dress code. Different hospitals may have different uniform requirements.
+Do not accept an improper payment, gift or favour in exchange for priority or special treatment. Follow the hospital's rules for queues, appointments and emergency escalation. Never alter a record to hide an error or make a transaction appear complete when it is not.
 
-## 5. Body Language
+## 6. Patient confidentiality and privacy
 
-Body language is the way you communicate without speaking. It includes facial expressions, posture, gestures and eye contact.
+Patient confidentiality means protecting personal and medical information and using or sharing it only for authorised purposes. Privacy also includes respecting a person's space and avoiding unnecessary public discussion of personal matters.
 
-### Good Body Language
+Information that may be confidential includes:
 
-- Sit or stand upright.
-- Look attentive when someone speaks.
-- Maintain natural eye contact.
-- Use polite gestures.
-- Avoid showing irritation.
-- Do not point aggressively.
-- Do not use your phone unnecessarily while attending to patients.
+- Patient name, address, contact details and identification numbers.
+- Registration history and appointment information.
+- Admission or discharge status.
+- Diagnosis, medical history and clinical notes.
+- Prescriptions, investigation orders and laboratory or imaging reports.
+- Insurance details and financial information.
+- Conversations that reveal a patient's personal or medical circumstances.
 
-### Poor Body Language
+Do not automatically confirm or deny that a person is a patient. Follow the hospital's visitor-information and disclosure policy. Friends, neighbours and relatives do not automatically have access to a patient's information. Refer media, police, legal or government requests to the designated authorised officer.
 
-- Rolling your eyes.
-- Ignoring patients.
-- Laughing at someone's problem.
-- Speaking while looking continuously at your phone.
-- Showing anger through facial expressions.
+### Protecting information at the desk
 
-Patients may be worried, frightened or physically uncomfortable. Calm behaviour can make their interaction with the hospital easier.
+1. Use only your assigned account and access rights.
+2. Never share passwords or use another employee's login.
+3. Lock the computer before leaving an unattended workstation.
+4. View only the records needed for your assigned duties.
+5. Keep paper files and printed documents secure.
+6. Collect confidential printouts promptly from shared printers.
+7. Do not photograph patient records with a personal phone.
+8. Do not send patient information through personal email or messaging accounts.
+9. Do not discuss patient cases in public corridors, lifts or waiting areas.
+10. Dispose of confidential paper through the approved secure-disposal process.
+11. Report suspected loss, unauthorised access or disclosure immediately.
 
-## 6. Workplace Ethics
+![Confidentiality workflow showing authorised access, minimum necessary use, secure handling and incident reporting](images/05-patient-confidentiality-workflow.svg)
 
-Ethics are principles that help us decide what is right and wrong.
+Confidentiality does not mean hiding relevant information from authorised healthcare professionals. Staff may need appropriate information to provide care. A receptionist must follow role-based access and the hospital's disclosure rules rather than deciding independently who should receive records.
 
-A hospital receptionist must follow these important ethical principles.
+## 7. Respecting patient dignity
 
-### Honesty
+Patients may be in pain, embarrassed, frightened or worried about a family member. Respect their dignity by:
 
-Never enter false information into the hospital system or intentionally mislead a patient.
+- Speaking quietly when personal information is involved.
+- Avoiding jokes, judgement or comments about a patient's condition.
+- Not discussing sensitive details where other visitors can hear.
+- Offering appropriate assistance to older people or people with disabilities.
+- Guiding sensitive enquiries to an authorised private area when available.
+- Avoiding unnecessary questions or collection of personal information.
+- Referring clinical questions to qualified staff.
 
-### Respect
+Do not make a patient repeat sensitive information in front of a queue if an approved private process is available.
 
-Treat everyone respectfully regardless of their financial position, education, language, age or background.
+## 8. Handling information requests
 
-### Responsibility
+If someone asks for a patient's diagnosis, report, admission status or contact details, do not disclose it merely because the person says they are a friend or relative.
 
-Complete assigned work carefully and report mistakes to the appropriate supervisor.
+A suitable response is:
 
-### Fairness
+> “I'm sorry, but patient information can only be shared through the hospital's authorised process. I can direct you to the appropriate staff member.”
 
-Do not give someone unfair priority because they are a friend, relative or influential person. Follow hospital procedures and authorised priority arrangements.
+If a caller asks whether a neighbour is admitted, follow the hospital's policy rather than confirming or denying the person's presence. If the request is from police, a court, media or a government authority, refer it to the designated officer.
 
-### Confidentiality
+## 9. Reporting a privacy breach or mistake
 
-Do not disclose patient information to unauthorised people.
+A privacy incident may include sending a document to the wrong recipient, losing a paper file, leaving a record visible to an unauthorised person or discovering that someone accessed a system without permission.
 
-### Integrity
+When an incident occurs:
 
-Never accept an improper payment or favour in exchange for special treatment.
+1. Do not conceal it or delete evidence.
+2. Inform the supervisor or designated privacy/security officer promptly.
+3. Follow the hospital's incident-reporting procedure.
+4. Record only the facts required by the approved procedure.
+5. Do not attempt unauthorised changes or investigate beyond your role.
 
-![Professional ethics principles for hospital front-office staff](images/05-professional-ethics-principles.svg)
+If you enter incorrect information, report the error and follow the authorised correction workflow. Do not silently overwrite an official record or remove an audit trail.
 
-## 7. Patient Confidentiality
+## 10. Practical scenarios
 
-Patient confidentiality means keeping a patient's personal and medical information private.
+### Scenario A: An angry attendant
 
-A hospital may hold information such as:
+**Attendant:** “We have been waiting for a long time. Why is the doctor not seeing the patient?”
 
-- Patient name and address.
-- Phone number.
-- Age and date of birth.
-- Medical history.
-- Diagnosis.
-- Laboratory reports.
-- Prescriptions.
-- Surgery details.
-- Admission and discharge information.
-- Insurance information.
+**Receptionist:** “I understand your concern and apologise for the inconvenience. Let me check the current status with the concerned department and update you.”
 
-This information must only be accessed, used or shared for authorised purposes according to hospital policy and applicable law.
+Do not argue, blame another employee or promise a time that has not been confirmed.
 
-**Example:** A patient's neighbour comes to reception and asks, "What disease does my neighbour have? I heard he was admitted here."
+### Scenario B: A visitor asks for a diagnosis
 
-Your response should be:
+**Visitor:** “My neighbour is admitted here. Tell me what disease they have.”
 
-"I'm sorry, but patient information is confidential. I cannot disclose medical or admission details without proper authorisation."
+**Receptionist:** “I'm sorry, but medical information is confidential. Information can only be shared through the hospital's authorised procedure.”
 
-You should not confirm or deny the patient's presence in the hospital unless the hospital's authorised disclosure procedure permits it.
+Do not confirm or deny the patient's presence unless the authorised policy permits it.
 
-## 8. How to Protect Patient Information
+### Scenario C: A patient complains about a staff member
 
-![Patient information protection at a secure hospital workstation](images/05-patient-information-protection.svg)
+**Patient:** “Yesterday someone at this counter spoke rudely to me.”
 
-Follow these practices:
+**Receptionist:** “I'm sorry you had that experience. May I understand what happened so I can refer your concern to the appropriate supervisor?”
 
-1. Never share your login ID or password.
-2. Lock your computer when leaving your desk.
-3. Do not leave patient files unattended.
-4. Do not discuss patient cases in public areas.
-5. Do not take unauthorised photographs of patient records.
-6. Do not send patient details through personal messaging accounts.
-7. Verify identity and authorisation before releasing documents.
-8. Do not access records out of curiosity.
-9. Dispose of confidential papers using approved procedures.
-10. Report accidental disclosure or suspected data breaches immediately.
+Listen without arguing. Follow the complaint process and do not promise an outcome outside your authority.
 
-**Important distinction:** Confidentiality does not mean hiding information from everyone. Authorised healthcare professionals may need relevant patient information to provide treatment. Your job is to follow the hospital's access and disclosure rules.
+### Scenario D: You entered an incorrect phone number
 
-## 9. Respecting Patient Dignity
+Do not hide the mistake. Inform the supervisor or follow the record-correction procedure, verify the correct information through an authorised source and make the correction only if your role permits it.
 
-Patients may be experiencing pain, fear, embarrassment or emotional distress.
+## 11. Sample administrative formats
 
-You should:
+The following are fictional training templates, not official hospital forms.
 
-- Speak respectfully.
-- Avoid making jokes about patients.
-- Avoid discussing sensitive medical matters loudly.
-- Never judge a patient.
-- Give elderly or disabled patients appropriate assistance.
-- Respect privacy when discussing personal information.
-- Ask for assistance if a patient needs support beyond your role.
+### Confidentiality declaration
 
-For example, if a patient is uncomfortable discussing a sensitive matter at the public reception counter, guide them to the appropriate private consultation or registration area according to hospital procedures.
+| Field | Entry |
+|---|---|
+| Employee name | __________________ |
+| Employee ID | __________________ |
+| Department | __________________ |
+| Date | __________________ |
 
-## 10. Practical Demonstrations
-
-### Situation 1: An Angry Attendant
-
-**Attendant:** We have been waiting for one hour. Why is the doctor not seeing the patient?
-
-**Receptionist:** I understand your concern. I apologise for the inconvenience.
-
-**Attendant:** Nobody is telling us anything!
-
-**Receptionist:** I understand. Let me check the current status with the concerned department and update you.
-
-**Attendant:** Please do it quickly.
-
-**Receptionist:** Certainly. I will check and get back to you as soon as possible.
-
-**What you learned:**
-
-- Do not argue.
-- Acknowledge the concern.
-- Do not invent an explanation.
-- Verify the situation.
-- Give an honest update.
-
-### Situation 2: Someone Asks for Confidential Information
-
-**Visitor:** My friend is admitted here. Tell me what disease he has.
-
-**Receptionist:** I'm sorry, but medical information is confidential.
-
-**Visitor:** I am his close friend!
-
-**Receptionist:** I understand. However, information can only be shared according to the hospital's authorisation procedure.
-
-**What you learned:** Friendship or personal relationships do not automatically provide access to medical information.
-
-### Situation 3: A Patient Complains About a Receptionist
-
-**Patient:** Yesterday, someone at this counter spoke very rudely to me.
-
-**Receptionist:** I'm sorry you had that experience. May I know what happened so I can direct your concern to the appropriate supervisor?
-
-**Patient:** I was not given proper information.
-
-**Receptionist:** I understand. I will help you find the correct information and explain the next steps.
-
-**What you learned:** Listen, remain calm and follow the hospital complaint procedure.
-
-### Situation 4: You Make a Mistake
-
-Suppose you accidentally enter an incorrect phone number in a patient's record.
-
-1. Do not hide the mistake.
-2. Inform your supervisor or follow the correction procedure.
-3. Verify the correct information using the approved process.
-4. Correct the record only if authorised.
-5. Check that the correction has been properly recorded.
-
-Never change important records secretly or delete information to conceal an error.
-
-## 11. Sample Documents and Formats
-
-These are illustrative training formats, not official hospital forms.
-
-### A. Patient Information Confidentiality Declaration
-
-**Patient Information Confidentiality Declaration**
-
-I understand that I may access confidential patient information while performing my duties.
-
-I agree to:
-
-- Access information only for authorised work.
-- Keep patient information private.
-- Never share login credentials.
-- Follow hospital policies.
-- Report suspected information breaches.
-- Avoid unauthorised copying or disclosure of records.
-
-**Employee Name:** __________________
-
-**Employee ID:** __________________
+**Declaration:** I understand that I may encounter confidential information while performing my duties. I will access it only for authorised work, protect my credentials, secure paper and digital records, follow hospital disclosure rules and report suspected incidents.
 
 **Signature:** __________________
 
-**Date:** __________________
+### Reception complaint register
 
-### B. Reception Complaint Register
-
-| Field | Fictional example |
+| Field | Example |
 |---|---|
-| Complaint ID | CMP-001 |
-| Date | 27 November 2026 |
-| Complaint type | Appointment delay |
-| Department | OPD |
+| Complaint reference | CMP-001 |
+| Date and time | 27 November 2026, 11:15 AM |
+| Complaint category | Appointment delay |
+| Concerned unit | OPD |
 | Action taken | Referred to OPD coordinator |
 | Status | Pending follow-up |
 
-Record only necessary information and use the hospital's approved complaint-management system.
+Record only what the approved complaint process requires. Do not include unnecessary medical details.
 
-## 12. Common Mistakes and How to Avoid Them
+## 12. Common mistakes and how to avoid them
 
 | Mistake | Better practice |
 |---|---|
-| Arguing with patients | Listen and respond calmly |
-| Sharing patient details | Follow confidentiality procedures |
-| Using a mobile phone while attending patients | Give patients your attention |
-| Making promises without confirmation | Verify information first |
-| Discussing patient cases publicly | Use authorised private communication channels |
-| Showing favouritism | Follow the same approved procedures for everyone |
-| Hiding mistakes | Report and correct them properly |
-| Making jokes about patients | Respect patient dignity |
-| Giving medical advice | Refer medical questions to clinical staff |
-| Leaving the computer unlocked | Lock the screen when unattended |
+| Arguing with an upset patient | Listen calmly and follow the complaint process. |
+| Sharing patient information with a friend or visitor | Follow authorisation and disclosure rules. |
+| Leaving the computer unlocked | Lock the screen before stepping away. |
+| Discussing a case in a public place | Use authorised private communication channels. |
+| Guessing doctor timings | Verify the current schedule. |
+| Hiding a data-entry mistake | Report it and follow the correction process. |
+| Showing favouritism | Apply approved procedures consistently. |
+| Leaving printouts at the shared printer | Collect and secure them promptly. |
+| Accepting an improper payment | Refuse and follow the reporting policy. |
 
-## 13. English Communication Practice
+## 13. English communication practice
 
 | Situation | Professional sentence |
 |---|---|
-| Greeting | Good morning. How may I assist you? |
-| Apology | I apologise for the inconvenience. |
-| Requesting patience | Kindly give me a moment. |
-| Checking information | Let me verify that for you. |
-| Uncertainty | I will confirm this with my supervisor. |
-| Confidentiality | I'm sorry, but this information is confidential. |
-| Complaint | I understand your concern. |
-| Assistance | How may I help you further? |
-| Directions | Please follow me. |
-| Closing | Thank you for your patience. |
+| Greeting | “Good morning. How may I assist you?” |
+| Apology | “I apologise for the inconvenience.” |
+| Checking information | “Let me verify that for you.” |
+| Uncertainty | “I will confirm this with my supervisor.” |
+| Confidentiality | “I'm sorry, but this information is confidential.” |
+| Complaint | “I understand your concern. Let me guide you through the complaint process.” |
+| Assistance | “How may I help you further?” |
 
-### Improve Your English
+Practise saying the sentences slowly and clearly. Simple, correct English is more useful than complicated language that is difficult to understand.
 
-Instead of saying:
+## 14. Role-play exercises
 
-- "Wait."
-- "I don't know."
-- "Go there."
-- "Not my work."
+1. **Impatient patient:** A patient is upset because the appointment is delayed. Acknowledge the concern, check the schedule and give an honest update.
+2. **Curious visitor:** Someone asks for the diagnosis of a person admitted to the hospital. Protect confidentiality and explain the authorised process.
+3. **Supervisor:** Your supervisor asks why an incorrect phone number was entered. Explain honestly and describe the correction process.
+4. **Elderly visitor:** An older visitor cannot find the department. Give clear directions and arrange appropriate assistance if required.
 
-Use:
+## 15. Lesson summary
 
-- "Kindly wait for a moment."
-- "Let me confirm that information."
-- "Please proceed to that department."
-- "Let me connect you with the concerned department."
+Professional front-office conduct rests on respect, honesty, responsibility, fairness, integrity and confidentiality. Protect paper and digital records, use only authorised access, handle enquiries according to policy, report mistakes promptly and refer clinical or sensitive questions to the appropriate staff. A receptionist supports patients administratively but does not make clinical decisions.
 
-These small improvements make your communication more professional.
+## 16. Practice exercises
 
-## 14. Role-Play Exercises
-
-Practise these conversations aloud.
-
-**Role-play A – The Impatient Patient:** A patient is angry because the appointment is delayed. Apologise, listen and explain how you will check the situation.
-
-**Role-play B – The Curious Visitor:** Someone asks for the diagnosis of a patient who is admitted. Politely refuse to disclose confidential information.
-
-**Role-play C – The Supervisor:** Your supervisor asks why you entered incorrect information into the patient record. Explain honestly what happened and how you will correct it.
-
-**Role-play D – The Elderly Patient:** An elderly person cannot understand where to go. Give simple, respectful directions.
-
-## 15. Professional Tips for Your First Job
-
-- Reach the hospital before your shift begins.
-- Learn the location of important departments.
-- Learn the names and roles of your supervisors.
-- Keep a small notebook for work-related instructions, without recording unnecessary patient information.
-- Learn the hospital's rules before operating its software.
-- Ask questions when you are uncertain.
-- Never pretend to know something you do not know.
-- Do not use your personal phone for unauthorised patient communication.
-- Maintain a helpful attitude even during busy hours.
-- Keep your work area organised.
-
-Being polite does not mean accepting abusive behaviour. If someone threatens or abuses you, remain calm and seek help from your supervisor or security according to hospital procedure.
-
-## 16. Lesson Summary
-
-Remember these six professional principles:
-
-| Principle | What it means at reception |
-|---|---|
-| Respect | Treat every patient with dignity |
-| Confidentiality | Protect patient information |
-| Fairness | Follow procedures without favouritism |
-| Communication | Speak politely and listen carefully |
-| Honesty | Never hide mistakes or provide false information |
-| Responsibility | Perform duties carefully and follow hospital policies |
-
-## 17. Practice Exercises
+Answer in your own words:
 
 1. What is professional behaviour?
 2. Why is patient confidentiality important?
-3. Can you share a patient's medical information with their friend? Explain.
-4. What should you do if you enter incorrect information into the hospital system?
+3. Can you share a patient's medical report with their friend? Explain.
+4. What should you do after entering incorrect information?
 5. How should you respond to an angry patient?
 6. What should you do if you do not know the answer to a patient's question?
 
-## 18. Interview Preparation
+## 17. Interview preparation
 
-### Question 1. What does professionalism mean to you?
+**Q1. What does professionalism mean to you?**
 
-**Suggested answer:** Professionalism means behaving respectfully, honestly and responsibly. As a hospital receptionist, I should communicate politely, help patients, maintain confidentiality and follow hospital rules.
+**Model answer:** Professionalism means behaving respectfully, honestly and responsibly. As a hospital receptionist, I should communicate politely, help patients, maintain confidentiality and follow hospital rules.
 
-### Question 2. How would you handle an angry patient?
+**Q2. How would you handle an angry patient?**
 
-**Suggested answer:** I would remain calm, listen carefully and understand the patient's concern. I would apologise for any inconvenience and try to provide the correct information or involve my supervisor.
+**Model answer:** I would remain calm, listen carefully and understand the patient's concern. I would apologise for any inconvenience, check the facts and involve my supervisor when necessary.
 
-### Question 3. What is patient confidentiality?
+**Q3. What is patient confidentiality?**
 
-**Suggested answer:** Patient confidentiality means protecting personal and medical information and sharing it only with authorised people according to hospital policy.
+**Model answer:** Patient confidentiality means protecting personal and medical information and sharing it only with authorised people according to hospital policy.
 
-### Question 4. What would you do if you made a mistake?
+**Q4. What would you do if you made a mistake?**
 
-**Suggested answer:** I would report the mistake to my supervisor, follow the correct procedure to fix it and take care to avoid repeating it.
+**Model answer:** I would report the mistake to my supervisor, follow the authorised correction process and take care to avoid repeating it.
 
-### Question 5. Why should we hire you as a fresher?
+**Q5. Why should we hire you as a fresher?**
 
-**Suggested answer:** I have a background in Information Technology and basic computer knowledge. Although I do not have previous hospital experience, I am willing to learn hospital procedures, improve my communication skills and perform my responsibilities sincerely.
+**Model answer:** I have a background in Information Technology and computer knowledge. Although I do not have previous hospital experience, I am willing to learn hospital procedures, improve my communication skills and perform my responsibilities sincerely.
 
-## 19. Knowledge Assessment
+## 18. Knowledge assessment
 
-The learner-facing quiz and separate explained answer key are provided in the assessment folders. Complete the test without consulting the answer key first.
+1. What does professional behaviour mean?
+2. A visitor asks about a patient's diagnosis. What should you do?
+3. What should you do after making a data-entry mistake?
+4. Which behaviour shows good body language?
+5. How should you respond to a patient who is angry about a delay?
+6. Should you share your hospital system password?
+7. What does integrity mean?
+8. What should you do if you do not know an answer?
 
-## 20. Lesson Completion Checklist
+## Chapter resources
 
-- [ ] I understand professional behaviour.
-- [ ] I know how to communicate politely.
-- [ ] I understand patient confidentiality.
-- [ ] I know how to protect digital and paper records.
-- [ ] I can handle an angry patient calmly.
-- [ ] I know how to report mistakes.
-- [ ] I understand workplace ethics.
+- [Chapter PDF](05-professional-behaviour-ethics-and-patient-confidentiality.pdf)
+- [Chapter library](README.md)
+- [Learner test](../assessments/chapter-tests/05-professional-behaviour-ethics-and-patient-confidentiality-test.md)
+- [Separate explained answer key](../assessments/answer-keys/05-professional-behaviour-ethics-and-patient-confidentiality-answer-key.md)
 
----
-
-## Chapter Resources
-
-[Chapter PDF](05-professional-behaviour-ethics-and-patient-confidentiality.pdf) · [Chapter Library](README.md) · [Assessment Index](../assessments/README.md) · [Chapter Test](../assessments/chapter-tests/05-professional-behaviour-ethics-and-patient-confidentiality-test.md) · [Separate Answer Key](../assessments/answer-keys/05-professional-behaviour-ethics-and-patient-confidentiality-answer-key.md)
+**Content status:** Expanded from the detailed lesson taught in the conversation. Assessment review and rendered-PDF inspection are tracked separately.
