@@ -14,6 +14,8 @@ In this chapter, you will act as a Hospital Front Office Executive during a comp
 
 Imagine that you have joined a hospital as a receptionist. Your shift begins at 9:00 AM. Your responsibility is to manage the reception desk professionally, accurately and calmly.
 
+![Full-day reception sequence from opening and registration through appointments, coordination and shift handover](images/29-full-day-reception-simulation.svg)
+
 ## 2. Your position and responsibilities
 
 **Designation:** Hospital Front Office Executive  
