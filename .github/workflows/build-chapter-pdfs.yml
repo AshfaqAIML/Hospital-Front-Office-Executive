@@ -36,6 +36,19 @@ jobs:
           python -m pip install -r tools/requirements-pdf.txt
       - name: Build chapter PDFs
         run: python tools/build_chapter_pdfs.py
+      - name: Upload batch PDFs for visual quality review
+        uses: actions/upload-artifact@v4
+        with:
+          name: batch-02-chapters-05-10-pdfs
+          path: |
+            content/chapters/05-professional-behaviour-ethics-and-patient-confidentiality.pdf
+            content/chapters/06-computer-fundamentals-for-hospital-receptionists.pdf
+            content/chapters/07-microsoft-word-documents-and-forms.pdf
+            content/chapters/08-microsoft-excel-patient-records-and-data-entry.pdf
+            content/chapters/09-email-internet-printing-and-scanning.pdf
+            content/chapters/10-data-accuracy-and-digital-record-management.pdf
+          if-no-files-found: error
+          retention-days: 1
       - name: Publish generated PDFs beside Markdown sources
         run: |
           git config user.name "github-actions[bot]"
