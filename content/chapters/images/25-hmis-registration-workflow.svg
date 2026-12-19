@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">Patient registration workflow in HMS/HMIS</title>
+<desc id="desc">An authorised user logs in, searches and verifies an existing patient, enters required details, reviews, saves and confirms completion. A new record is only created after an appropriate search.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#47627f"/></marker></defs>
+<rect width="1200" height="510" rx="24" fill="#f6f8fb"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#183653">HMS patient registration workflow</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="40" y="150" width="165" height="120" rx="16" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/><text x="122" y="195" font-size="22" font-weight="700" fill="#183653">Login</text><text x="122" y="230" font-size="18" fill="#304e6d">Own account</text>
+<rect x="235" y="150" width="165" height="120" rx="16" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/><text x="317" y="195" font-size="22" font-weight="700" fill="#183653">Search</text><text x="317" y="230" font-size="18" fill="#304e6d">Existing patient</text>
+<rect x="430" y="150" width="165" height="120" rx="16" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/><text x="512" y="195" font-size="22" font-weight="700" fill="#183653">Verify</text><text x="512" y="230" font-size="18" fill="#304e6d">Identity details</text>
+<rect x="625" y="150" width="165" height="120" rx="16" fill="#fff1e6" stroke="#b66b36" stroke-width="3"/><text x="707" y="195" font-size="22" font-weight="700" fill="#7d431f">Enter</text><text x="707" y="230" font-size="18" fill="#7d431f">Required details</text>
+<rect x="820" y="150" width="165" height="120" rx="16" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/><text x="902" y="195" font-size="22" font-weight="700" fill="#183653">Review</text><text x="902" y="230" font-size="18" fill="#304e6d">Check for errors</text>
+<rect x="1015" y="150" width="145" height="120" rx="16" fill="#e7f4ec" stroke="#38845b" stroke-width="3"/><text x="1087" y="195" font-size="22" font-weight="700" fill="#205b3a">Save</text><text x="1087" y="230" font-size="18" fill="#205b3a">Confirm</text>
+<path d="M205 210 H230 M400 210 H425 M595 210 H620 M790 210 H815 M985 210 H1010" stroke="#47627f" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<rect x="245" y="355" width="710" height="90" rx="17" fill="#edf0fa" stroke="#5e69a7" stroke-width="3"/>
+<text x="600" y="392" font-size="24" font-weight="700" fill="#343d78">Create a new record only when appropriate</text><text x="600" y="423" font-size="19" fill="#454d7a">Search first; do not create duplicates because a patient forgot the UHID</text>
+</g></svg>
