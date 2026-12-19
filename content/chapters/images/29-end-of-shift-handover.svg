@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="300" viewBox="0 0 950 300" role="img" aria-labelledby="title desc">
+<title id="title">End-of-shift handover</title>
+<desc id="desc">Steps for completing entries, preparing the activity report, reconciling payments if assigned, securing records and handing unresolved matters to the incoming shift.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#476581"/></marker><style>.b{fill:#f2f7fb;stroke:#41617d;stroke-width:2;rx:15}.h{font:700 18px Arial;fill:#17365d;text-anchor:middle}.s{font:14px Arial;fill:#334e68;text-anchor:middle}.a{stroke:#476581;stroke-width:3;fill:none;marker-end:url(#arrow)}</style></defs>
+<rect x="10" y="10" width="930" height="280" rx="18" fill="#fff" stroke="#d5e0ea"/>
+<g transform="translate(35 80)"><rect class="b" width="155" height="115"/><text class="h" x="77" y="42">Complete</text><text class="s" x="77" y="74">Pending entries</text></g><path class="a" d="M193 137 H215"/>
+<g transform="translate(220 80)"><rect class="b" width="155" height="115"/><text class="h" x="77" y="42">Report</text><text class="s" x="77" y="74">Shift summary</text></g><path class="a" d="M378 137 H400"/>
+<g transform="translate(405 80)"><rect class="b" width="155" height="115"/><text class="h" x="77" y="42">Reconcile</text><text class="s" x="77" y="74">If assigned</text></g><path class="a" d="M563 137 H585"/>
+<g transform="translate(590 80)"><rect class="b" width="155" height="115"/><text class="h" x="77" y="42">Secure</text><text class="s" x="77" y="74">Files and screens</text></g><path class="a" d="M748 137 H770"/>
+<g transform="translate(775 80)"><rect class="b" width="140" height="115"/><text class="h" x="70" y="42">Handover</text><text class="s" x="70" y="74">Pending matters</text></g>
+<text x="475" y="240" font-family="Arial" font-size="15" fill="#52677a" text-anchor="middle">Use approved records and protect patient confidentiality during handover.</text>
+</svg>

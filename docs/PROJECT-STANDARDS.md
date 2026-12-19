@@ -23,7 +23,7 @@ As appropriate, include introduction, learning objectives, prerequisite knowledg
 ## Canonical Markdown and generated PDFs
 
 - Full chapter Markdown under `content/chapters/` is the source of truth.
-- Store the corresponding PDF beside the Markdown source using the same chapter number (for example, `chapter-01.md` and `chapter-01.pdf`).
+- Name each chapter using a two-digit chapter number followed by a lowercase, hyphen-separated slug derived from the actual chapter heading (for example, `01-introduction-to-hospitals-and-their-departments.md`). Use the identical base name for the matching PDF.
 - Rebuild PDFs from the exact Markdown source and local images; do not hand-rewrite or shorten the PDF.
 - Include reciprocal links from the chapter to its PDF and from the chapter index to both.
 - Inspect rendered PDFs visually; a successful automated build is not proof of visual quality.

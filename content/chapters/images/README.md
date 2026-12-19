@@ -24,3 +24,14 @@ Original, editable SVG visuals embedded by relative path in course chapters.
 | `05-patient-information-protection.svg` | Chapter 05 – information protection |
 
 Keep diagrams local. When a diagram changes, rebuild and visually inspect every affected PDF.
+
+| `26-medical-records-lifecycle.svg` | Chapter 26 – record creation, verification, use, storage and retention |
+| `26-authorised-record-access.svg` | Chapter 26 – identity and authority checks before record release |
+| `27-registration-desk-workstation.svg` | Chapter 27 – equipment at a registration workstation |
+| `27-patient-registration-workflow.svg` | Chapter 27 – patient registration workflow |
+| `28-reception-operations-workflow.svg` | Chapter 28 – integrated appointments, queue, billing and coordination |
+| `28-daily-reception-shift-handover.svg` | Chapter 28 – end-of-shift reporting and handover |
+| `29-full-day-reception-simulation.svg` | Chapter 29 – full-day reception timeline |
+| `29-end-of-shift-handover.svg` | Chapter 29 – completing and handing over a shift |
+| `30-interview-preparation-framework.svg` | Chapter 30 – interview preparation framework |
+| `30-job-readiness-checklist.svg` | Chapter 30 – job-readiness domains |

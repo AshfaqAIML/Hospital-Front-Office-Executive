@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have expanded assessments with 7, 7, 10, 8 and 8 questions respectively (40 questions total). Chapters 06–31 retain five questions each (130 questions), giving 170 questions across the current assessment set. The new first-batch tests and answer keys require independent review before being marked Verified.
+The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have expanded assessments with 7, 7, 10, 8 and 8 questions respectively (40 questions total). Chapters 06–25 and the additional reference Chapter 31 retain five questions each (105 questions). Chapters 26–29 have ten questions each and Chapter 30 has twelve (52 questions). The current assessment set therefore contains 197 questions. Batch 06 tests and answer keys are aligned to the expanded chapter manuscripts; see the course status for the review state.
 
 # Chapter-End Tests
 
@@ -31,11 +31,11 @@ Question counts and suggested completion times are stated in each individual tes
 - [Chapter 23 test](chapter-tests/chapter-23-test.md) — [explained answer key](answer-keys/chapter-23-answer-key.md)
 - [Chapter 24 test](chapter-tests/chapter-24-test.md) — [explained answer key](answer-keys/chapter-24-answer-key.md)
 - [Chapter 25 test](chapter-tests/chapter-25-test.md) — [explained answer key](answer-keys/chapter-25-answer-key.md)
-- [Chapter 26 test](chapter-tests/chapter-26-test.md) — [explained answer key](answer-keys/chapter-26-answer-key.md)
-- [Chapter 27 test](chapter-tests/chapter-27-test.md) — [explained answer key](answer-keys/chapter-27-answer-key.md)
-- [Chapter 28 test](chapter-tests/chapter-28-test.md) — [explained answer key](answer-keys/chapter-28-answer-key.md)
-- [Chapter 29 test](chapter-tests/chapter-29-test.md) — [explained answer key](answer-keys/chapter-29-answer-key.md)
-- [Chapter 30 test](chapter-tests/chapter-30-test.md) — [explained answer key](answer-keys/chapter-30-answer-key.md)
+- [Chapter 26 test](chapter-tests/26-medical-records-documentation-and-confidentiality-test.md) — [explained answer key](answer-keys/26-medical-records-documentation-and-confidentiality-answer-key.md)
+- [Chapter 27 test](chapter-tests/27-practical-exercise-patient-registration-desk-test.md) — [explained answer key](answer-keys/27-practical-exercise-patient-registration-desk-answer-key.md)
+- [Chapter 28 test](chapter-tests/28-practical-exercise-appointments-billing-and-reception-management-test.md) — [explained answer key](answer-keys/28-practical-exercise-appointments-billing-and-reception-management-answer-key.md)
+- [Chapter 29 test](chapter-tests/29-full-hospital-reception-simulation-test.md) — [explained answer key](answer-keys/29-full-hospital-reception-simulation-answer-key.md)
+- [Chapter 30 test](chapter-tests/30-hospital-front-office-interview-preparation-and-final-assessment-test.md) — [explained answer key](answer-keys/30-hospital-front-office-interview-preparation-and-final-assessment-answer-key.md)
 - [Chapter 31 test](chapter-tests/chapter-31-test.md) — [explained answer key](answer-keys/chapter-31-answer-key.md)
 
 **Quality note:** The question sets are initial drafts. Independently review each stem, distractor, answer mapping and explanation before marking them Verified.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">Hospital registration desk workstation</title>
+<desc id="desc">Illustration of a front-office workstation with computer, printer, telephone, scanner and secure document area.</desc>
+<defs><style>
+.box{fill:#f3f7fb;stroke:#42627e;stroke-width:2;rx:16}.t{font:700 20px Arial;fill:#17365d;text-anchor:middle}.s{font:15px Arial;fill:#334e68;text-anchor:middle}
+</style></defs>
+<rect x="10" y="10" width="980" height="330" rx="18" fill="#fff" stroke="#d5e0ea"/>
+<g transform="translate(45 45)"><rect class="box" width="270" height="220"/><rect x="72" y="35" width="126" height="88" rx="8" fill="#dceaf5" stroke="#42627e" stroke-width="3"/><rect x="125" y="123" width="20" height="18" fill="#42627e"/><rect x="93" y="141" width="85" height="9" rx="4" fill="#42627e"/><rect x="49" y="163" width="172" height="27" rx="6" fill="#fff" stroke="#42627e" stroke-width="2"/><text class="t" x="135" y="28">Computer</text><text class="s" x="135" y="210">Authorised HMIS access</text></g>
+<g transform="translate(355 45)"><rect class="box" width="180" height="220"/><rect x="43" y="55" width="94" height="75" rx="8" fill="#e8f2f9" stroke="#42627e" stroke-width="3"/><rect x="56" y="32" width="68" height="29" rx="4" fill="#fff" stroke="#42627e" stroke-width="2"/><rect x="57" y="135" width="66" height="10" fill="#42627e"/><text class="t" x="90" y="28">Printer</text><text class="s" x="90" y="185">Slips and receipts</text></g>
+<g transform="translate(575 45)"><rect class="box" width="160" height="220"/><rect x="55" y="48" width="50" height="100" rx="10" fill="#e8f2f9" stroke="#42627e" stroke-width="3"/><path d="M67 64 Q80 78 94 64" stroke="#42627e" stroke-width="3" fill="none"/><text class="t" x="80" y="28">Phone</text><text class="s" x="80" y="185">Calls and enquiries</text></g>
+<g transform="translate(775 45)"><rect class="box" width="180" height="220"/><rect x="38" y="48" width="104" height="70" rx="8" fill="#e8f2f9" stroke="#42627e" stroke-width="3"/><path d="M48 104 L90 62 L132 104" stroke="#42627e" stroke-width="2" fill="none"/><text class="t" x="90" y="28">Scanner</text><text class="s" x="90" y="150">Authorised document</text><text class="s" x="90" y="175">scanning</text></g>
+<text x="500" y="305" font-family="Arial" font-size="16" fill="#52677a" text-anchor="middle">Keep documents secure, screens protected and access limited to authorised work.</text>
+</svg>

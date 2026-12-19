@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Patient registration workflow</title>
+<desc id="desc">A registration workflow showing greeting, patient requirement, existing-record search, identity verification, entry and review, saving and patient guidance.</desc>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#476581"/></marker><style>
+.b{fill:#f2f7fb;stroke:#41617d;stroke-width:2;rx:14}.t{font:700 18px Arial;fill:#17365d;text-anchor:middle}.s{font:14px Arial;fill:#334e68;text-anchor:middle}.a{stroke:#476581;stroke-width:3;fill:none;marker-end:url(#ar)}
+</style></defs>
+<rect x="10" y="10" width="980" height="310" rx="18" fill="#fff" stroke="#d5e0ea"/>
+<g transform="translate(30 90)"><rect class="b" width="135" height="120"/><text class="t" x="67" y="48">Welcome</text><text class="s" x="67" y="78">Greet and</text><text class="s" x="67" y="99">listen</text></g><path class="a" d="M168 150 H190"/>
+<g transform="translate(195 90)"><rect class="b" width="135" height="120"/><text class="t" x="67" y="48">Understand</text><text class="s" x="67" y="78">Confirm the</text><text class="s" x="67" y="99">requirement</text></g><path class="a" d="M333 150 H355"/>
+<g transform="translate(360 90)"><rect class="b" width="135" height="120"/><text class="t" x="67" y="48">Search</text><text class="s" x="67" y="78">Check existing</text><text class="s" x="67" y="99">record</text></g><path class="a" d="M498 150 H520"/>
+<g transform="translate(525 90)"><rect class="b" width="135" height="120"/><text class="t" x="67" y="48">Verify</text><text class="s" x="67" y="78">Use approved</text><text class="s" x="67" y="99">identifiers</text></g><path class="a" d="M663 150 H685"/>
+<g transform="translate(690 90)"><rect class="b" width="135" height="120"/><text class="t" x="67" y="48">Enter &amp; review</text><text class="s" x="67" y="78">Check required</text><text class="s" x="67" y="99">information</text></g><path class="a" d="M828 150 H850"/>
+<g transform="translate(855 90)"><rect class="b" width="115" height="120"/><text class="t" x="57" y="48">Save</text><text class="s" x="57" y="78">Guide the</text><text class="s" x="57" y="99">patient</text></g>
+<text x="500" y="265" font-family="Arial" font-size="16" fill="#52677a" text-anchor="middle">Do not create a duplicate record; emergencies must be escalated without delaying care for routine registration.</text>
+</svg>

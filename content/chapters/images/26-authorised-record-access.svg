@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc">
+  <title id="title">Authorised medical record access</title>
+  <desc id="desc">A decision workflow showing that a record request must be checked, identity and authority verified, approved and logged before release. Unverified requests are referred or declined under policy.</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#496781"/></marker>
+    <style>
+      .step{fill:#f1f6fa;stroke:#42627e;stroke-width:2;rx:14}
+      .decision{fill:#fff8e8;stroke:#b27a22;stroke-width:2}
+      .ok{fill:#edf8f1;stroke:#32845b;stroke-width:2;rx:14}
+      .no{fill:#fff1f0;stroke:#b94a48;stroke-width:2;rx:14}
+      .h{font:700 20px Arial,sans-serif;fill:#17365d;text-anchor:middle}
+      .b{font:16px Arial,sans-serif;fill:#334e68;text-anchor:middle}
+      .line{stroke:#496781;stroke-width:3;fill:none;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect x="10" y="10" width="980" height="380" rx="20" fill="#fff" stroke="#d5e0ea"/>
+  <rect class="step" x="35" y="130" width="175" height="105"/>
+  <text class="h" x="122" y="170">Request</text><text class="b" x="122" y="200">Identify document</text>
+  <path class="line" d="M215 183 H255"/>
+  <rect class="step" x="260" y="130" width="185" height="105"/>
+  <text class="h" x="352" y="170">Verify</text><text class="b" x="352" y="200">Identity and authority</text>
+  <path class="line" d="M450 183 H485"/>
+  <polygon class="decision" points="565,115 645,183 565,251 485,183"/>
+  <text class="h" x="565" y="178">Approved?</text><text class="b" x="565" y="202">Under policy</text>
+  <path class="line" d="M650 183 H695"/>
+  <rect class="ok" x="700" y="130" width="245" height="105"/>
+  <text class="h" x="822" y="170">Release safely</text><text class="b" x="822" y="200">Record release / audit</text>
+  <path class="line" d="M565 255 V315 H705"/>
+  <rect class="no" x="710" y="275" width="235" height="75"/>
+  <text class="h" x="827" y="305">Do not release</text><text class="b" x="827" y="330">Refer or clarify request</text>
+  <text x="664" y="170" font-family="Arial" font-size="14" fill="#32845b">Yes</text>
+  <text x="578" y="285" font-family="Arial" font-size="14" fill="#b94a48">No / unclear</text>
+  <text x="490" y="370" font-family="Arial" font-size="15" fill="#52677a" text-anchor="middle">Never disclose records solely because a caller claims to be a relative.</text>
+</svg>
