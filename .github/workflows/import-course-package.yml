@@ -28,9 +28,9 @@ jobs:
           python-version: "3.12"
       - name: Expand the prepared source archive
         run: |
-          cat incoming/package.b64.part* > /tmp/hospital-course.tar.gz.b64
-          base64 --decode /tmp/hospital-course.tar.gz.b64 > /tmp/hospital-course.tar.gz
-          tar -xzf /tmp/hospital-course.tar.gz -C .
+          cat incoming/package.b64.part* > /tmp/hospital-course.tar.xz.b64
+          base64 --decode /tmp/hospital-course.tar.xz.b64 > /tmp/hospital-course.tar.xz
+          tar -xJf /tmp/hospital-course.tar.xz -C .
           rm -rf incoming
       - name: Install PDF dependencies
         run: |
