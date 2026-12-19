@@ -207,7 +207,7 @@ A registration receipt may contain the following details.
 | UHID | HSP-000125 |
 | Department | General Medicine |
 | Visit type | New patient |
-| Registration fee | ₹100 |
+| Registration fee | INR 100 |
 
 Before providing a receipt, check the patient name, UHID, receipt number, date, department, fee amount and payment status. This is an illustrative format only, not a valid payment receipt.
 

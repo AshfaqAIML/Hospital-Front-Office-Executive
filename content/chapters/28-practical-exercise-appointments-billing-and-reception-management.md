@@ -168,29 +168,29 @@ Imagine that you are assisting the billing department.
 
 | Service | Amount |
 |---|---:|
-| Registration | ₹100 |
-| Consultation | ₹600 |
-| Blood test | ₹800 |
-| X-ray | ₹500 |
-| **Total** | **₹2,000** |
+| Registration | INR 100 |
+| Consultation | INR 600 |
+| Blood test | INR 800 |
+| X-ray | INR 500 |
+| **Total** | **INR 2,000** |
 
 Calculation:
 
-100 + 600 + 800 + 500 = ₹2,000.
+100 + 600 + 800 + 500 = INR 2,000.
 
 ### Applying an authorised discount
 
 Suppose an authorised discount of 10% applies.
 
-- Subtotal: ₹2,000.
-- Discount: ₹200.
-- Net payable: ₹1,800.
+- Subtotal: INR 2,000.
+- Discount: INR 200.
+- Net payable: INR 1,800.
 
 The calculation is:
 
-2,000 × 10 ÷ 100 = ₹200.
+2,000 × 10 ÷ 100 = INR 200.
 
-2,000 − 200 = ₹1,800.
+2,000 − 200 = INR 1,800.
 
 A discount must be approved according to hospital policy. Do not independently change charges or apply discounts.
 
@@ -207,22 +207,22 @@ A discount must be approved according to hospital policy. Do not independently c
 
 ## 8. Exercise F – Cash, card and UPI payment management
 
-Suppose the patient needs to pay ₹1,800.
+Suppose the patient needs to pay INR 1,800.
 
 ### Example: Split payment
 
 The patient pays:
 
-- Cash: ₹500.
-- UPI: ₹1,300.
+- Cash: INR 500.
+- UPI: INR 1,300.
 
 Total received:
 
-500 + 1,300 = ₹1,800.
+500 + 1,300 = INR 1,800.
 
 Remaining balance:
 
-1,800 − 1,800 = ₹0.
+1,800 − 1,800 = INR 0.
 
 The bill is fully paid only after both payment components have been successfully verified and recorded.
 
@@ -353,7 +353,7 @@ Practise a complete reception workflow using one fictional patient.
 - Mobile: 9876501234.
 - Department: Cardiology.
 - Patient type: New.
-- Consultation fee: ₹600.
+- Consultation fee: INR 600.
 
 **Patient:** Good morning. I want to consult a cardiologist.  
 **Receptionist:** Good morning. Certainly. Have you visited our hospital before?  
@@ -362,7 +362,7 @@ Practise a complete reception workflow using one fictional patient.
 **Patient:** Sara Khan, 9876501234.  
 **Receptionist:** Thank you. I will search for an existing record and complete the appropriate registration process.  
 **Patient:** How much is the consultation fee?  
-**Receptionist:** The displayed consultation fee is ₹600.  
+**Receptionist:** The displayed consultation fee is INR 600.  
 **Patient:** Can I pay through UPI?  
 **Receptionist:** Yes. UPI payment is available through our authorised payment system.  
 **Patient:** Thank you.  
@@ -393,7 +393,7 @@ This example combines registration, billing, payment and patient guidance. In re
 - Would you like to reschedule your appointment?
 
 ### Billing
-- Your total bill is ₹1,800.
+- Your total bill is INR 1,800.
 - Which payment method would you prefer?
 - Please keep your payment receipt.
 
@@ -459,11 +459,11 @@ Choose one answer for each question. The separate answer key provides explanatio
    C. Ignore the request.  
    D. Cancel another patient's booking.
 
-4. A bill is ₹2,000 and an authorised discount is 10%. What is the final amount?  
-   A. ₹1,900.  
-   B. ₹1,800.  
-   C. ₹1,000.  
-   D. ₹2,200.
+4. A bill is INR 2,000 and an authorised discount is 10%. What is the final amount?  
+   A. INR 1,900.  
+   B. INR 1,800.  
+   C. INR 1,000.  
+   D. INR 2,200.
 
 5. What should you do before marking a UPI payment as successful?  
    A. Accept a screenshot as proof in every case.  

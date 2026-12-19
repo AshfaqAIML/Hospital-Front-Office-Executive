@@ -192,12 +192,12 @@ A patient completes an OPD consultation and visits the billing counter.
 
 | Service | Amount |
 |---|---:|
-| Registration | ₹100 |
-| Consultation | ₹600 |
-| Laboratory test | ₹900 |
-| **Total** | **₹1,600** |
+| Registration | INR 100 |
+| Consultation | INR 600 |
+| Laboratory test | INR 900 |
+| **Total** | **INR 1,600** |
 
-The patient wants to pay ₹1,600 through UPI.
+The patient wants to pay INR 1,600 through UPI.
 
 ### Your responsibilities
 
@@ -216,7 +216,7 @@ The patient wants to pay ₹1,600 through UPI.
 | Receipt number | REC-000701 |
 | Patient | Aamir Ahmad |
 | UHID | HSP-000201 |
-| Bill amount | ₹1,600 |
+| Bill amount | INR 1,600 |
 | Payment method | UPI |
 | Payment status | Successful |
 
@@ -406,7 +406,7 @@ Read each situation and choose the best action. These scenarios reinforce the ad
 **Patient:** Is the doctor available today?  
 **Receptionist:** I will check the current schedule and appointment slots.  
 **Patient:** How much is the consultation fee?  
-**Receptionist:** The displayed consultation fee is ₹600.  
+**Receptionist:** The displayed consultation fee is INR 600.  
 **Patient:** Can I pay through UPI?  
 **Receptionist:** Yes, UPI payment is available through our authorised system.  
 **Patient:** Thank you.  
