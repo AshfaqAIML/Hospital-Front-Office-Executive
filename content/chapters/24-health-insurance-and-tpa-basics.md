@@ -6,6 +6,9 @@
 
 > **Scope and safety:** This chapter provides introductory administrative information. Insurance coverage depends on the specific policy, applicable rules, insurer decisions and hospital procedures. Reception staff must not approve claims, guarantee cashless treatment, interpret exclusions beyond their role or promise settlement.
 
+
+> **Examples:** Names, identifiers, schedules, amounts and situations used in this chapter are fictional training examples.
+
 ## 1. Lesson introduction
 
 Many patients use health insurance to help pay eligible medical expenses. A patient may have a cashless facility at a network hospital, or may pay the bill and later submit a reimbursement claim. In both cases, the policy terms and insurer's decision matter.

@@ -6,6 +6,9 @@
 
 > **Scope and safety:** This chapter teaches introductory billing concepts and administrative workflows. Hospital-approved tariffs, authorised staff instructions, insurer decisions and applicable law take precedence. Reception staff must not independently change charges, approve discounts or refunds, interpret clinical needs or promise insurance coverage.
 
+
+> **Examples:** Names, identifiers, schedules, amounts and situations used in this chapter are fictional training examples.
+
 ## 1. Lesson introduction
 
 Hospital billing is the process of recording charges for services provided to a patient and calculating the amount payable. A patient may receive consultation, tests, medicines, a room, procedures or other hospital services. Each applicable charge must be associated with the correct patient and visit or admission record.

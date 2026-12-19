@@ -6,6 +6,9 @@
 
 > **Scope and safety:** This chapter introduces hospital software from an administrative user's perspective. Actual features and permissions vary by hospital and software provider. Use only authorised accounts and follow the hospital's data-security, downtime and record-correction procedures. Do not access patient records out of curiosity or perform clinical tasks outside your role.
 
+
+> **Examples:** Names, identifiers, schedules, amounts and situations used in this chapter are fictional training examples.
+
 ## 1. Lesson introduction
 
 Modern hospitals use computer systems to support patient registration, appointments, billing, admission, laboratory, radiology, pharmacy, records and administration. Managing all these activities using paper registers alone can be difficult.

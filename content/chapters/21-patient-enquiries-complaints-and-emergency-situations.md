@@ -6,6 +6,9 @@
 
 > **Scope and safety:** This chapter teaches administrative recognition, communication and escalation. Hospital-specific policies, authorised staff instructions and applicable law take precedence. Reception staff must not diagnose, clinically assess, triage, prescribe, interpret medical findings or decide treatment. Emergency assistance must not be delayed for routine registration, payment or insurance formalities.
 
+
+> **Examples:** Names, identifiers, schedules, amounts and situations used in this chapter are fictional training examples.
+
 ## 1. Lesson introduction
 
 A hospital front office receives questions and requests throughout the day. Patients and attendants may ask about doctor availability, OPD timings, appointments, admission, billing, insurance, visiting rules, laboratory services, radiology, directions and many other matters.

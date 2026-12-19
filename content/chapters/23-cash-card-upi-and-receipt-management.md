@@ -6,6 +6,9 @@
 
 > **Scope and safety:** Follow hospital cash-control, payment, reconciliation and refund procedures. Use only authorised merchant accounts and equipment. Never request or store a PIN, OTP, CVV or banking password. Report every discrepancy rather than concealing or adjusting it without authority.
 
+
+> **Examples:** Names, identifiers, schedules, amounts and situations used in this chapter are fictional training examples.
+
 ## 1. Lesson introduction
 
 Hospitals may accept payments through cash, debit cards, credit cards, UPI, bank transfer or other approved methods. A billing or front-office employee who is authorised to process payments must record each transaction accurately and provide the correct receipt.
