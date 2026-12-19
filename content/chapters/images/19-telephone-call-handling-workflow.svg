@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Telephone call handling workflow</title>
+<desc id="svg-desc">Reception answers and identifies the hospital, listens to the enquiry, verifies the next action, then answers, transfers, records a message or escalates an emergency.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker>
+  <style>
+    .heading{font:700 28px Arial,sans-serif;fill:#17365D}
+    .box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}
+    .blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}
+    .green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}
+    .amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}
+    .red{fill:#FCECEB;stroke:#B75D58;stroke-width:2;rx:16}
+    .label{font:700 20px Arial,sans-serif;fill:#17365D}
+    .body{font:16px Arial,sans-serif;fill:#34495E}
+    .small{font:14px Arial,sans-serif;fill:#52677B}
+    .arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">Telephone call handling workflow</text>
+
+<rect x="330" y="76" width="340" height="72" class="blue"/><text x="500" y="106" text-anchor="middle" class="label">Answer and identify</text><text x="500" y="130" text-anchor="middle" class="body">Greet and name the desk</text>
+<path d="M500 148 V184" class="arrow"/>
+<rect x="330" y="191" width="340" height="72" class="box"/><text x="500" y="221" text-anchor="middle" class="label">Listen to the enquiry</text><text x="500" y="245" text-anchor="middle" class="body">Understand the caller's need</text>
+<path d="M500 263 V300" class="arrow"/>
+<rect x="330" y="307" width="340" height="72" class="amber"/><text x="500" y="337" text-anchor="middle" class="label">Verify and choose action</text><text x="500" y="361" text-anchor="middle" class="body">Check authorised information</text>
+<path d="M500 379 V414" class="arrow"/>
+<rect x="40" y="430" width="210" height="105" class="green"/><text x="145" y="468" text-anchor="middle" class="label">Answer</text><text x="145" y="495" text-anchor="middle" class="body">Verified information</text>
+<rect x="280" y="430" width="210" height="105" class="blue"/><text x="385" y="468" text-anchor="middle" class="label">Transfer</text><text x="385" y="495" text-anchor="middle" class="body">Correct extension</text>
+<rect x="520" y="430" width="210" height="105" class="amber"/><text x="625" y="468" text-anchor="middle" class="label">Message</text><text x="625" y="495" text-anchor="middle" class="body">Record accurately</text>
+<rect x="760" y="430" width="200" height="105" class="red"/><text x="860" y="468" text-anchor="middle" class="label">Emergency</text><text x="860" y="495" text-anchor="middle" class="body">Alert clinical staff now</text>
+<path d="M500 414 L145 430" class="arrow"/><path d="M500 414 L385 430" class="arrow"/><path d="M500 414 L625 430" class="arrow"/><path d="M500 414 L860 430" class="arrow"/>
+<text x="500" y="584" text-anchor="middle" class="small">Do not delay an emergency response for routine registration, payment or insurance steps.</text>
+</svg>

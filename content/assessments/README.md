@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have expanded assessments with 7, 7, 10, 8 and 8 questions respectively (40 questions total). Chapters 06–31 retain five questions each (130 questions), giving 170 questions across the current assessment set. The new first-batch tests and answer keys require independent review before being marked Verified.
+The assessment area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions total; Chapters 16–20 have expanded 10-question assessments (50 questions); Chapters 06–15 and 21–31 retain five questions each (105 questions). The current assessment set contains 195 questions. The expanded Batch 01 and Batch 04 tests and answer keys require independent review before being marked Verified.
 
 # Chapter-End Tests
 
@@ -21,11 +21,11 @@ Question counts and suggested completion times are stated in each individual tes
 - [Chapter 13 test](chapter-tests/chapter-13-test.md) — [explained answer key](answer-keys/chapter-13-answer-key.md)
 - [Chapter 14 test](chapter-tests/chapter-14-test.md) — [explained answer key](answer-keys/chapter-14-answer-key.md)
 - [Chapter 15 test](chapter-tests/chapter-15-test.md) — [explained answer key](answer-keys/chapter-15-answer-key.md)
-- [Chapter 16 test](chapter-tests/chapter-16-test.md) — [explained answer key](answer-keys/chapter-16-answer-key.md)
-- [Chapter 17 test](chapter-tests/chapter-17-test.md) — [explained answer key](answer-keys/chapter-17-answer-key.md)
-- [Chapter 18 test](chapter-tests/chapter-18-test.md) — [explained answer key](answer-keys/chapter-18-answer-key.md)
-- [Chapter 19 test](chapter-tests/chapter-19-test.md) — [explained answer key](answer-keys/chapter-19-answer-key.md)
-- [Chapter 20 test](chapter-tests/chapter-20-test.md) — [explained answer key](answer-keys/chapter-20-answer-key.md)
+- [Chapter 16 test](chapter-tests/patient-guidance-and-department-coordination-test.md) — [explained answer key](answer-keys/patient-guidance-and-department-coordination-answer-key.md)
+- [Chapter 17 test](chapter-tests/professional-communication-skills-test.md) — [explained answer key](answer-keys/professional-communication-skills-answer-key.md)
+- [Chapter 18 test](chapter-tests/english-for-hospital-receptionists-test.md) — [explained answer key](answer-keys/english-for-hospital-receptionists-answer-key.md)
+- [Chapter 19 test](chapter-tests/telephone-etiquette-and-call-management-test.md) — [explained answer key](answer-keys/telephone-etiquette-and-call-management-answer-key.md)
+- [Chapter 20 test](chapter-tests/handling-difficult-patients-and-their-attendants-test.md) — [explained answer key](answer-keys/handling-difficult-patients-and-their-attendants-answer-key.md)
 - [Chapter 21 test](chapter-tests/chapter-21-test.md) — [explained answer key](answer-keys/chapter-21-answer-key.md)
 - [Chapter 22 test](chapter-tests/chapter-22-test.md) — [explained answer key](answer-keys/chapter-22-answer-key.md)
 - [Chapter 23 test](chapter-tests/chapter-23-test.md) — [explained answer key](answer-keys/chapter-23-answer-key.md)

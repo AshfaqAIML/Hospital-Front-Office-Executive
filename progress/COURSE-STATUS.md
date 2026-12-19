@@ -14,7 +14,7 @@
 - [x] Five learner-facing tests and five separate answer keys created from the chapter knowledge checks (40 questions total: 7, 7, 10, 8 and 8).
 - [x] All 40 question stems, answer options, correct-answer mappings and explanations reviewed against the chapter material; every test has a matching answer-key question count.
 - [x] Relative image, PDF, test, answer-key and navigation links checked for the five chapters and repository indexes; no unresolved paths remain in the reviewed batch.
-- [x] Chapters 06–31 and their existing chapter content remain unchanged by this batch.
+- [x] Chapters 06–15 and 21–31 and their existing chapter content remain unchanged by Batch 01.
 - [x] PDF page rendering and visual review completed in GitHub Actions run `50505293293` (46 pages across Chapters 01–05). The selective-build guard passed in run `50506351138`; a docs-only push did not regenerate PDFs.
 - [ ] Pull request review and merge are pending; this batch has not been merged into `main`.
 
@@ -36,3 +36,25 @@
 - **Published:** confirmed on the remote branch.
 
 Do not equate successful publication with formal certification or learner mastery. Batch 01 is reviewed and published on its feature branch; it is not merged into main.
+
+
+## Batch 04 - Chapters 16-20
+
+**Branch:** `batch-04-chapters-16-20`  
+**Range:** Chapters 16-20  
+**Status at transfer:** Expanded full manuscripts transferred from the detailed lessons developed in the conversation. Two original SVG illustrations per chapter are embedded locally. Ten-question learner tests and separate explained answer keys have been prepared. Matching PDFs are pending the repository's GitHub Actions build and visual QA.
+
+| Chapter | Canonical Markdown | Assessment |
+|---|---|---|
+| 16 | `16-patient-guidance-and-department-coordination.md` | 10-question test and separate explained key |
+| 17 | `17-professional-communication-skills.md` | 10-question test and separate explained key |
+| 18 | `18-english-for-hospital-receptionists.md` | 10-question test and separate explained key |
+| 19 | `19-telephone-etiquette-and-call-management.md` | 10-question test and separate explained key |
+| 20 | `20-handling-difficult-patients-and-their-attendants.md` | 10-question test and separate explained key |
+
+- Complete chapter Markdown replaces the previous short draft summaries; previous short summaries were not used as substitutes.
+- Eleven original SVG files (2, 3, 2, 2 and 2 respectively) are embedded in the five chapter Markdown files. Each SVG includes a `viewBox`, `<title>` and `<desc>`.
+- Legacy `chapter-16` through `chapter-20` chapter, PDF, test and answer-key paths are replaced by heading-based filenames.
+- The PDFs must be generated from canonical Markdown by `tools/build_chapter_pdfs.py` through GitHub Actions.
+- PDF page rendering, visual review, workflow results and existence of the generated PDFs remain pending until the branch workflow completes.
+- The batch branch is not merged into `main`; pull-request review is separate.

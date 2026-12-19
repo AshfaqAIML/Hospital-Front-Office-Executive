@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Reception English conversation flow</title>
+<desc id="svg-desc">A simple reception conversation progresses from greeting to understanding the request, checking details, explaining the next step and confirming understanding.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker>
+  <style>
+    .heading{font:700 28px Arial,sans-serif;fill:#17365D}
+    .box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}
+    .blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}
+    .green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}
+    .amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}
+    .red{fill:#FCECEB;stroke:#B75D58;stroke-width:2;rx:16}
+    .label{font:700 20px Arial,sans-serif;fill:#17365D}
+    .body{font:16px Arial,sans-serif;fill:#34495E}
+    .small{font:14px Arial,sans-serif;fill:#52677B}
+    .arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">Reception English conversation flow</text>
+
+<rect x="320" y="88" width="360" height="78" class="blue"/><text x="500" y="120" text-anchor="middle" class="label">1. Greet</text><text x="500" y="145" text-anchor="middle" class="body">Good morning. How may I help?</text>
+<path d="M500 166 V205" class="arrow"/>
+<rect x="320" y="212" width="360" height="78" class="box"/><text x="500" y="244" text-anchor="middle" class="label">2. Understand the request</text><text x="500" y="269" text-anchor="middle" class="body">Which service or department?</text>
+<path d="M500 290 V329" class="arrow"/>
+<rect x="320" y="336" width="360" height="78" class="amber"/><text x="500" y="368" text-anchor="middle" class="label">3. Verify details</text><text x="500" y="393" text-anchor="middle" class="body">Check authorised information</text>
+<path d="M500 414 V453" class="arrow"/>
+<rect x="320" y="460" width="360" height="78" class="green"/><text x="500" y="492" text-anchor="middle" class="label">4. Explain next step</text><text x="500" y="517" text-anchor="middle" class="body">Give simple, accurate instructions</text>
+<text x="500" y="582" text-anchor="middle" class="small">Confirm the patient understands. Refer clinical questions to qualified staff.</text>
+</svg>
