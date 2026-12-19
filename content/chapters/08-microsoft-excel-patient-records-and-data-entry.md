@@ -241,6 +241,8 @@ Expected results are 8 total records, 4 Cardiology, 5 New, 3 Returning and 2 Der
 
 ## 10. Data Validation: create a dropdown
 
+![Excel data validation dropdown with controlled New and Returning entries](images/08-excel-data-validation-dropdown.svg)
+
 Data Validation can restrict what users enter into a cell. For a practice Visit Type column, you can create a dropdown that contains New and Returning.
 
 1. Select the cells where the dropdown is needed.
