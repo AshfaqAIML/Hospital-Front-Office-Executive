@@ -220,7 +220,7 @@ Cancellation means removing or cancelling a booking according to the hospital's 
 
 ![Rescheduling and cancellation workflow showing booking verification, policy check, update and confirmation](images/13-reschedule-cancel-process.svg)
 
-![Rescheduling and cancellation workflow showing booking verification, policy check, update and confirmation](images/13-reschedule-cancel-process.svg)
+
 
 ### Cancellation workflow
 
