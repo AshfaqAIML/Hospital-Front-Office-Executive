@@ -5,22 +5,34 @@
 **Canonical chapter folder:** `content/chapters/`  
 **Numbered chapters:** 31 (30 core lessons plus one diagnostic-tests reference chapter)
 
-## Imported content
+## Batch 01 – Chapters 01–05
 
-- [x] Chapters 01–05 expanded from the detailed lessons developed in the conversation and stored under two-digit, chapter-heading-based Markdown filenames.
-- [x] 14 original SVG illustrations are embedded in the five chapter manuscripts; all have a `viewBox`, `<title>` and `<desc>`. The four pre-existing repository diagrams are retained.
-- [x] Matching title-based PDFs generated beside all five Markdown chapters using the repository PDF builder.
-- [x] Final PDF page render and visual review completed: Chapter 01 – 8 pages; Chapter 02 – 10 pages; Chapter 03 – 9 pages; Chapter 04 – 10 pages; Chapter 05 – 9 pages (46 pages total). Diagrams are visible; no clipped content was found in the page review.
-- [x] Five learner-facing tests and five separate answer keys created from the chapter knowledge checks (40 questions total: 7, 7, 10, 8 and 8).
-- [x] All 40 question stems, answer options, correct-answer mappings and explanations reviewed against the chapter material; every test has a matching answer-key question count.
-- [x] Relative image, PDF, test, answer-key and navigation links checked for the five chapters and repository indexes; no unresolved paths remain in the reviewed batch.
-- [x] Chapters 06–31 and their existing chapter content remain unchanged by this batch.
-- [x] PDF page rendering and visual review completed in GitHub Actions run `50505293293` (46 pages across Chapters 01–05). The selective-build guard passed in run `50506351138`; a docs-only push did not regenerate PDFs.
-- [ ] Pull request review and merge are pending; this batch has not been merged into `main`.
+- [x] Five expanded chapter manuscripts with title-based filenames.
+- [x] Original local SVG illustrations embedded in Markdown.
+- [x] Matching PDFs generated and 46 pages rendered and visually reviewed.
+- [x] Five learner tests and five separate explained answer keys (40 questions).
+- [x] Indexes and relative links updated.
+- [x] Batch 01 merged to `main` through PR #1.
+
+## Batch 02 – Chapters 06–10
+
+- [x] Existing chapter drafts, PDFs, tests and answer keys retained.
+- [ ] Expanded title-based manuscript transfer and full visual review remain outside the scope of Batch 03.
+
+## Batch 03 – Chapters 11–15
+
+- [x] Full expanded manuscripts transferred from the detailed lessons developed in the conversation.
+- [x] Title-based Markdown filenames created for all five chapters.
+- [x] Sixteen original SVG illustrations embedded in the five Markdown manuscripts.
+- [x] Ten-question learner-facing test created for each chapter (50 questions total).
+- [x] Separate teacher answer key with explanations created for each chapter.
+- [x] Chapter, subject, assessment and image indexes updated.
+- [ ] Matching PDFs and all 47 rendered pages must be generated and checked on the remote branch before the batch is marked Verified.
+- [ ] Pull request review and merge are pending; this batch must not be merged automatically.
 
 ## Build and publication
 
-- Batch 01 branch: `batch-01-chapters-01-05`.
+- Batch 03 branch: `batch-03-chapters-11-15`.
 - PDF builder: `tools/build_chapter_pdfs.py`.
 - Dependencies: `tools/requirements-pdf.txt`.
 - Workflow: `.github/workflows/build-chapter-pdfs.yml`.
@@ -35,4 +47,4 @@
 - **Verified:** content, safety boundaries, answer keys, links and rendered output have been checked as applicable.
 - **Published:** confirmed on the remote branch.
 
-Do not equate successful publication with formal certification or learner mastery. Batch 01 is reviewed and published on its feature branch; it is not merged into main.
+Do not equate successful publication with formal certification or learner mastery. Only report Batch 03 as Verified after the remote Markdown, assessments, PDFs, images and links are checked. No merge into `main` is authorised by this batch task.
