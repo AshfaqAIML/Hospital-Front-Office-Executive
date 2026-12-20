@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Cashless and reimbursement insurance pathways</title>
+<desc id="desc">Cashless eligible expenses may be settled between insurer and network hospital after approval; reimbursement generally requires the patient to pay first and submit a claim later.</desc>
+<rect width="1200" height="560" rx="24" fill="#f6f8fb"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#183653">Two common insurance claim pathways</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="55" y="100" width="510" height="390" rx="22" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/>
+<rect x="635" y="100" width="510" height="390" rx="22" fill="#e7f4ec" stroke="#38845b" stroke-width="3"/>
+<text x="310" y="150" font-size="31" font-weight="700" fill="#183653">Cashless</text>
+<text x="890" y="150" font-size="31" font-weight="700" fill="#205b3a">Reimbursement</text>
+<g font-size="21" fill="#294761">
+<rect x="115" y="180" width="390" height="65" rx="12" fill="#fff"/><text x="310" y="220">Hospital submits request</text>
+<rect x="115" y="270" width="390" height="65" rx="12" fill="#fff"/><text x="310" y="310">Insurer / administrator reviews</text>
+<rect x="115" y="360" width="390" height="65" rx="12" fill="#fff"/><text x="310" y="400">Eligible amount settled directly</text>
+<path d="M310 245 V265 M310 335 V355" stroke="#47627f" stroke-width="4"/>
+</g>
+<g font-size="21" fill="#28583d">
+<rect x="695" y="180" width="390" height="65" rx="12" fill="#fff"/><text x="890" y="220">Patient pays hospital</text>
+<rect x="695" y="270" width="390" height="65" rx="12" fill="#fff"/><text x="890" y="310">Patient submits claim</text>
+<rect x="695" y="360" width="390" height="65" rx="12" fill="#fff"/><text x="890" y="400">Insurer reviews and reimburses</text>
+<path d="M890 245 V265 M890 335 V355" stroke="#47627f" stroke-width="4"/>
+</g>
+<text x="600" y="530" text-anchor="middle" font-size="18" fill="#52657b">Both depend on policy terms, eligibility and claim approval; non-covered amounts may remain payable.</text>
+</g></svg>

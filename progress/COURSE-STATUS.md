@@ -18,7 +18,7 @@
 
 The requested Batch 02 range is Chapters 05–10 (six chapters). The standard five-chapter batch table would normally assign Batch 02 to Chapters 06–10; this execution follows the explicit 05–10 range requested for this transfer.
 
-**Branch:** `batch-02-chapters-05-10`
+**Branch:** `batch-02-chapters-05-10` (merged to `main` through PR #2)
 
 | Chapter | Canonical Markdown | Illustrations | Learner test | Separate answer key | Content status |
 |---|---|---:|---|---|---|
@@ -34,7 +34,7 @@ The manuscripts retain their teaching explanations, examples, practice tasks, sc
 ## Batch 03 – Chapters 11–15
 
 **Branch:** `batch-03-chapters-11-15`  
-**Status:** Verified on the batch branch; pull request review pending.
+**Status:** Merged to `main` through PR #6.
 
 - [x] Full expanded manuscripts transferred from the detailed lessons developed in the conversation.
 - [x] Title-based Markdown filenames created for all five chapters.
@@ -48,7 +48,7 @@ The manuscripts retain their teaching explanations, examples, practice tasks, sc
 - [x] Old generic Chapter 11–15 Markdown, PDF, test and answer-key paths removed on the batch branch.
 - [x] GitHub Actions PDF generation and preview rendering completed successfully. Workflow runs: [50510236719](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510236719) and [50510452482](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510452482).
 - [x] Final Chapter 13 duplicate diagram reference removed and its PDF rebuilt and re-inspected.
-- [x] [Pull request #6 opened for review](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/pull/6), targeting `main`; it remains open and unmerged.
+- [x] Pull request #6 merged into `main`.
 
 ### Manuscript lengths
 
@@ -59,6 +59,23 @@ The manuscripts retain their teaching explanations, examples, practice tasks, sc
 | 13 | OPD Appointment Scheduling | 2,898 |
 | 14 | Doctor Availability and Consultation Management | 2,703 |
 | 15 | IPD Admission and Discharge Procedures | 3,133 |
+
+## Batch 04 – Chapters 16–20
+
+**Status:** Merged to `main` through PR #3.
+
+- [x] Five expanded chapter manuscripts, 11 local SVG diagrams, matching PDFs and separate 10-question tests with explained answer keys.
+- [x] PDF pages were rendered and reviewed; diagrams and text were checked for legibility.
+- [x] Replaced legacy chapter filenames and updated the chapter, subject, assessment and diagram indexes.
+
+## Batch 05 – Chapters 21–25
+
+**Status:** Integrated on the conflict-resolved PR branch.
+
+- [x] Five expanded chapter manuscripts with local SVG illustrations, matching PDFs and separate 10-question tests and answer keys.
+- [x] Chapter, subject, assessment and diagram indexes updated to title-based filenames.
+- [x] Removed legacy chapter-21 through chapter-25 PDF files when the title-based PDFs replaced them.
+- [x] Chapters 01–25 now have 10-question tests each; the complete 31-test course contains 270 questions.
 
 ## Build and publication
 
@@ -76,4 +93,4 @@ The manuscripts retain their teaching explanations, examples, practice tasks, sc
 - **Verified:** content, safety boundaries, answer keys, links and rendered output have been checked as applicable.
 - **Published:** confirmed on the remote branch.
 
-Do not equate successful publication with formal certification or learner mastery. Batch 03 is verified and published on its dedicated branch, but it remains subject to pull request review. No merge into `main` is authorised by this batch task.
+Do not equate successful publication with formal certification or learner mastery. Chapters 01–25 are published on `main`; Chapters 26–31 retain their earlier draft status.

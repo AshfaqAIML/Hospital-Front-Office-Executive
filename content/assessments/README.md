@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions in total; Chapters 06–10 have 50; Chapters 11–15 have 50; Chapters 16–31 have 80. The current assessment set therefore contains **220 questions**. All examples are fictional.
+This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions; Chapters 06–10, 11–15, 16–20 and 21–25 have 50 each; Chapters 26–31 have 30. The current assessment set therefore contains **270 questions**. All examples are fictional.
 
 Each test states its purpose, question count, suggested time, marks and scoring. Questions are learner-facing; answers and explanations are kept separately for teachers.
 
@@ -26,11 +26,11 @@ Each test states its purpose, question count, suggested time, marks and scoring.
 - [Chapter 18 test](chapter-tests/18-english-for-hospital-receptionists-test.md) — [explained answer key](answer-keys/18-english-for-hospital-receptionists-answer-key.md)
 - [Chapter 19 test](chapter-tests/19-telephone-etiquette-and-call-management-test.md) — [explained answer key](answer-keys/19-telephone-etiquette-and-call-management-answer-key.md)
 - [Chapter 20 test](chapter-tests/20-handling-difficult-patients-and-their-attendants-test.md) — [explained answer key](answer-keys/20-handling-difficult-patients-and-their-attendants-answer-key.md)
-- [Chapter 21 test](chapter-tests/chapter-21-test.md) — [explained answer key](answer-keys/chapter-21-answer-key.md)
-- [Chapter 22 test](chapter-tests/chapter-22-test.md) — [explained answer key](answer-keys/chapter-22-answer-key.md)
-- [Chapter 23 test](chapter-tests/chapter-23-test.md) — [explained answer key](answer-keys/chapter-23-answer-key.md)
-- [Chapter 24 test](chapter-tests/chapter-24-test.md) — [explained answer key](answer-keys/chapter-24-answer-key.md)
-- [Chapter 25 test](chapter-tests/chapter-25-test.md) — [explained answer key](answer-keys/chapter-25-answer-key.md)
+- [Chapter 21 test](chapter-tests/21-patient-enquiries-complaints-and-emergency-situations-test.md) — [explained answer key](answer-keys/21-patient-enquiries-complaints-and-emergency-situations-answer-key.md)
+- [Chapter 22 test](chapter-tests/22-hospital-billing-fundamentals-test.md) — [explained answer key](answer-keys/22-hospital-billing-fundamentals-answer-key.md)
+- [Chapter 23 test](chapter-tests/23-cash-card-upi-and-receipt-management-test.md) — [explained answer key](answer-keys/23-cash-card-upi-and-receipt-management-answer-key.md)
+- [Chapter 24 test](chapter-tests/24-health-insurance-and-tpa-basics-test.md) — [explained answer key](answer-keys/24-health-insurance-and-tpa-basics-answer-key.md)
+- [Chapter 25 test](chapter-tests/25-hospital-management-systems-hmshmis-test.md) — [explained answer key](answer-keys/25-hospital-management-systems-hmshmis-answer-key.md)
 - [Chapter 26 test](chapter-tests/chapter-26-test.md) — [explained answer key](answer-keys/chapter-26-answer-key.md)
 - [Chapter 27 test](chapter-tests/chapter-27-test.md) — [explained answer key](answer-keys/chapter-27-answer-key.md)
 - [Chapter 28 test](chapter-tests/chapter-28-test.md) — [explained answer key](answer-keys/chapter-28-answer-key.md)
@@ -40,4 +40,4 @@ Each test states its purpose, question count, suggested time, marks and scoring.
 
 ## Assessment quality
 
-The tests for Chapters 11–15 were created from the corresponding expanded chapter content and independently checked against their explanations. Earlier assessments retain their existing draft/review status as recorded in the course status document. A test score does not certify clinical competence or formal qualification.
+The tests for Chapters 11–25 were created from the corresponding expanded chapter content and checked against their explanations. Earlier assessments retain their existing draft/review status as recorded in the course status document. A test score does not certify clinical competence or formal qualification.

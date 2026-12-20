@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">Daily cash reconciliation</title>
+<desc id="desc">Compare the billing system cash total with physically counted cash. If they match, record the result. If they differ, recount, check receipts and entries, then report the discrepancy.</desc>
+<rect width="1200" height="510" rx="24" fill="#f6f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#183653">Daily cash reconciliation</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="105" y="120" width="390" height="105" rx="18" fill="#eaf2fb" stroke="#52769b" stroke-width="3"/><text x="300" y="165" font-size="25" font-weight="700" fill="#183653">System cash total</text><text x="300" y="198" font-size="19" fill="#304e6d">Authorised billing report</text>
+<rect x="705" y="120" width="390" height="105" rx="18" fill="#e7f4ec" stroke="#38845b" stroke-width="3"/><text x="900" y="165" font-size="25" font-weight="700" fill="#205b3a">Physical cash count</text><text x="900" y="198" font-size="19" fill="#205b3a">Counted at the counter</text>
+<path d="M300 225 V270 H600 V300 M900 225 V270 H600" stroke="#47627f" stroke-width="4" fill="none"/>
+<rect x="400" y="300" width="400" height="75" rx="16" fill="#edf0fa" stroke="#5e69a7" stroke-width="3"/><text x="600" y="347" font-size="27" font-weight="700" fill="#343d78">Compare the totals</text>
+<path d="M500 375 V405 H285 V430 M700 375 V405 H915 V430" stroke="#47627f" stroke-width="4" fill="none"/>
+<rect x="75" y="430" width="420" height="65" rx="15" fill="#e7f4ec" stroke="#38845b" stroke-width="3"/><text x="285" y="471" font-size="23" font-weight="700" fill="#205b3a">Match: document and close</text>
+<rect x="705" y="430" width="420" height="65" rx="15" fill="#fff1e6" stroke="#b66b36" stroke-width="3"/><text x="915" y="471" font-size="22" font-weight="700" fill="#7d431f">Differ: recount, check, report</text>
+</g></svg>

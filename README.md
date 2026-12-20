@@ -27,7 +27,7 @@ A beginner-friendly, interview-oriented course for entry-level hospital receptio
 
 ## Learning and assessment approach
 
-Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. The current assessment set contains 220 questions: 40 for Chapters 01–05, 50 for Chapters 06–10, 50 for Chapters 11–15 and 80 for Chapters 16–31. Separate answer keys include explanations. Consult the course status document for the quality state of each batch.
+Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. The current assessment set contains 270 questions across 31 tests. Separate answer keys include explanations. Consult the course status document for the quality state of each batch.
 
 ## Visuals and PDFs
 
@@ -39,4 +39,4 @@ All patient names, identifiers, schedules and charges in examples are fictional.
 
 ## Content status
 
-Batches 01–03 expand Chapters 01–20 with title-based manuscripts, local SVG illustrations, chapter tests and separate explained answer keys. Batch 02 covers Chapters 05–10; Batch 03 covers Chapters 11–15. See `progress/COURSE-STATUS.md` for detailed publication and verification status.
+Batches 01–05 expand Chapters 01–25 with title-based manuscripts, local SVG illustrations, chapter tests and separate explained answer keys. See `progress/COURSE-STATUS.md` for detailed publication and verification status.
