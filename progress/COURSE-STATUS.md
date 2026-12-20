@@ -5,22 +5,89 @@
 **Canonical chapter folder:** `content/chapters/`  
 **Numbered chapters:** 31 (30 core lessons plus one diagnostic-tests reference chapter)
 
-## Imported content
+## Batch 01 – Chapters 01–05
 
-- [x] Chapters 01–05 expanded from the detailed lessons developed in the conversation and stored under two-digit, chapter-heading-based Markdown filenames.
-- [x] 14 original SVG illustrations are embedded in the five chapter manuscripts; all have a `viewBox`, `<title>` and `<desc>`. The four pre-existing repository diagrams are retained.
-- [x] Matching title-based PDFs generated beside all five Markdown chapters using the repository PDF builder.
-- [x] Final PDF page render and visual review completed: Chapter 01 – 8 pages; Chapter 02 – 10 pages; Chapter 03 – 9 pages; Chapter 04 – 10 pages; Chapter 05 – 9 pages (46 pages total). Diagrams are visible; no clipped content was found in the page review.
-- [x] Five learner-facing tests and five separate answer keys created from the chapter knowledge checks (40 questions total: 7, 7, 10, 8 and 8).
-- [x] All 40 question stems, answer options, correct-answer mappings and explanations reviewed against the chapter material; every test has a matching answer-key question count.
-- [x] Relative image, PDF, test, answer-key and navigation links checked for the five chapters and repository indexes; no unresolved paths remain in the reviewed batch.
-- [x] Chapters 06–31 and their existing chapter content remain unchanged by this batch.
-- [x] PDF page rendering and visual review completed in GitHub Actions run `50505293293` (46 pages across Chapters 01–05). The selective-build guard passed in run `50506351138`; a docs-only push did not regenerate PDFs.
-- [ ] Pull request review and merge are pending; this batch has not been merged into `main`.
+- [x] Five expanded chapter manuscripts with title-based filenames.
+- [x] Original local SVG illustrations embedded in Markdown.
+- [x] Matching PDFs generated and 46 pages rendered and visually reviewed.
+- [x] Five learner tests and five separate explained answer keys (40 questions).
+- [x] Indexes and relative links updated.
+- [x] Batch 01 merged to `main` through PR #1.
+
+## Batch 02 – Chapters 05–10
+
+The requested Batch 02 range is Chapters 05–10 (six chapters). The standard five-chapter batch table would normally assign Batch 02 to Chapters 06–10; this execution follows the explicit 05–10 range requested for this transfer.
+
+**Branch:** `batch-02-chapters-05-10` (merged to `main` through PR #2)
+
+| Chapter | Canonical Markdown | Illustrations | Learner test | Separate answer key | Content status |
+|---|---|---:|---|---|---|
+| 05 – Professional Behaviour, Ethics and Patient Confidentiality | `05-professional-behaviour-ethics-and-patient-confidentiality.md` | 2 | 8 MCQs + short-answer practice | Separate explained key | Reviewed |
+| 06 – Computer Fundamentals for Hospital Receptionists | `06-computer-fundamentals-for-hospital-receptionists.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+| 07 – Microsoft Word: Documents and Forms | `07-microsoft-word-documents-and-forms.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+| 08 – Microsoft Excel: Patient Records and Data Entry | `08-microsoft-excel-patient-records-and-data-entry.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+| 09 – Email, Internet, Printing and Scanning | `09-email-internet-printing-and-scanning.md` | 4 | 10 MCQs | Separate explained key | Reviewed |
+| 10 – Data Accuracy and Digital Record Management | `10-data-accuracy-and-digital-record-management.md` | 3 | 10 MCQs | Separate explained key | Reviewed |
+
+The manuscripts retain their teaching explanations, examples, practice tasks, scenarios, communication practice, interview questions and knowledge checks. Local SVG diagrams are embedded in their relevant Markdown sections.
+
+## Batch 03 – Chapters 11–15
+
+**Branch:** `batch-03-chapters-11-15`  
+**Status:** Merged to `main` through PR #6.
+
+- [x] Full expanded manuscripts transferred from the detailed lessons developed in the conversation.
+- [x] Title-based Markdown filenames created for all five chapters.
+- [x] Sixteen original SVG diagrams embedded in the corresponding Markdown manuscripts (4 + 3 + 3 + 3 + 3).
+- [x] Matching PDFs generated from the Markdown sources and committed beside them.
+- [x] All five PDFs rendered and visually inspected: 48 pages total (Chapters 11–15: 9, 8, 10, 10 and 11 pages).
+- [x] SVG illustrations visible in the corresponding PDF pages; no missing-image placeholders observed.
+- [x] Ten-question learner-facing test created for each chapter (50 questions total).
+- [x] Separate teacher answer key with explanations created for each chapter.
+- [x] Chapter, subject, assessment and image indexes updated.
+- [x] Old generic Chapter 11–15 Markdown, PDF, test and answer-key paths removed on the batch branch.
+- [x] GitHub Actions PDF generation and preview rendering completed successfully. Workflow runs: [50510236719](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510236719) and [50510452482](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510452482).
+- [x] Final Chapter 13 duplicate diagram reference removed and its PDF rebuilt and re-inspected.
+- [x] Pull request #6 merged into `main`.
+
+### Manuscript lengths
+
+| Chapter | Title | Approx. words |
+|---:|---|---:|
+| 11 | Patient Registration: Complete Process | 3,069 |
+| 12 | UHID, MRN and Patient Identification | 2,569 |
+| 13 | OPD Appointment Scheduling | 2,898 |
+| 14 | Doctor Availability and Consultation Management | 2,703 |
+| 15 | IPD Admission and Discharge Procedures | 3,133 |
+
+## Batch 04 – Chapters 16–20
+
+**Status:** Merged to `main` through PR #3.
+
+- [x] Five expanded chapter manuscripts, 11 local SVG diagrams, matching PDFs and separate 10-question tests with explained answer keys.
+- [x] PDF pages were rendered and reviewed; diagrams and text were checked for legibility.
+- [x] Replaced legacy chapter filenames and updated the chapter, subject, assessment and diagram indexes.
+
+## Batch 05 – Chapters 21–25
+
+**Status:** Merged to `main` through PR #4.
+
+- [x] Five expanded chapter manuscripts with local SVG illustrations, matching PDFs and separate chapter tests and answer keys (Chapters 21–29 have 10 questions; Chapter 30 has 12).
+- [x] Chapter, subject, assessment and diagram indexes updated to title-based filenames.
+- [x] Removed legacy chapter-21 through chapter-25 PDF files when the title-based PDFs replaced them.
+- [x] Chapters 01–30 have expanded tests; the complete 31-test course contains 297 questions.
+
+## Batch 06 – Chapters 26–30
+
+**Status:** Integrated on the conflict-resolved PR branch.
+
+- [x] Five expanded chapter manuscripts with local SVG illustrations, matching PDFs and separate learner tests and explained answer keys.
+- [x] Updated chapter, subject, and assessment indexes to the title-based filenames.
+- [x] Removed legacy chapter-26 through chapter-30 PDF files when the title-based PDFs replaced them.
+- [x] Chapter 30 contains 12 questions; the other four batch tests contain 10 each.
 
 ## Build and publication
 
-- Batch 01 branch: `batch-01-chapters-01-05`.
 - PDF builder: `tools/build_chapter_pdfs.py`.
 - Dependencies: `tools/requirements-pdf.txt`.
 - Workflow: `.github/workflows/build-chapter-pdfs.yml`.
@@ -35,36 +102,4 @@
 - **Verified:** content, safety boundaries, answer keys, links and rendered output have been checked as applicable.
 - **Published:** confirmed on the remote branch.
 
-Do not equate successful publication with formal certification or learner mastery. Batch 01 is reviewed and published on its feature branch; it is not merged into main.
-
-
-## Batch 06 – Chapters 26–30
-
-**Branch:** `batch-06-chapters-26-30`  
-**Pull request:** [#5 – expanded hospital front-office chapters 26–30](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/pull/5)  
-**Latest branch commit:** `f39278042a92494b9bae260b3c64702c210be26e`  
-**Source basis:** Complete Lessons 26–30 taught in the conversation. The repository's previous Chapter 26–30 drafts were concise outlines and were replaced by the expanded teaching manuscripts. Chapter 31 (the additional diagnostic-tests reference chapter) was not changed.
-
-| Chapter | Title | Approx. words | PDF pages | Illustrations | Assessment |
-|---:|---|---:|---:|---:|---|
-| 26 | Medical Records, Documentation and Confidentiality | 3,213 | 10 | 2 SVGs | 10 MCQs / separate explained key |
-| 27 | Practical Exercise: Patient Registration Desk | 2,870 | 9 | 2 SVGs | 10 MCQs / separate explained key |
-| 28 | Practical Exercise: Appointments, Billing and Reception Management | 3,026 | 10 | 2 SVGs | 10 MCQs / separate explained key |
-| 29 | Full Hospital Reception Simulation | 2,898 | 10 | 2 SVGs | 10 MCQs / separate explained key |
-| 30 | Hospital Front Office Interview Preparation and Final Assessment | 3,814 | 11 | 2 SVGs | 12 MCQs / separate explained key |
-
-- [x] Complete chapter manuscripts transferred from the original lessons and expanded as standalone teaching resources; not replaced by repository summaries.
-- [x] Ten original SVG diagrams added under `content/chapters/images/` and embedded in the relevant Markdown sections.
-- [x] Five learner-facing tests created, with four options per question.
-- [x] Five separate teacher answer keys created; question counts and explanations match the tests.
-- [x] Chapter, subject, assessment and image indexes updated for heading-based filenames.
-- [x] Old generic Chapter 26–30 Markdown, PDF, test and answer-key paths removed.
-- [x] Matching PDFs generated from Markdown and present beside the chapter sources.
-- [x] PDF page previews rendered and visually inspected: 50 pages across Chapters 26–30. Diagrams are visible; tables and text are readable; no clipping or missing SVGs was observed in the reviewed previews.
-- [x] PDF currency examples use `INR` notation to avoid unsupported rupee glyphs in the repository's current PDF font.
-- [x] Relative chapter resource links and image references checked; no missing relative targets found.
-- [x] GitHub Actions PDF builds completed successfully: [run #37](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50509773919), [run #46](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510037247) and [run #48](https://github.com/AshfaqAIML/Hospital-Front-Office-Executive/actions/runs/50510375650).
-- [x] Batch committed and pushed to the feature branch; pull request #5 opened against `main`.
-- [ ] Pull request review and merge are pending. This batch has not been merged into `main`.
-
-**Publication state:** Chapters 26–30 are published on the Batch 06 feature branch and ready for review. No claim of formal qualification or live-system competency is made. Hospital induction, supervision and authorised procedures remain necessary.
+Do not equate successful publication with formal certification or learner mastery. Chapters 01–30 are expanded and published on `main`; Chapter 31 retains its earlier draft status.

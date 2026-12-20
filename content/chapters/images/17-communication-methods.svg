@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Four communication methods</title>
+<desc id="svg-desc">Verbal, non-verbal, written and digital communication support professional hospital front-office work.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker>
+  <style>
+    .heading{font:700 28px Arial,sans-serif;fill:#17365D}
+    .box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}
+    .blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}
+    .green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}
+    .amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}
+    .red{fill:#FCECEB;stroke:#B75D58;stroke-width:2;rx:16}
+    .label{font:700 20px Arial,sans-serif;fill:#17365D}
+    .body{font:16px Arial,sans-serif;fill:#34495E}
+    .small{font:14px Arial,sans-serif;fill:#52677B}
+    .arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">Four communication methods</text>
+
+<rect x="70" y="130" width="400" height="160" class="blue"/><text x="270" y="180" text-anchor="middle" class="label">Verbal</text><text x="270" y="215" text-anchor="middle" class="body">Spoken words</text><text x="270" y="245" text-anchor="middle" class="small">Greeting, directions, telephone</text>
+<rect x="530" y="130" width="400" height="160" class="green"/><text x="730" y="180" text-anchor="middle" class="label">Non-verbal</text><text x="730" y="215" text-anchor="middle" class="body">Body language</text><text x="730" y="245" text-anchor="middle" class="small">Expression, posture, attention</text>
+<rect x="70" y="340" width="400" height="160" class="amber"/><text x="270" y="390" text-anchor="middle" class="label">Written</text><text x="270" y="425" text-anchor="middle" class="body">Text and documents</text><text x="270" y="455" text-anchor="middle" class="small">Forms, notices, emails</text>
+<rect x="530" y="340" width="400" height="160" class="box"/><text x="730" y="390" text-anchor="middle" class="label">Digital</text><text x="730" y="425" text-anchor="middle" class="body">Electronic systems</text><text x="730" y="455" text-anchor="middle" class="small">HMIS, approved messaging</text>
+<text x="500" y="565" text-anchor="middle" class="small">Use the method that fits the task and the hospital's privacy rules.</text>
+</svg>

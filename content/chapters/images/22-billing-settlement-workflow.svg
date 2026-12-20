@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Hospital billing and settlement workflow</title>
+<desc id="desc">The billing process verifies the patient and visit, checks authorised services and charges, calculates the total, records payment, issues a receipt and reconciles.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#47627f"/></marker></defs>
+<rect width="1200" height="500" rx="24" fill="#f6f8fb"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#183653">Billing and settlement workflow</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="35" y="160" width="180" height="120" rx="16" fill="#e7eff8" stroke="#52769b" stroke-width="3"/><text x="125" y="205" font-size="23" font-weight="700" fill="#183653">Verify</text><text x="125" y="238" font-size="18" fill="#304e6d">Patient &amp; visit</text>
+<rect x="250" y="160" width="180" height="120" rx="16" fill="#e7eff8" stroke="#52769b" stroke-width="3"/><text x="340" y="205" font-size="23" font-weight="700" fill="#183653">Check</text><text x="340" y="238" font-size="18" fill="#304e6d">Approved charges</text>
+<rect x="465" y="160" width="180" height="120" rx="16" fill="#e7eff8" stroke="#52769b" stroke-width="3"/><text x="555" y="205" font-size="23" font-weight="700" fill="#183653">Calculate</text><text x="555" y="238" font-size="18" fill="#304e6d">Total &amp; adjustments</text>
+<rect x="680" y="160" width="180" height="120" rx="16" fill="#fff1e6" stroke="#b66b36" stroke-width="3"/><text x="770" y="205" font-size="23" font-weight="700" fill="#7d431f">Receive</text><text x="770" y="238" font-size="18" fill="#7d431f">Verified payment</text>
+<rect x="895" y="160" width="120" height="120" rx="16" fill="#e7f4ec" stroke="#38845b" stroke-width="3"/><text x="955" y="205" font-size="22" font-weight="700" fill="#205b3a">Issue</text><text x="955" y="238" font-size="18" fill="#205b3a">Receipt</text>
+<rect x="1045" y="160" width="120" height="120" rx="16" fill="#e7f4ec" stroke="#38845b" stroke-width="3"/><text x="1105" y="205" font-size="21" font-weight="700" fill="#205b3a">Reconcile</text><text x="1105" y="238" font-size="17" fill="#205b3a">Records</text>
+<path d="M215 220 H245 M430 220 H460 M645 220 H675 M860 220 H890 M1015 220 H1040" fill="none" stroke="#47627f" stroke-width="4" marker-end="url(#a)"/>
+<text x="600" y="370" font-size="22" fill="#4d6077">Disputes, pending transactions and adjustments go to authorised billing/accounts staff.</text>
+</g></svg>
