@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">Reception operations workflow</title>
+<desc id="desc">Integrated workflow for patient identification, appointment and queue handling, billing and payment, department coordination and reporting.</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#476581"/></marker><style>
+.b{fill:#f2f7fb;stroke:#41617d;stroke-width:2;rx:16}.h{font:700 19px Arial;fill:#17365d;text-anchor:middle}.s{font:15px Arial;fill:#334e68;text-anchor:middle}.a{stroke:#476581;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style></defs>
+<rect x="10" y="10" width="980" height="330" rx="18" fill="#fff" stroke="#d5e0ea"/>
+<g transform="translate(25 90)"><rect class="b" width="170" height="130"/><text class="h" x="85" y="45">Identify</text><text class="s" x="85" y="77">Verify patient</text><text class="s" x="85" y="100">and visit</text></g><path class="a" d="M198 155 H220"/>
+<g transform="translate(225 90)"><rect class="b" width="170" height="130"/><text class="h" x="85" y="45">Appointments</text><text class="s" x="85" y="77">Slots and queue</text><text class="s" x="85" y="100">status</text></g><path class="a" d="M398 155 H420"/>
+<g transform="translate(425 90)"><rect class="b" width="170" height="130"/><text class="h" x="85" y="45">Billing</text><text class="s" x="85" y="77">Authorised charges</text><text class="s" x="85" y="100">and invoice</text></g><path class="a" d="M598 155 H620"/>
+<g transform="translate(625 90)"><rect class="b" width="170" height="130"/><text class="h" x="85" y="45">Payment</text><text class="s" x="85" y="77">Verify and record</text><text class="s" x="85" y="100">each method</text></g><path class="a" d="M798 155 H820"/>
+<g transform="translate(825 90)"><rect class="b" width="150" height="130"/><text class="h" x="75" y="45">Handover</text><text class="s" x="75" y="77">Report and</text><text class="s" x="75" y="100">coordinate</text></g>
+<text x="500" y="275" font-family="Arial" font-size="16" fill="#52677a" text-anchor="middle">Emergency concern? Alert clinical staff immediately; do not wait for routine steps.</text>
+</svg>

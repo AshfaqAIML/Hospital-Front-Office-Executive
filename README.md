@@ -27,7 +27,7 @@ A beginner-friendly, interview-oriented course for entry-level hospital receptio
 
 ## Learning and assessment approach
 
-Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. The current assessment set contains 270 questions across 31 tests. Separate answer keys include explanations. Consult the course status document for the quality state of each batch.
+Each chapter is written in simple English with explanations, practical workflows, fictional examples, scenarios, communication phrases and interview practice. The course currently contains 297 assessment questions across 31 tests. Separate answer keys include explanations. Consult the course status document for the quality state of each batch.
 
 ## Visuals and PDFs
 

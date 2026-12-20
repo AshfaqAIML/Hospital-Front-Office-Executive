@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Hospital front-office interview preparation framework</title>
+<desc id="desc">Four preparation areas: role understanding, honest examples, practical knowledge and professional communication, leading to a clear interview response.</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#476581"/></marker><style>.b{fill:#f2f7fb;stroke:#41617d;stroke-width:2;rx:15}.o{fill:#edf8f1;stroke:#32845b;stroke-width:2;rx:16}.h{font:700 19px Arial;fill:#17365d;text-anchor:middle}.s{font:15px Arial;fill:#334e68;text-anchor:middle}.a{stroke:#476581;stroke-width:3;fill:none;marker-end:url(#arr)}</style></defs>
+<rect x="10" y="10" width="980" height="310" rx="18" fill="#fff" stroke="#d5e0ea"/>
+<g transform="translate(35 65)"><rect class="b" width="205" height="120"/><text class="h" x="102" y="42">Role understanding</text><text class="s" x="102" y="75">Know duties and</text><text class="s" x="102" y="98">role boundaries</text></g>
+<g transform="translate(275 65)"><rect class="b" width="205" height="120"/><text class="h" x="102" y="42">Honest examples</text><text class="s" x="102" y="75">Use genuine skills</text><text class="s" x="102" y="98">and experience</text></g>
+<g transform="translate(515 65)"><rect class="b" width="205" height="120"/><text class="h" x="102" y="42">Practical knowledge</text><text class="s" x="102" y="75">Registration, billing</text><text class="s" x="102" y="98">and HMIS basics</text></g>
+<g transform="translate(755 65)"><rect class="b" width="205" height="120"/><text class="h" x="102" y="42">Communication</text><text class="s" x="102" y="75">Clear, polite and</text><text class="s" x="102" y="98">confident answers</text></g>
+<path class="a" d="M137 190 V230 H500"/><path class="a" d="M377 190 V230"/><path class="a" d="M617 190 V230"/><path class="a" d="M857 190 V230 H500"/>
+<rect class="o" x="355" y="240" width="290" height="60"/>
+<text class="h" x="500" y="278">Clear interview response</text>
+</svg>

@@ -2,7 +2,7 @@
 
 ## Canonical chapter
 
-Each complete lesson is stored in `content/chapters/` as a Markdown file. The matching PDF sits beside it using the same chapter number, for example `chapter-01.md` and `chapter-01.pdf`. The Markdown source is authoritative. Rebuild the PDF whenever the Markdown or a local image changes.
+Each complete lesson is stored in `content/chapters/` as a Markdown file. The matching PDF sits beside it using the same chapter number, for example `01-introduction-to-hospitals-and-their-departments.md` and `01-introduction-to-hospitals-and-their-departments.pdf`. The Markdown source is authoritative. Rebuild the PDF whenever the Markdown or a local image changes.
 
 ## Images
 

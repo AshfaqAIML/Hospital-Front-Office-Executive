@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Hospital front-office job readiness framework</title>
+<desc id="desc">Four readiness domains: computer and data skills, hospital workflows, communication and patient service, and confidentiality and safe escalation.</desc>
+<defs><style>.card{fill:#f2f7fb;stroke:#41617d;stroke-width:2;rx:18}.h{font:700 20px Arial;fill:#17365d;text-anchor:middle}.s{font:15px Arial;fill:#334e68;text-anchor:middle}.check{fill:#edf8f1;stroke:#32845b;stroke-width:2}</style></defs>
+<rect x="10" y="10" width="980" height="320" rx="18" fill="#fff" stroke="#d5e0ea"/>
+<g transform="translate(45 45)"><rect class="card" width="420" height="105"/><circle class="check" cx="52" cy="52" r="24"/><path d="M40 52 L49 61 L66 42" stroke="#32845b" stroke-width="4" fill="none"/><text class="h" x="245" y="42">Computer and data skills</text><text class="s" x="245" y="72">Word, Excel, records and HMIS</text></g>
+<g transform="translate(535 45)"><rect class="card" width="420" height="105"/><circle class="check" cx="52" cy="52" r="24"/><path d="M40 52 L49 61 L66 42" stroke="#32845b" stroke-width="4" fill="none"/><text class="h" x="245" y="42">Hospital workflows</text><text class="s" x="245" y="72">Registration, appointments and billing</text></g>
+<g transform="translate(45 180)"><rect class="card" width="420" height="105"/><circle class="check" cx="52" cy="52" r="24"/><path d="M40 52 L49 61 L66 42" stroke="#32845b" stroke-width="4" fill="none"/><text class="h" x="245" y="42">Communication and service</text><text class="s" x="245" y="72">Listening, English and patient guidance</text></g>
+<g transform="translate(535 180)"><rect class="card" width="420" height="105"/><circle class="check" cx="52" cy="52" r="24"/><path d="M40 52 L49 61 L66 42" stroke="#32845b" stroke-width="4" fill="none"/><text class="h" x="245" y="42">Safety and confidentiality</text><text class="s" x="245" y="72">Privacy, accuracy and escalation</text></g>
+</svg>

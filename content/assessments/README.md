@@ -1,6 +1,6 @@
 # Tests and Assessments
 
-This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions; Chapters 06–10, 11–15, 16–20 and 21–25 have 50 each; Chapters 26–31 have 30. The current assessment set therefore contains **270 questions**. All examples are fictional.
+This area contains 31 chapter-end tests and separate explained answer keys. Chapters 01–05 have 40 questions; Chapters 06–10, 11–15, 16–20 and 21–25 have 50 each; Chapters 26–30 have 52; Chapter 31 has five. The current assessment set therefore contains **297 questions**. All examples are fictional.
 
 Each test states its purpose, question count, suggested time, marks and scoring. Questions are learner-facing; answers and explanations are kept separately for teachers.
 
@@ -31,13 +31,13 @@ Each test states its purpose, question count, suggested time, marks and scoring.
 - [Chapter 23 test](chapter-tests/23-cash-card-upi-and-receipt-management-test.md) — [explained answer key](answer-keys/23-cash-card-upi-and-receipt-management-answer-key.md)
 - [Chapter 24 test](chapter-tests/24-health-insurance-and-tpa-basics-test.md) — [explained answer key](answer-keys/24-health-insurance-and-tpa-basics-answer-key.md)
 - [Chapter 25 test](chapter-tests/25-hospital-management-systems-hmshmis-test.md) — [explained answer key](answer-keys/25-hospital-management-systems-hmshmis-answer-key.md)
-- [Chapter 26 test](chapter-tests/chapter-26-test.md) — [explained answer key](answer-keys/chapter-26-answer-key.md)
-- [Chapter 27 test](chapter-tests/chapter-27-test.md) — [explained answer key](answer-keys/chapter-27-answer-key.md)
-- [Chapter 28 test](chapter-tests/chapter-28-test.md) — [explained answer key](answer-keys/chapter-28-answer-key.md)
-- [Chapter 29 test](chapter-tests/chapter-29-test.md) — [explained answer key](answer-keys/chapter-29-answer-key.md)
-- [Chapter 30 test](chapter-tests/chapter-30-test.md) — [explained answer key](answer-keys/chapter-30-answer-key.md)
+- [Chapter 26 test](chapter-tests/26-medical-records-documentation-and-confidentiality-test.md) — [explained answer key](answer-keys/26-medical-records-documentation-and-confidentiality-answer-key.md)
+- [Chapter 27 test](chapter-tests/27-practical-exercise-patient-registration-desk-test.md) — [explained answer key](answer-keys/27-practical-exercise-patient-registration-desk-answer-key.md)
+- [Chapter 28 test](chapter-tests/28-practical-exercise-appointments-billing-and-reception-management-test.md) — [explained answer key](answer-keys/28-practical-exercise-appointments-billing-and-reception-management-answer-key.md)
+- [Chapter 29 test](chapter-tests/29-full-hospital-reception-simulation-test.md) — [explained answer key](answer-keys/29-full-hospital-reception-simulation-answer-key.md)
+- [Chapter 30 test](chapter-tests/30-hospital-front-office-interview-preparation-and-final-assessment-test.md) — [explained answer key](answer-keys/30-hospital-front-office-interview-preparation-and-final-assessment-answer-key.md)
 - [Chapter 31 test](chapter-tests/chapter-31-test.md) — [explained answer key](answer-keys/chapter-31-answer-key.md)
 
 ## Assessment quality
 
-The tests for Chapters 11–25 were created from the corresponding expanded chapter content and checked against their explanations. Earlier assessments retain their existing draft/review status as recorded in the course status document. A test score does not certify clinical competence or formal qualification.
+The tests for Chapters 11–30 were created from the corresponding expanded chapter content and checked against their explanations. Earlier assessments retain their existing draft/review status as recorded in the course status document. A test score does not certify clinical competence or formal qualification.

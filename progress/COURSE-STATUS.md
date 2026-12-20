@@ -70,12 +70,21 @@ The manuscripts retain their teaching explanations, examples, practice tasks, sc
 
 ## Batch 05 – Chapters 21–25
 
-**Status:** Integrated on the conflict-resolved PR branch.
+**Status:** Merged to `main` through PR #4.
 
-- [x] Five expanded chapter manuscripts with local SVG illustrations, matching PDFs and separate 10-question tests and answer keys.
+- [x] Five expanded chapter manuscripts with local SVG illustrations, matching PDFs and separate chapter tests and answer keys (Chapters 21–29 have 10 questions; Chapter 30 has 12).
 - [x] Chapter, subject, assessment and diagram indexes updated to title-based filenames.
 - [x] Removed legacy chapter-21 through chapter-25 PDF files when the title-based PDFs replaced them.
-- [x] Chapters 01–25 now have 10-question tests each; the complete 31-test course contains 270 questions.
+- [x] Chapters 01–30 have expanded tests; the complete 31-test course contains 297 questions.
+
+## Batch 06 – Chapters 26–30
+
+**Status:** Integrated on the conflict-resolved PR branch.
+
+- [x] Five expanded chapter manuscripts with local SVG illustrations, matching PDFs and separate learner tests and explained answer keys.
+- [x] Updated chapter, subject, and assessment indexes to the title-based filenames.
+- [x] Removed legacy chapter-26 through chapter-30 PDF files when the title-based PDFs replaced them.
+- [x] Chapter 30 contains 12 questions; the other four batch tests contain 10 each.
 
 ## Build and publication
 
@@ -93,4 +102,4 @@ The manuscripts retain their teaching explanations, examples, practice tasks, sc
 - **Verified:** content, safety boundaries, answer keys, links and rendered output have been checked as applicable.
 - **Published:** confirmed on the remote branch.
 
-Do not equate successful publication with formal certification or learner mastery. Chapters 01–25 are published on `main`; Chapters 26–31 retain their earlier draft status.
+Do not equate successful publication with formal certification or learner mastery. Chapters 01–30 are expanded and published on `main`; Chapter 31 retains its earlier draft status.
