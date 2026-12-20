@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Professional reception phrase ladder</title>
+<desc id="svg-desc">Use polite language for greeting, requesting information, verifying details, confirming a step and closing the conversation.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker>
+  <style>
+    .heading{font:700 28px Arial,sans-serif;fill:#17365D}
+    .box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}
+    .blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}
+    .green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}
+    .amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}
+    .red{fill:#FCECEB;stroke:#B75D58;stroke-width:2;rx:16}
+    .label{font:700 20px Arial,sans-serif;fill:#17365D}
+    .body{font:16px Arial,sans-serif;fill:#34495E}
+    .small{font:14px Arial,sans-serif;fill:#52677B}
+    .arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">Professional reception phrase ladder</text>
+
+<rect x="130" y="430" width="740" height="82" class="blue"/><text x="500" y="463" text-anchor="middle" class="label">1. Greet</text><text x="500" y="490" text-anchor="middle" class="body">Good morning. How may I assist you?</text>
+<rect x="200" y="330" width="600" height="82" class="box"/><text x="500" y="363" text-anchor="middle" class="label">2. Request politely</text><text x="500" y="390" text-anchor="middle" class="body">Could you please provide your details?</text>
+<rect x="270" y="230" width="460" height="82" class="amber"/><text x="500" y="263" text-anchor="middle" class="label">3. Verify</text><text x="500" y="290" text-anchor="middle" class="body">Let me confirm that information.</text>
+<rect x="340" y="130" width="320" height="82" class="green"/><text x="500" y="163" text-anchor="middle" class="label">4. Confirm and close</text><text x="500" y="190" text-anchor="middle" class="body">Thank you for your patience.</text>
+</svg>

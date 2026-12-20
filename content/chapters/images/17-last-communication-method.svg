@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">L.A.S.T. communication method</title>
+<desc id="svg-desc">Listen to the concern, acknowledge it, solve or refer it appropriately, and thank the person.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42617D"/></marker><style>
+.heading{font:700 28px Arial,sans-serif;fill:#17365D}.box{fill:#F3F7FB;stroke:#87A4BE;stroke-width:2;rx:16}.blue{fill:#E7F0F8;stroke:#4A759B;stroke-width:2;rx:16}.green{fill:#E8F4EC;stroke:#4A8A61;stroke-width:2;rx:16}.amber{fill:#FFF4DE;stroke:#B88A32;stroke-width:2;rx:16}.label{font:700 20px Arial,sans-serif;fill:#17365D}.body{font:16px Arial,sans-serif;fill:#34495E}.arrow{stroke:#42617D;stroke-width:3;fill:none;marker-end:url(#arrow)}
+</style></defs>
+<rect width="1000" height="620" fill="#FFFFFF"/>
+<text x="500" y="52" text-anchor="middle" class="heading">L.A.S.T. communication method</text>
+<rect x="80" y="180" width="190" height="230" class="blue"/><text x="175" y="235" text-anchor="middle" class="heading">L</text><text x="175" y="285" text-anchor="middle" class="label">Listen</text><text x="175" y="325" text-anchor="middle" class="body">Allow the person</text><text x="175" y="350" text-anchor="middle" class="body">to explain</text>
+<rect x="305" y="180" width="190" height="230" class="green"/><text x="400" y="235" text-anchor="middle" class="heading">A</text><text x="400" y="285" text-anchor="middle" class="label">Acknowledge</text><text x="400" y="325" text-anchor="middle" class="body">Recognise the</text><text x="400" y="350" text-anchor="middle" class="body">concern</text>
+<rect x="530" y="180" width="190" height="230" class="amber"/><text x="625" y="235" text-anchor="middle" class="heading">S</text><text x="625" y="285" text-anchor="middle" class="label">Solve</text><text x="625" y="325" text-anchor="middle" class="body">Take action or</text><text x="625" y="350" text-anchor="middle" class="body">refer appropriately</text>
+<rect x="755" y="180" width="170" height="230" class="box"/><text x="840" y="235" text-anchor="middle" class="heading">T</text><text x="840" y="285" text-anchor="middle" class="label">Thank</text><text x="840" y="325" text-anchor="middle" class="body">Thank the person</text><text x="840" y="350" text-anchor="middle" class="body">for raising it</text>
+<path d="M270 292 H300" class="arrow"/><path d="M495 292 H525" class="arrow"/><path d="M720 292 H750" class="arrow"/>
+<text x="500" y="490" text-anchor="middle" class="body">A communication aid - not a substitute for emergency or security procedures.</text>
+</svg>
